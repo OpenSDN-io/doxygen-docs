@@ -102,8 +102,9 @@ Collaboration diagram for NamedConfig:</div>
 <div class="dyncontent">
 <div class="center"><img src="../../de/ddd/classNamedConfig__coll__graph.png" border="0" usemap="#aNamedConfig_coll__map" alt="Collaboration graph"/></div>
 <map name="aNamedConfig_coll__map" id="aNamedConfig_coll__map">
-<area shape="rect" title=" " alt="" coords="5,300,108,327"/>
-<area shape="rect" title=" " alt="" coords="29,5,84,32"/>
+<area shape="rect" title=" " alt="" coords="83,300,185,327"/>
+<area shape="rect" href="../../d7/d48/classNamedReconfigurer.html" title=" " alt="" coords="5,5,143,32"/>
+<area shape="rect" title=" " alt="" coords="167,5,221,32"/>
 </map>
 <center><span class="legend">[<a target="top" href="../../graph_legend.html">legend</a>]</span></center></div>
 <table class="memberdecls">
@@ -123,8 +124,8 @@ Public Types</h2></td></tr>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a8792becc3a14b9758eb24538cb125586"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d00/classNamedConfig.html#a8792becc3a14b9758eb24538cb125586">NamedConfig</a> (const std::string &amp;<a class="el" href="../../d3/d00/classNamedConfig.html#ac13408a3b491e7c521855ae58b4298b1">named_config_dir</a>, const std::string &amp;<a class="el" href="../../d3/d00/classNamedConfig.html#a235b452f68575d6c0908a99b26598ae5">named_config_file</a>, const std::string &amp;named_log_file, const std::string &amp;rndc_config_file, const std::string &amp;rndc_secret, const std::string &amp;named_max_cache_size)</td></tr>
 <tr class="separator:a8792becc3a14b9758eb24538cb125586"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a558275ed6accacfd3087c09b689a920e"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d00/classNamedConfig.html#a558275ed6accacfd3087c09b689a920e">~NamedConfig</a> ()</td></tr>
-<tr class="separator:a558275ed6accacfd3087c09b689a920e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a335e55989e3642db7580e8949e4f7411"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d00/classNamedConfig.html#a335e55989e3642db7580e8949e4f7411">~NamedConfig</a> ()</td></tr>
+<tr class="separator:a335e55989e3642db7580e8949e4f7411"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad885728d426a2f5634ae4a6deaee6863"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d00/classNamedConfig.html#ad885728d426a2f5634ae4a6deaee6863">Reset</a> ()</td></tr>
 <tr class="separator:ad885728d426a2f5634ae4a6deaee6863"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa92f78dc8aaf27264a80150cde1e9c42"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d00/classNamedConfig.html#aa92f78dc8aaf27264a80150cde1e9c42">AddView</a> (const <a class="el" href="../../d0/d31/structVirtualDnsConfig.html">VirtualDnsConfig</a> *vdns)</td></tr>
@@ -159,6 +160,10 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a235b452f68575d6c0908a99b26598ae5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a5337e8af646efdc8b541b2c3fe865606"><td class="memItemLeft" align="right" valign="top">const std::string &amp;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d00/classNamedConfig.html#a5337e8af646efdc8b541b2c3fe865606">named_sessionkey_file</a> () const</td></tr>
 <tr class="separator:a5337e8af646efdc8b541b2c3fe865606"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af4b6afb6f07799e1639370735bfd165d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d00/classNamedConfig.html#af4b6afb6f07799e1639370735bfd165d">EnableRollingReconfig</a> (const std::string &amp;zookeeper_servers, const std::string &amp;group, const std::string &amp;hostname, int named_port)</td></tr>
+<tr class="separator:af4b6afb6f07799e1639370735bfd165d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a27f9f9313da73ef13568fe820021ad2e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d00/classNamedConfig.html#a27f9f9313da73ef13568fe820021ad2e">IsReconfigPending</a> () const</td></tr>
+<tr class="separator:a27f9f9313da73ef13568fe820021ad2e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
@@ -190,6 +195,12 @@ Static Public Attributes</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
+<tr class="memitem:aa243b215b3b5732758963b22ce4fbb9c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d00/classNamedConfig.html#aa243b215b3b5732758963b22ce4fbb9c">EnableRollingReconfig</a> (<a class="el" href="../../d3/dd4/classRollingLock.html">RollingLock</a> *lock, const std::function&lt; bool(const std::function&lt; bool()&gt; &amp;, int, std::string *)&gt; &amp;ready)</td></tr>
+<tr class="separator:aa243b215b3b5732758963b22ce4fbb9c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abb6f726d07aa7eae51ecd79ca4342340"><td class="memItemLeft" align="right" valign="top">virtual std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d00/classNamedConfig.html#abb6f726d07aa7eae51ecd79ca4342340">GetApplyCommand</a> (bool *helper_script) const</td></tr>
+<tr class="separator:abb6f726d07aa7eae51ecd79ca4342340"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8b3f7043e31a39205c6e9b27a49f6682"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d00/classNamedConfig.html#a8b3f7043e31a39205c6e9b27a49f6682">ApplyNamedConf</a> ()</td></tr>
+<tr class="separator:a8b3f7043e31a39205c6e9b27a49f6682"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8e499c149db82c0743528e3235b1a664"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d00/classNamedConfig.html#a8e499c149db82c0743528e3235b1a664">CreateRndcConf</a> ()</td></tr>
 <tr class="separator:a8e499c149db82c0743528e3235b1a664"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afc1cd5e29550a0b13e598d5cf05d8383"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d00/classNamedConfig.html#afc1cd5e29550a0b13e598d5cf05d8383">CreateNamedConf</a> (const <a class="el" href="../../d0/d31/structVirtualDnsConfig.html">VirtualDnsConfig</a> *updated_vdns)</td></tr>
@@ -249,6 +260,8 @@ Protected Attributes</h2></td></tr>
 <tr class="separator:a81d8c59c5a750d247024a8754dcd0152"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afcfd805d4c56b716bcd47c462a23c491"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d00/classNamedConfig.html#afcfd805d4c56b716bcd47c462a23c491">all_zone_files_</a></td></tr>
 <tr class="separator:afcfd805d4c56b716bcd47c462a23c491"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae04ea85b7425cf3dbcf3249ffef65138"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d7/d48/classNamedReconfigurer.html">NamedReconfigurer</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d3/d00/classNamedConfig.html#ae04ea85b7425cf3dbcf3249ffef65138">reconfigurer_</a></td></tr>
+<tr class="separator:ae04ea85b7425cf3dbcf3249ffef65138"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pro-static-attribs"></a>
 Static Protected Attributes</h2></td></tr>
@@ -257,7 +270,7 @@ Static Protected Attributes</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock">
-<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00045">45</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00049">49</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
 </div><h2 class="groupheader">Member Typedef Documentation</h2>
 <a id="a93968ecbb7b825ced2d1556ea2d3096f"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a93968ecbb7b825ced2d1556ea2d3096f">&#9670;&nbsp;</a></span>ZoneViewMap</h2>
@@ -271,7 +284,7 @@ Static Protected Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00048">48</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00052">52</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
 
 </div>
 </div>
@@ -287,7 +300,7 @@ Static Protected Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00049">49</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00053">53</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
 
 </div>
 </div>
@@ -350,7 +363,7 @@ Static Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00069">69</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00073">73</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -364,8 +377,8 @@ Here is the call graph for this function:</div>
 
 </div>
 </div>
-<a id="a558275ed6accacfd3087c09b689a920e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a558275ed6accacfd3087c09b689a920e">&#9670;&nbsp;</a></span>~NamedConfig()</h2>
+<a id="a335e55989e3642db7580e8949e4f7411"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a335e55989e3642db7580e8949e4f7411">&#9670;&nbsp;</a></span>~NamedConfig()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -374,7 +387,7 @@ Here is the call graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">virtual NamedConfig::~NamedConfig </td>
+          <td class="memname">NamedConfig::~NamedConfig </td>
           <td>(</td>
           <td class="paramname"></td><td>)</td>
           <td></td>
@@ -382,12 +395,12 @@ Here is the call graph for this function:</div>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">virtual</span></span>  </td>
+<span class="mlabels"><span class="mlabel">virtual</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00083">83</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00048">48</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
 
 </div>
 </div>
@@ -415,7 +428,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00092">92</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00137">137</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
 
 </div>
 </div>
@@ -443,7 +456,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00067">67</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00112">112</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -490,7 +503,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00098">98</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00143">143</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -542,7 +555,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00345">345</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00413">413</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -556,6 +569,33 @@ Here is the call graph for this function:</div>
 <area shape="rect" href="../../d2/dfa/namespacecontrail.html#ae392c6e5a829075b1288e1ca1420d581" title=" " alt="" coords="879,31,1025,57"/>
 </map>
 </div>
+
+</div>
+</div>
+<a id="a8b3f7043e31a39205c6e9b27a49f6682"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8b3f7043e31a39205c6e9b27a49f6682">&#9670;&nbsp;</a></span>ApplyNamedConf()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NamedConfig::ApplyNamedConf </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00221">221</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
 
 </div>
 </div>
@@ -583,7 +623,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00074">74</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00119">119</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -622,7 +662,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00168">168</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00236">236</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
 
 </div>
 </div>
@@ -649,7 +689,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00181">181</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00249">249</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -703,7 +743,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00398">398</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00466">466</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -746,7 +786,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00087">87</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00132">132</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
 
 </div>
 </div>
@@ -784,7 +824,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00123">123</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00168">168</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -793,6 +833,147 @@ Here is the call graph for this function:</div>
 <area shape="rect" title=" " alt="" coords="5,5,164,32"/>
 <area shape="rect" href="../../d3/d24/structSubnet.html#adc608ad70f86e20648896865a03bfa7a" title=" " alt="" coords="212,5,388,32"/>
 <area shape="rect" href="../../d8/d1a/classBindUtil.html#a66a336f33b3f8c7b5bb8ac51ae69a526" title=" " alt="" coords="436,5,631,32"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="af4b6afb6f07799e1639370735bfd165d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af4b6afb6f07799e1639370735bfd165d">&#9670;&nbsp;</a></span>EnableRollingReconfig() <span class="overload">[1/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NamedConfig::EnableRollingReconfig </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>zookeeper_servers</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>group</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>hostname</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>named_port</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00068">68</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../d3/d00/classNamedConfig_af4b6afb6f07799e1639370735bfd165d_cgraph.png" border="0" usemap="#ad3/d00/classNamedConfig_af4b6afb6f07799e1639370735bfd165d_cgraph" alt=""/></div>
+<map name="ad3/d00/classNamedConfig_af4b6afb6f07799e1639370735bfd165d_cgraph" id="ad3/d00/classNamedConfig_af4b6afb6f07799e1639370735bfd165d_cgraph">
+<area shape="rect" title=" " alt="" coords="5,67,196,108"/>
+<area shape="rect" href="../../d7/d48/classNamedReconfigurer.html#aa65a14d7ab0afc6191534fa63cff6f69" title=" " alt="" coords="244,37,389,79"/>
+<area shape="rect" href="../../d1/de4/named__config_8cc.html#a9144bab42d9b6eb3cd7e6cb6f7262ed3" title=" " alt="" coords="249,103,385,130"/>
+<area shape="rect" href="../../d7/d48/classNamedReconfigurer.html#ad339aab3fa3b439897ccf9d329eef104" title=" " alt="" coords="437,5,583,47"/>
+<area shape="rect" href="../../d7/d48/classNamedReconfigurer.html#a36f057b3954ef04acb74747dde278eaf" title=" " alt="" coords="437,71,583,112"/>
+<area shape="rect" href="../../d7/d48/classNamedReconfigurer.html#aa8ecba3a249b873434d1642164878f02" title=" " alt="" coords="631,5,776,47"/>
+<area shape="rect" href="../../d7/d48/classNamedReconfigurer.html#a6a3d1f8fb80bb45365203398762b3b13" title=" " alt="" coords="824,13,991,39"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="aa243b215b3b5732758963b22ce4fbb9c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa243b215b3b5732758963b22ce4fbb9c">&#9670;&nbsp;</a></span>EnableRollingReconfig() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void NamedConfig::EnableRollingReconfig </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="../../d3/dd4/classRollingLock.html">RollingLock</a> *&#160;</td>
+          <td class="paramname"><em>lock</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::function&lt; bool(const std::function&lt; bool()&gt; &amp;, int, std::string *)&gt; &amp;&#160;</td>
+          <td class="paramname"><em>ready</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00078">78</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../d3/d00/classNamedConfig_aa243b215b3b5732758963b22ce4fbb9c_cgraph.png" border="0" usemap="#ad3/d00/classNamedConfig_aa243b215b3b5732758963b22ce4fbb9c_cgraph" alt=""/></div>
+<map name="ad3/d00/classNamedConfig_aa243b215b3b5732758963b22ce4fbb9c_cgraph" id="ad3/d00/classNamedConfig_aa243b215b3b5732758963b22ce4fbb9c_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,196,47"/>
+<area shape="rect" href="../../d1/de4/named__config_8cc.html#a9144bab42d9b6eb3cd7e6cb6f7262ed3" title=" " alt="" coords="244,13,380,39"/>
+</map>
+</div>
+
+</div>
+</div>
+<a id="abb6f726d07aa7eae51ecd79ca4342340"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abb6f726d07aa7eae51ecd79ca4342340">&#9670;&nbsp;</a></span>GetApplyCommand()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string NamedConfig::GetApplyCommand </td>
+          <td>(</td>
+          <td class="paramtype">bool *&#160;</td>
+          <td class="paramname"><em>helper_script</em></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span><span class="mlabel">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00204">204</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../d3/d00/classNamedConfig_abb6f726d07aa7eae51ecd79ca4342340_cgraph.png" border="0" usemap="#ad3/d00/classNamedConfig_abb6f726d07aa7eae51ecd79ca4342340_cgraph" alt=""/></div>
+<map name="ad3/d00/classNamedConfig_abb6f726d07aa7eae51ecd79ca4342340_cgraph" id="ad3/d00/classNamedConfig_abb6f726d07aa7eae51ecd79ca4342340_cgraph">
+<area shape="rect" title=" " alt="" coords="5,5,229,32"/>
+<area shape="rect" href="../../d0/dd6/classContrailPorts.html#a750fffff63163923ad0a4e03ed0cb11f" title=" " alt="" coords="277,5,440,32"/>
+<area shape="rect" href="../../d0/dd6/classContrailPorts.html#a998de7e7681589c41e90a5781b6d029d" title=" " alt="" coords="488,5,651,32"/>
 </map>
 </div>
 
@@ -821,7 +1002,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00487">487</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00555">555</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
 
 </div>
 </div>
@@ -848,7 +1029,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00084">84</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00088">88</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
 
 </div>
 </div>
@@ -867,7 +1048,7 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00382">382</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00450">450</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
 
 </div>
 </div>
@@ -894,7 +1075,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00106">106</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00110">110</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
 
 </div>
 </div>
@@ -913,7 +1094,7 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00386">386</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00454">454</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
 
 </div>
 </div>
@@ -951,7 +1132,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00371">371</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00439">439</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
 
 </div>
 </div>
@@ -989,7 +1170,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00378">378</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00446">446</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
 
 </div>
 </div>
@@ -1017,7 +1198,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00394">394</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00462">462</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
 
 </div>
 </div>
@@ -1045,7 +1226,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00390">390</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00458">458</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
 
 </div>
 </div>
@@ -1107,7 +1288,26 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00029">29</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00030">30</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
+
+</div>
+</div>
+<a id="a27f9f9313da73ef13568fe820021ad2e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a27f9f9313da73ef13568fe820021ad2e">&#9670;&nbsp;</a></span>IsReconfigPending()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool NamedConfig::IsReconfigPending </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00088">88</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
 
 </div>
 </div>
@@ -1145,7 +1345,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00457">457</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00525">525</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -1195,7 +1395,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00440">440</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00508">508</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -1232,7 +1432,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00109">109</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00113">113</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
 
 </div>
 </div>
@@ -1259,7 +1459,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00110">110</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00114">114</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
 
 </div>
 </div>
@@ -1286,7 +1486,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00111">111</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00115">115</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
 
 </div>
 </div>
@@ -1314,7 +1514,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00358">358</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00426">426</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
 
 </div>
 </div>
@@ -1352,7 +1552,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00364">364</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00432">432</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -1393,7 +1593,7 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00351">351</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00419">419</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
 
 </div>
 </div>
@@ -1412,7 +1612,7 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00048">48</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00093">93</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
 
 </div>
 </div>
@@ -1439,7 +1639,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00042">42</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00043">43</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
 
 </div>
 </div>
@@ -1467,17 +1667,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00143">143</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
-<div class="dynheader">
-Here is the call graph for this function:</div>
-<div class="dyncontent">
-<div class="center"><img src="../../d3/d00/classNamedConfig_a244b90ed7f1f0c11ace45fea652c7e4d_cgraph.png" border="0" usemap="#ad3/d00/classNamedConfig_a244b90ed7f1f0c11ace45fea652c7e4d_cgraph" alt=""/></div>
-<map name="ad3/d00/classNamedConfig_a244b90ed7f1f0c11ace45fea652c7e4d_cgraph" id="ad3/d00/classNamedConfig_a244b90ed7f1f0c11ace45fea652c7e4d_cgraph">
-<area shape="rect" title=" " alt="" coords="5,5,228,32"/>
-<area shape="rect" href="../../d0/dd6/classContrailPorts.html#a750fffff63163923ad0a4e03ed0cb11f" title=" " alt="" coords="276,5,439,32"/>
-<area shape="rect" href="../../d0/dd6/classContrailPorts.html#a998de7e7681589c41e90a5781b6d029d" title=" " alt="" coords="487,5,649,32"/>
-</map>
-</div>
+<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00188">188</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
 
 </div>
 </div>
@@ -1505,7 +1695,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00306">306</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00374">374</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
 
 </div>
 </div>
@@ -1532,7 +1722,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00228">228</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00296">296</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
 
 </div>
 </div>
@@ -1559,7 +1749,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00199">199</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00267">267</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -1595,7 +1785,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00215">215</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00283">283</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -1633,7 +1823,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00246">246</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00314">314</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -1707,7 +1897,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00323">323</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/de4/named__config_8cc_source.html#l00391">391</a> of file <a class="el" href="../../d1/de4/named__config_8cc_source.html">named_config.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -1745,7 +1935,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00147">147</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00166">166</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
 
 </div>
 </div>
@@ -1769,7 +1959,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00145">145</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00164">164</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
 
 </div>
 </div>
@@ -1793,7 +1983,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00137">137</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00156">156</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
 
 </div>
 </div>
@@ -1817,7 +2007,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00139">139</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00158">158</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
 
 </div>
 </div>
@@ -1841,7 +2031,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00138">138</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00157">157</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
 
 </div>
 </div>
@@ -1865,7 +2055,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00141">141</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00160">160</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
 
 </div>
 </div>
@@ -1889,7 +2079,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00144">144</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00163">163</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
 
 </div>
 </div>
@@ -1913,7 +2103,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00140">140</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00159">159</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
 
 </div>
 </div>
@@ -1937,7 +2127,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00051">51</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00055">55</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
 
 </div>
 </div>
@@ -1961,7 +2151,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00053">53</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00057">57</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
 
 </div>
 </div>
@@ -1985,7 +2175,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00052">52</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00056">56</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
 
 </div>
 </div>
@@ -2009,7 +2199,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00056">56</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00060">60</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
 
 </div>
 </div>
@@ -2033,7 +2223,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00057">57</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00061">61</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
 
 </div>
 </div>
@@ -2057,7 +2247,31 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00054">54</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00058">58</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
+
+</div>
+</div>
+<a id="ae04ea85b7425cf3dbcf3249ffef65138"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae04ea85b7425cf3dbcf3249ffef65138">&#9670;&nbsp;</a></span>reconfigurer_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="../../d7/d48/classNamedReconfigurer.html">NamedReconfigurer</a>* NamedConfig::reconfigurer_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00167">167</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
 
 </div>
 </div>
@@ -2081,7 +2295,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00146">146</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00165">165</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
 
 </div>
 </div>
@@ -2105,7 +2319,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00142">142</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00161">161</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
 
 </div>
 </div>
@@ -2129,7 +2343,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00143">143</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00162">162</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
 
 </div>
 </div>
@@ -2153,7 +2367,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00055">55</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00059">59</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
 
 </div>
 </div>
@@ -2177,7 +2391,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00148">148</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00168">168</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
 
 </div>
 </div>
@@ -2201,7 +2415,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00058">58</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d1/d9f/named__config_8h_source.html#l00062">62</a> of file <a class="el" href="../../d1/d9f/named__config_8h_source.html">named_config.h</a>.</p>
 
 </div>
 </div>

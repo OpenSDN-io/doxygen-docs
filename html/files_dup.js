@@ -580,6 +580,7 @@ var files_dup =
     [ "bind_resolver.cc", "d6/d6a/bind__resolver_8cc.html", null ],
     [ "bind_resolver.h", "d4/d54/bind__resolver_8h.html", [
       [ "BindResolver", "d0/d5b/classBindResolver.html", "d0/d5b/classBindResolver" ],
+      [ "SocketContext", "dd/de9/structBindResolver_1_1SocketContext.html", "dd/de9/structBindResolver_1_1SocketContext" ],
       [ "DnsServer", "d9/de2/structBindResolver_1_1DnsServer.html", "d9/de2/structBindResolver_1_1DnsServer" ]
     ] ],
     [ "bind_util.cc", "d6/de1/bind__util_8cc.html", "d6/de1/bind__util_8cc" ],
@@ -1952,11 +1953,15 @@ var files_dup =
       [ "MvpnTable", "da/dd1/classMvpnTable.html", "da/dd1/classMvpnTable" ],
       [ "RequestKey", "d6/d04/structMvpnTable_1_1RequestKey.html", "d6/d04/structMvpnTable_1_1RequestKey" ]
     ] ],
-    [ "named_config.cc", "d1/de4/named__config_8cc.html", null ],
+    [ "named_config.cc", "d1/de4/named__config_8cc.html", "d1/de4/named__config_8cc" ],
     [ "named_config.h", "d1/d9f/named__config_8h.html", [
       [ "BindStatus", "d8/d80/classBindStatus.html", "d8/d80/classBindStatus" ],
       [ "NamedConfig", "d3/d00/classNamedConfig.html", "d3/d00/classNamedConfig" ],
       [ "Defaults", "d2/db9/structNamedConfig_1_1Defaults.html", "d2/db9/structNamedConfig_1_1Defaults" ]
+    ] ],
+    [ "named_reconfig.cc", "d1/df2/named__reconfig_8cc.html", null ],
+    [ "named_reconfig.h", "db/d49/named__reconfig_8h.html", [
+      [ "NamedReconfigurer", "d7/d48/classNamedReconfigurer.html", "d7/d48/classNamedReconfigurer" ]
     ] ],
     [ "ndp_entry.cc", "d7/d77/ndp__entry_8cc.html", "d7/d77/ndp__entry_8cc" ],
     [ "ndp_entry.h", "db/d8f/ndp__entry_8h.html", "db/d8f/ndp__entry_8h" ],
@@ -2364,6 +2369,8 @@ var files_dup =
       [ "RESTData", "d5/dc6/structRestServer_1_1RESTData.html", "d5/dc6/structRestServer_1_1RESTData" ],
       [ "HandlerSpecifier", "d1/d1f/classRestServer_1_1HandlerSpecifier.html", "d1/d1f/classRestServer_1_1HandlerSpecifier" ]
     ] ],
+    [ "rolling_applier.cc", "dc/db7/rolling__applier_8cc.html", null ],
+    [ "rolling_applier.h", "d7/d84/rolling__applier_8h.html", "d7/d84/rolling__applier_8h" ],
     [ "route.cc", "d9/d98/route_8cc.html", null ],
     [ "route.h", "d9/d7f/route_8h.html", [
       [ "Route", "de/df8/classRoute.html", "de/df8/classRoute" ]
@@ -2916,8 +2923,8 @@ var files_dup =
     [ "TFDTransport.h", "d3/d2f/TFDTransport_8h.html", [
       [ "TFDTransport", "d3/d38/classcontrail_1_1sandesh_1_1transport_1_1TFDTransport.html", "d3/d38/classcontrail_1_1sandesh_1_1transport_1_1TFDTransport" ]
     ] ],
-    [ "Thrift.h", "db/d70/Thrift_8h.html", "db/d70/Thrift_8h" ],
     [ "thrift.h", "d9/df8/thrift_8h.html", "d9/df8/thrift_8h" ],
+    [ "Thrift.h", "db/d70/Thrift_8h.html", "db/d70/Thrift_8h" ],
     [ "thrift_binary_protocol.h", "d6/dc0/thrift__binary__protocol_8h.html", "d6/dc0/thrift__binary__protocol_8h" ],
     [ "thrift_fake_transport.h", "df/dfa/thrift__fake__transport_8h.html", "df/dfa/thrift__fake__transport_8h" ],
     [ "thrift_file_transport.h", "df/dbe/thrift__file__transport_8h.html", "df/dbe/thrift__file__transport_8h" ],
@@ -3354,6 +3361,8 @@ var files_dup =
       ] ],
       [ "XmppStrMessage", "d7/d3f/structXmppStream_1_1XmppStrMessage.html", "d7/d3f/structXmppStream_1_1XmppStrMessage" ]
     ] ],
+    [ "zk_lock.cc", "d8/db6/zk__lock_8cc.html", null ],
+    [ "zk_lock.h", "da/d72/zk__lock_8h.html", "da/d72/zk__lock_8h" ],
     [ "zookeeper_client.cc", "db/d65/zookeeper__client_8cc.html", "db/d65/zookeeper__client_8cc" ],
     [ "zookeeper_client.h", "d8/d6a/zookeeper__client_8h.html", "d8/d6a/zookeeper__client_8h" ],
     [ "zookeeper_client_impl.h", "da/d13/zookeeper__client__impl_8h.html", [

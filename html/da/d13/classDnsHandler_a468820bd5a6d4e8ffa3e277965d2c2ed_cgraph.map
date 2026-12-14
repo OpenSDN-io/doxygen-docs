@@ -1,52 +1,52 @@
 <map id="DnsHandler::HandleRetryExpiry" name="DnsHandler::HandleRetryExpiry">
-<area shape="rect" id="node1" title=" " alt="" coords="5,1553,216,1580"/>
-<area shape="rect" id="node2" href="$df/da5/classProtoHandler.html#a03df49b4b402cfca884456abdd216160" title=" " alt="" coords="1036,1072,1175,1099"/>
-<area shape="rect" id="node3" href="$da/d13/classDnsHandler.html#a3d87b655d9419c7f7d92566bcbbc8f50" title=" " alt="" coords="538,1452,697,1479"/>
-<area shape="rect" id="node4" href="$da/d13/classDnsHandler.html#a71994d53872bfd4cc396f1ccdf3b2f27" title=" " alt="" coords="277,1605,461,1646"/>
-<area shape="rect" id="node5" href="$d6/df7/classDnsProto.html#af16d43599c0e1424b2129552d39d224d" title=" " alt="" coords="283,1671,456,1697"/>
+<area shape="rect" id="node1" title=" " alt="" coords="5,1680,216,1707"/>
+<area shape="rect" id="node2" href="$df/da5/classProtoHandler.html#a03df49b4b402cfca884456abdd216160" title=" " alt="" coords="1036,1123,1175,1149"/>
+<area shape="rect" id="node3" href="$da/d13/classDnsHandler.html#a3d87b655d9419c7f7d92566bcbbc8f50" title=" " alt="" coords="538,1553,697,1580"/>
+<area shape="rect" id="node4" href="$da/d13/classDnsHandler.html#a71994d53872bfd4cc396f1ccdf3b2f27" title=" " alt="" coords="277,1757,461,1798"/>
+<area shape="rect" id="node5" href="$d6/df7/classDnsProto.html#af16d43599c0e1424b2129552d39d224d" title=" " alt="" coords="283,1823,456,1849"/>
 <area shape="rect" id="node6" href="$d8/dfe/classAgent.html#a0346274c6f2b7f16c5eb0ebe0470277e" title=" " alt="" coords="1035,1477,1175,1504"/>
-<area shape="rect" id="node7" href="$d6/df7/classDnsProto.html#a72e9cdb3ce6cf856c3420da8c4676c65" title=" " alt="" coords="264,1721,475,1748"/>
-<area shape="rect" id="node8" href="$d6/df7/classDnsProto.html#ad7d8512f38db973c4597f9bb680fcadf" title=" " alt="" coords="267,1773,471,1814"/>
-<area shape="rect" id="node9" href="$da/d13/classDnsHandler.html#a0663a5fbf8d533ad04f895a01bef6e4f" title=" " alt="" coords="528,1503,707,1529"/>
-<area shape="rect" id="node10" href="$d6/df7/classDnsProto.html#aa6d065e5289059d791e7bf60e09af11a" title=" " alt="" coords="269,1839,469,1865"/>
-<area shape="rect" id="node11" href="$da/d13/classDnsHandler.html#a59c4a8dbaea54ecaf73364e9d2dfd0b1" title=" " alt="" coords="523,1097,712,1124"/>
-<area shape="rect" id="node48" href="$da/d13/classDnsHandler.html#a8a7a41f3f85da8884b23e1755a886865" title=" " alt="" coords="277,1365,462,1406"/>
-<area shape="rect" id="node12" href="$d6/df7/classDnsProto.html#ac1f7cbe0dea13784ccbfea88dbdb3486" title=" " alt="" coords="785,1148,953,1175"/>
-<area shape="rect" id="node13" href="$d8/d1a/classBindUtil.html#a1228d61f094bf4864c4171c4eeeabdcf" title=" " alt="" coords="787,1199,952,1225"/>
-<area shape="rect" id="node14" href="$dc/dea/classTimer.html#a18a9ec123397a973c72243c8372c237f" title=" " alt="" coords="818,616,921,643"/>
-<area shape="rect" id="node32" href="$d6/df7/classDnsProto.html#a039580312a6da053d2855ff9f08b1436" title=" " alt="" coords="787,1351,952,1377"/>
-<area shape="rect" id="node33" href="$d6/df7/classDnsProto.html#a9074b701caf3d9e38984f3da57f3e2c0" title=" " alt="" coords="771,1401,968,1428"/>
-<area shape="rect" id="node34" href="$da/d13/classDnsHandler.html#aa0b00e82d3a2a27a8d658c51619f78cd" title=" " alt="" coords="767,793,971,820"/>
-<area shape="rect" id="node35" href="$d6/df7/classDnsProto.html#a09e590cb16410692c80a392a552735ed" title=" " alt="" coords="786,844,953,871"/>
-<area shape="rect" id="node36" href="$d6/df7/classDnsProto.html#a573cb759aba6cc90a3eb3569dfdedb04" title=" " alt="" coords="760,945,979,972"/>
-<area shape="rect" id="node37" href="$d6/df7/classDnsProto.html#aaf31a3db2f1f6585a8728e73ae62efb2" title=" " alt="" coords="792,996,947,1023"/>
-<area shape="rect" id="node38" href="$d0/d5b/classBindResolver.html#a784fbf313fe05a09e6e70cc427b21baf" title=" " alt="" coords="791,1047,947,1073"/>
-<area shape="rect" id="node39" href="$dc/dea/classTimer.html#a884738fb312e353e7d89fce007f02485" title=" " alt="" coords="823,692,915,719"/>
-<area shape="rect" id="node43" href="$d6/df7/classDnsProto.html#ab2e80968f45d4d333cd9c928977b7807" title=" " alt="" coords="805,1097,933,1124"/>
-<area shape="rect" id="node44" href="$da/d13/classDnsHandler.html#a8c6bac72366d8092968368237973ea58" title=" " alt="" coords="784,1300,955,1327"/>
-<area shape="rect" id="node15" href="$df/ddc/classTaskScheduler.html#adc75dda98486053fdcc079259a069dba" title="Cancels a Task that can be in RUN/WAIT state. The caller needs to ensure that the task exists when Ca..." alt="" coords="1027,351,1183,377"/>
-<area shape="rect" id="node29" href="$df/ddc/classTaskScheduler.html#a951ae2a1d1b7700618defdcc1ea53a70" title=" " alt="" coords="1240,680,1427,707"/>
-<area shape="rect" id="node31" href="$dc/dea/classTimer.html#a17836a643bf23f904ba878379bdb6d66" title=" " alt="" coords="1048,655,1163,681"/>
-<area shape="rect" id="node16" href="$d9/daa/classTaskEntry.html#ad1e299ed899484cf3345fd5796faa9f4" title="Adds a task to deferq_. Only one task of a given instance goes into deferq_ for its policies." alt="" coords="1249,427,1417,453"/>
-<area shape="rect" id="node17" href="$d1/d72/classTaskGroup.html#a7b09b746cd37fd33b6e66ec612aba7b0" title="Add task to deferq_ Only one task of a given instance goes into deferq_ for its policies." alt="" coords="1247,477,1419,504"/>
-<area shape="rect" id="node18" href="$d9/daa/classTaskEntry.html#ac00fd1b95fc5639c9fe784b7c87f618e" title="Deletes a task from deferq_." alt="" coords="1234,528,1433,555"/>
-<area shape="rect" id="node19" href="$d1/d72/classTaskGroup.html#a5a2a8cedf0b9eb9c19b1dbd8e0b23101" title="Delete task from deferq_." alt="" coords="1232,579,1435,605"/>
-<area shape="rect" id="node20" href="$d9/daa/classTaskEntry.html#a0a22e1c5b06a2edd312872eab4c00e63" title=" " alt="" coords="1237,629,1430,656"/>
-<area shape="rect" id="node21" href="$d1/d72/classTaskGroup.html#a9603ac4fad9d7c6d6ee28fe89aaa9011" title=" " alt="" coords="1238,5,1429,32"/>
-<area shape="rect" id="node22" href="$d9/daa/classTaskEntry.html#a26a37e37bbbfb17a1c756149e94c435d" title=" " alt="" coords="1258,56,1409,83"/>
-<area shape="rect" id="node23" href="$d1/d72/classTaskGroup.html#a6f583e0f79fdda4c333fa1d2631e734b" title=" " alt="" coords="1256,107,1411,133"/>
-<area shape="rect" id="node24" href="$df/ddc/classTaskScheduler.html#aa2450ffe71d1f61ce6edb05b24181c18" title="Query TaskEntry for a task&#45;id and task&#45;instance." alt="" coords="1243,209,1423,250"/>
-<area shape="rect" id="node25" href="$df/ddc/classTaskScheduler.html#a3ab2594ccd7ae1114f15b17954b1081e" title="Query TaskGroup for a task_id.Assumes valid entry is present for task_id." alt="" coords="1494,179,1674,221"/>
-<area shape="rect" id="node26" href="$d6/d9c/classTask.html#aa79d027f39885d32a58754b3aa7acf82" title="Returns the code ID of this task." alt="" coords="1266,275,1401,301"/>
-<area shape="rect" id="node27" href="$d6/d9c/classTask.html#aaeaeb071eac555ab3e4c211a04838457" title="Returns the data ID of this task." alt="" coords="1268,325,1399,352"/>
-<area shape="rect" id="node28" href="$d9/daa/classTaskEntry.html#ada5e66d0e7cc9226a4362826c2a83710" title=" " alt="" coords="1258,376,1409,403"/>
-<area shape="rect" id="node30" href="$df/ddc/classTaskScheduler.html#a51698e1056f0a1694680e8fc9481a2c8" title="TaskScheduler constructor. TBB assumes it can use the &quot;thread&quot; invoking tbb::scheduler can be used fo..." alt="" coords="1483,680,1685,707"/>
-<area shape="rect" id="node40" href="$dc/dea/classTimer.html#ad2ba96910994cdf5e2374fff710faa83" title=" " alt="" coords="1029,705,1182,732"/>
-<area shape="rect" id="node42" href="$dc/dea/classTimer.html#aef17b80e215a73272b170b15b7d559fa" title=" " alt="" coords="1061,756,1149,783"/>
-<area shape="rect" id="node41" href="$df/ddc/classTaskScheduler.html#a5f93f3e598f38ca60fbe8e9d159bb633" title="Enqueues a task for running. Starts task if all policy rules are met else puts task in waitq...." alt="" coords="1250,731,1417,757"/>
-<area shape="rect" id="node45" href="$d6/df7/classDnsProto.html#a5e3f1bfa897d417146124d3d71d83267" title=" " alt="" coords="1027,1300,1184,1327"/>
-<area shape="rect" id="node46" href="$d8/dfe/classAgent.html#af787ed7e0bd4a146b543158be03fcc85" title=" " alt="" coords="1292,1325,1375,1352"/>
-<area shape="rect" id="node47" href="$d3/d55/classPktModule.html#a702e512b54931edf89b116338fcb240f" title=" " alt="" coords="1254,1275,1413,1301"/>
-<area shape="rect" id="node49" href="$d6/df7/classDnsProto.html#a4590e50bee0131b14e5dd1cc87448393" title=" " alt="" coords="543,1351,692,1377"/>
-<area shape="rect" id="node50" href="$da/d13/classDnsHandler.html#a1310cd44074e1860cb399e2163dbd7c9" title=" " alt="" coords="538,1199,697,1225"/>
+<area shape="rect" id="node7" href="$d6/df7/classDnsProto.html#ab52500e9403933b1d8dd4c82f6c19699" title=" " alt="" coords="264,1873,475,1900"/>
+<area shape="rect" id="node8" href="$d6/df7/classDnsProto.html#afb0832dfd01ecd1729f06055d8ba403e" title=" " alt="" coords="267,1925,471,1966"/>
+<area shape="rect" id="node9" href="$da/d13/classDnsHandler.html#a0663a5fbf8d533ad04f895a01bef6e4f" title=" " alt="" coords="528,1604,707,1631"/>
+<area shape="rect" id="node10" href="$d6/df7/classDnsProto.html#aa6d065e5289059d791e7bf60e09af11a" title=" " alt="" coords="269,1991,469,2017"/>
+<area shape="rect" id="node11" href="$d6/df7/classDnsProto.html#a73188fb6bca19105b6be5b421fd6ecd7" title=" " alt="" coords="775,1604,963,1631"/>
+<area shape="rect" id="node12" href="$da/d13/classDnsHandler.html#affc282be779f713af992f879dafc1727" title=" " alt="" coords="523,1123,712,1149"/>
+<area shape="rect" id="node48" href="$da/d13/classDnsHandler.html#a8a7a41f3f85da8884b23e1755a886865" title=" " alt="" coords="277,1466,462,1507"/>
+<area shape="rect" id="node13" href="$d6/df7/classDnsProto.html#aede77bf320310342de1547cf41b67a95" title=" " alt="" coords="785,1199,953,1225"/>
+<area shape="rect" id="node14" href="$d8/d1a/classBindUtil.html#a1228d61f094bf4864c4171c4eeeabdcf" title=" " alt="" coords="787,1249,952,1276"/>
+<area shape="rect" id="node15" href="$dc/dea/classTimer.html#a18a9ec123397a973c72243c8372c237f" title=" " alt="" coords="818,616,921,643"/>
+<area shape="rect" id="node33" href="$d6/df7/classDnsProto.html#a066e2f97fc77643e1a2185da767b63a3" title=" " alt="" coords="787,1300,952,1327"/>
+<area shape="rect" id="node34" href="$d6/df7/classDnsProto.html#ac576f02d55179047ffcb1e283a774e9f" title=" " alt="" coords="771,793,968,820"/>
+<area shape="rect" id="node35" href="$da/d13/classDnsHandler.html#aa0b00e82d3a2a27a8d658c51619f78cd" title=" " alt="" coords="767,844,971,871"/>
+<area shape="rect" id="node36" href="$d6/df7/classDnsProto.html#a09e590cb16410692c80a392a552735ed" title=" " alt="" coords="786,945,953,972"/>
+<area shape="rect" id="node37" href="$d6/df7/classDnsProto.html#a4a02d7b86dbd0f71f180e5469a283034" title=" " alt="" coords="760,996,979,1023"/>
+<area shape="rect" id="node38" href="$d6/df7/classDnsProto.html#aaf31a3db2f1f6585a8728e73ae62efb2" title=" " alt="" coords="792,1047,947,1073"/>
+<area shape="rect" id="node39" href="$d0/d5b/classBindResolver.html#a784fbf313fe05a09e6e70cc427b21baf" title=" " alt="" coords="791,1097,947,1124"/>
+<area shape="rect" id="node40" href="$dc/dea/classTimer.html#a884738fb312e353e7d89fce007f02485" title=" " alt="" coords="823,692,915,719"/>
+<area shape="rect" id="node44" href="$d6/df7/classDnsProto.html#ab2e80968f45d4d333cd9c928977b7807" title=" " alt="" coords="805,1148,933,1175"/>
+<area shape="rect" id="node45" href="$da/d13/classDnsHandler.html#af1ca3dac83c9e1e2f81fbe00404f588a" title=" " alt="" coords="784,1401,955,1428"/>
+<area shape="rect" id="node16" href="$df/ddc/classTaskScheduler.html#adc75dda98486053fdcc079259a069dba" title="Cancels a Task that can be in RUN/WAIT state. The caller needs to ensure that the task exists when Ca..." alt="" coords="1027,351,1183,377"/>
+<area shape="rect" id="node30" href="$df/ddc/classTaskScheduler.html#a951ae2a1d1b7700618defdcc1ea53a70" title=" " alt="" coords="1240,680,1427,707"/>
+<area shape="rect" id="node32" href="$dc/dea/classTimer.html#a17836a643bf23f904ba878379bdb6d66" title=" " alt="" coords="1048,655,1163,681"/>
+<area shape="rect" id="node17" href="$d9/daa/classTaskEntry.html#ad1e299ed899484cf3345fd5796faa9f4" title="Adds a task to deferq_. Only one task of a given instance goes into deferq_ for its policies." alt="" coords="1249,325,1417,352"/>
+<area shape="rect" id="node18" href="$d1/d72/classTaskGroup.html#a7b09b746cd37fd33b6e66ec612aba7b0" title="Add task to deferq_ Only one task of a given instance goes into deferq_ for its policies." alt="" coords="1247,376,1419,403"/>
+<area shape="rect" id="node19" href="$d9/daa/classTaskEntry.html#ac00fd1b95fc5639c9fe784b7c87f618e" title="Deletes a task from deferq_." alt="" coords="1234,427,1433,453"/>
+<area shape="rect" id="node20" href="$d1/d72/classTaskGroup.html#a5a2a8cedf0b9eb9c19b1dbd8e0b23101" title="Delete task from deferq_." alt="" coords="1232,477,1435,504"/>
+<area shape="rect" id="node21" href="$d9/daa/classTaskEntry.html#a0a22e1c5b06a2edd312872eab4c00e63" title=" " alt="" coords="1237,528,1430,555"/>
+<area shape="rect" id="node22" href="$d1/d72/classTaskGroup.html#a9603ac4fad9d7c6d6ee28fe89aaa9011" title=" " alt="" coords="1238,579,1429,605"/>
+<area shape="rect" id="node23" href="$d9/daa/classTaskEntry.html#a26a37e37bbbfb17a1c756149e94c435d" title=" " alt="" coords="1258,629,1409,656"/>
+<area shape="rect" id="node24" href="$d1/d72/classTaskGroup.html#a6f583e0f79fdda4c333fa1d2631e734b" title=" " alt="" coords="1256,5,1411,32"/>
+<area shape="rect" id="node25" href="$df/ddc/classTaskScheduler.html#aa2450ffe71d1f61ce6edb05b24181c18" title="Query TaskEntry for a task&#45;id and task&#45;instance." alt="" coords="1243,107,1423,149"/>
+<area shape="rect" id="node26" href="$df/ddc/classTaskScheduler.html#a3ab2594ccd7ae1114f15b17954b1081e" title="Query TaskGroup for a task_id.Assumes valid entry is present for task_id." alt="" coords="1494,78,1674,119"/>
+<area shape="rect" id="node27" href="$d6/d9c/classTask.html#aa79d027f39885d32a58754b3aa7acf82" title="Returns the code ID of this task." alt="" coords="1266,173,1401,200"/>
+<area shape="rect" id="node28" href="$d6/d9c/classTask.html#aaeaeb071eac555ab3e4c211a04838457" title="Returns the data ID of this task." alt="" coords="1268,224,1399,251"/>
+<area shape="rect" id="node29" href="$d9/daa/classTaskEntry.html#ada5e66d0e7cc9226a4362826c2a83710" title=" " alt="" coords="1258,275,1409,301"/>
+<area shape="rect" id="node31" href="$df/ddc/classTaskScheduler.html#a51698e1056f0a1694680e8fc9481a2c8" title="TaskScheduler constructor. TBB assumes it can use the &quot;thread&quot; invoking tbb::scheduler can be used fo..." alt="" coords="1483,680,1685,707"/>
+<area shape="rect" id="node41" href="$dc/dea/classTimer.html#ad2ba96910994cdf5e2374fff710faa83" title=" " alt="" coords="1029,705,1182,732"/>
+<area shape="rect" id="node43" href="$dc/dea/classTimer.html#aef17b80e215a73272b170b15b7d559fa" title=" " alt="" coords="1061,756,1149,783"/>
+<area shape="rect" id="node42" href="$df/ddc/classTaskScheduler.html#a5f93f3e598f38ca60fbe8e9d159bb633" title="Enqueues a task for running. Starts task if all policy rules are met else puts task in waitq...." alt="" coords="1250,731,1417,757"/>
+<area shape="rect" id="node46" href="$d6/df7/classDnsProto.html#a0f7aa3ce6077647767b93c681b18b47e" title=" " alt="" coords="1027,1401,1184,1428"/>
+<area shape="rect" id="node47" href="$d8/dfe/classAgent.html#af787ed7e0bd4a146b543158be03fcc85" title=" " alt="" coords="1292,1401,1375,1428"/>
+<area shape="rect" id="node49" href="$d6/df7/classDnsProto.html#a4590e50bee0131b14e5dd1cc87448393" title=" " alt="" coords="543,1401,692,1428"/>
+<area shape="rect" id="node50" href="$da/d13/classDnsHandler.html#a1310cd44074e1860cb399e2163dbd7c9" title=" " alt="" coords="538,1452,697,1479"/>
 </map>

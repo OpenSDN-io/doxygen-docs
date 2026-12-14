@@ -2305,6 +2305,8 @@ var hierarchy =
       [ "KSyncLinuxVrfObject", "dd/d85/classKSyncLinuxVrfObject.html", null ]
     ] ],
     [ "etcdserverpb::KV", "d5/dd0/classetcdserverpb_1_1KV.html", null ],
+    [ "L2GraceGarpCtx", "d2/de3/structL2GraceGarpCtx.html", null ],
+    [ "L2GraceGarpTarget", "de/d7c/structL2GraceGarpTarget.html", null ],
     [ "L4PortBitmap", "df/d22/structL4PortBitmap.html", null ],
     [ "LabelBlock", "dc/d2b/classLabelBlock.html", null ],
     [ "LabelBlockManager", "da/dbc/classLabelBlockManager.html", null ],
@@ -2635,6 +2637,7 @@ var hierarchy =
     [ "MyTest", "d0/d1c/classMyTest.html", null ],
     [ "DnsNameEncoder::Name", "de/d34/structDnsNameEncoder_1_1Name.html", null ],
     [ "NamedConfig", "d3/d00/classNamedConfig.html", null ],
+    [ "NamedReconfigurer", "d7/d48/classNamedReconfigurer.html", null ],
     [ "InstanceManager::NamespaceStaleCleaner", "dc/d18/classInstanceManager_1_1NamespaceStaleCleaner.html", null ],
     [ "NdpKey", "d2/d9c/structNdpKey.html", null ],
     [ "aux::NetlinkRequest< T >", "d0/da7/structaux_1_1NetlinkRequest.html", null ],
@@ -2689,6 +2692,8 @@ var hierarchy =
       [ "VRouter", "d7/d3a/classVRouter.html", null ]
     ] ],
     [ "Options", "d6/d72/classOptions.html", null ],
+    [ "RollingApplier::Options", "d1/da2/structRollingApplier_1_1Options.html", null ],
+    [ "ZkLock::Options", "df/d13/structZkLock_1_1Options.html", null ],
     [ "BgpOpenCapabilities::OptMatch", "d7/d43/structBgpOpenCapabilities_1_1OptMatch.html", null ],
     [ "BgpPathAttributeMpErmVpnNlri::OptMatch", "d1/dee/structBgpPathAttributeMpErmVpnNlri_1_1OptMatch.html", null ],
     [ "BgpPathAttributeMpEvpnNlri::OptMatch", "dc/d42/structBgpPathAttributeMpEvpnNlri_1_1OptMatch.html", null ],
@@ -3021,6 +3026,10 @@ var hierarchy =
     [ "BgpSenderPartition::RibState", "d7/d26/classBgpSenderPartition_1_1RibState.html", null ],
     [ "RibUpdateMonitor", "d0/d5f/classRibUpdateMonitor.html", null ],
     [ "authpb::RoleDefaultTypeInternal", "d0/dfd/classauthpb_1_1RoleDefaultTypeInternal.html", null ],
+    [ "RollingApplier", "d4/dc5/classRollingApplier.html", null ],
+    [ "RollingLock", "d3/dd4/classRollingLock.html", [
+      [ "ZkLock", "d8/de9/classZkLock.html", null ]
+    ] ],
     [ "PathPreferenceIntfState::RouteAddrList", "d5/d62/structPathPreferenceIntfState_1_1RouteAddrList.html", null ],
     [ "RouteComparator", "da/d63/structRouteComparator.html", null ],
     [ "RouteContext", "d8/d96/structRouteContext.html", null ],
@@ -3285,6 +3294,7 @@ var hierarchy =
     [ "SmartPointerComparator< KeyType, SmartPointer >", "dd/df9/structSmartPointerComparator.html", null ],
     [ "etcdserverpb::SnapshotRequestDefaultTypeInternal", "d6/dc3/classetcdserverpb_1_1SnapshotRequestDefaultTypeInternal.html", null ],
     [ "etcdserverpb::SnapshotResponseDefaultTypeInternal", "d7/d3a/classetcdserverpb_1_1SnapshotResponseDefaultTypeInternal.html", null ],
+    [ "BindResolver::SocketContext", "dd/de9/structBindResolver_1_1SocketContext.html", null ],
     [ "io::SocketStats", "d2/dfc/structio_1_1SocketStats.html", null ],
     [ "IPeerDebugStats::SocketStats", "de/dad/structIPeerDebugStats_1_1SocketStats.html", null ],
     [ "SourceAs", "db/d5d/classSourceAs.html", null ],

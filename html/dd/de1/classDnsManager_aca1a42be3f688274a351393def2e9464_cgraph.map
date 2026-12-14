@@ -1,14 +1,16 @@
 <map id="DnsManager::ResendRecordsinBatch" name="DnsManager::ResendRecordsinBatch">
-<area shape="rect" id="node1" title=" " alt="" coords="5,49,212,90"/>
-<area shape="rect" id="node2" href="$dc/dea/classTimer.html#ad93f44a498d55194c695da6a977f6dab" title=" " alt="" coords="293,5,424,32"/>
-<area shape="rect" id="node4" href="$dd/de1/classDnsManager.html#a5ad467aaa32cb8d2be06c1cd747040fe" title=" " alt="" coords="268,56,449,83"/>
-<area shape="rect" id="node9" href="$dd/de1/classDnsManager.html#a646945138905a60b4bceebf30d89373a" title=" " alt="" coords="260,132,457,159"/>
-<area shape="rect" id="node3" href="$dc/dea/classTimer.html#aef17b80e215a73272b170b15b7d559fa" title=" " alt="" coords="547,5,635,32"/>
-<area shape="rect" id="node5" href="$d3/dc6/classIndexAllocator.html#a463a0faf09ebb0a0ffc19b2aaaceb51a" title=" " alt="" coords="505,56,676,83"/>
-<area shape="rect" id="node6" href="$d6/dd0/classBitSet.html#a4960c941d5a66d652791e37b4aa209d0" title=" " alt="" coords="724,56,819,83"/>
-<area shape="rect" id="node7" href="$db/d77/bitset_8cc.html#a5b1e6ad393eeef89c3d67e2e46ab4f56" title=" " alt="" coords="867,31,958,57"/>
-<area shape="rect" id="node8" href="$db/d77/bitset_8cc.html#a9c2c73bb96d9b003c6e932558857120d" title=" " alt="" coords="867,81,959,108"/>
-<area shape="rect" id="node10" href="$d8/d1a/classBindUtil.html#acb9e417f978228932c531e8fddab6d68" title=" " alt="" coords="505,107,676,133"/>
-<area shape="rect" id="node11" href="$da/dea/bind__util_8h.html#af80e7a87f05fcaf473ba4c801f321d42" title=" " alt="" coords="527,157,654,184"/>
-<area shape="rect" id="node12" href="$d0/d5b/classBindResolver.html#a784fbf313fe05a09e6e70cc427b21baf" title=" " alt="" coords="513,208,669,235"/>
+<area shape="rect" id="node1" title=" " alt="" coords="5,115,212,156"/>
+<area shape="rect" id="node2" href="$d3/d00/classNamedConfig.html#a8756e037d775fdc3bc3c8a37d10aefd2" title=" " alt="" coords="264,5,475,47"/>
+<area shape="rect" id="node3" href="$d3/d00/classNamedConfig.html#a27f9f9313da73ef13568fe820021ad2e" title=" " alt="" coords="260,71,479,98"/>
+<area shape="rect" id="node4" href="$dc/dea/classTimer.html#ad93f44a498d55194c695da6a977f6dab" title=" " alt="" coords="304,122,435,149"/>
+<area shape="rect" id="node6" href="$dd/de1/classDnsManager.html#a5ad467aaa32cb8d2be06c1cd747040fe" title=" " alt="" coords="279,173,460,199"/>
+<area shape="rect" id="node11" href="$dd/de1/classDnsManager.html#a646945138905a60b4bceebf30d89373a" title=" " alt="" coords="271,249,468,275"/>
+<area shape="rect" id="node5" href="$dc/dea/classTimer.html#aef17b80e215a73272b170b15b7d559fa" title=" " alt="" coords="568,122,656,149"/>
+<area shape="rect" id="node7" href="$d3/dc6/classIndexAllocator.html#a463a0faf09ebb0a0ffc19b2aaaceb51a" title=" " alt="" coords="527,173,697,199"/>
+<area shape="rect" id="node8" href="$d6/dd0/classBitSet.html#a4960c941d5a66d652791e37b4aa209d0" title=" " alt="" coords="745,173,840,199"/>
+<area shape="rect" id="node9" href="$db/d77/bitset_8cc.html#a5b1e6ad393eeef89c3d67e2e46ab4f56" title=" " alt="" coords="889,147,979,174"/>
+<area shape="rect" id="node10" href="$db/d77/bitset_8cc.html#a9c2c73bb96d9b003c6e932558857120d" title=" " alt="" coords="888,198,980,225"/>
+<area shape="rect" id="node12" href="$d8/d1a/classBindUtil.html#acb9e417f978228932c531e8fddab6d68" title=" " alt="" coords="527,223,697,250"/>
+<area shape="rect" id="node13" href="$da/dea/bind__util_8h.html#af80e7a87f05fcaf473ba4c801f321d42" title=" " alt="" coords="549,274,675,301"/>
+<area shape="rect" id="node14" href="$d0/d5b/classBindResolver.html#a784fbf313fe05a09e6e70cc427b21baf" title=" " alt="" coords="534,325,690,351"/>
 </map>

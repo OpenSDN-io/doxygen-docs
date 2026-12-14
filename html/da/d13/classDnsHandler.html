@@ -190,8 +190,8 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a014dd41f2b8ccfdefe64b5f764a5b068"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7df6293bcd0533a87a8a92072a408da3"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d13/classDnsHandler.html#a7df6293bcd0533a87a8a92072a408da3">Run</a> ()</td></tr>
 <tr class="separator:a7df6293bcd0533a87a8a92072a408da3"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a8c6bac72366d8092968368237973ea58"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d13/classDnsHandler.html#a8c6bac72366d8092968368237973ea58">TimerExpiry</a> (uint16_t xid)</td></tr>
-<tr class="separator:a8c6bac72366d8092968368237973ea58"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af1ca3dac83c9e1e2f81fbe00404f588a"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d13/classDnsHandler.html#af1ca3dac83c9e1e2f81fbe00404f588a">TimerExpiry</a> (uint16_t xid, uint16_t socket_index)</td></tr>
+<tr class="separator:af1ca3dac83c9e1e2f81fbe00404f588a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8f187c5be6030cf5eaf978070cc6cc24"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d13/classDnsHandler.html#a8f187c5be6030cf5eaf978070cc6cc24">DefaultDnsResolveHandler</a> (const boost::system::error_code &amp;error, boost_udp::resolver::iterator it, DnsItems::iterator item)</td></tr>
 <tr class="separator:a8f187c5be6030cf5eaf978070cc6cc24"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_classProtoHandler"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classProtoHandler')"><img src="../../closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="../../df/da5/classProtoHandler.html">ProtoHandler</a></td></tr>
@@ -339,8 +339,8 @@ Private Member Functions</h2></td></tr>
 <tr class="separator:a1310cd44074e1860cb399e2163dbd7c9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0663a5fbf8d533ad04f895a01bef6e4f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d13/classDnsHandler.html#a0663a5fbf8d533ad04f895a01bef6e4f">IncrCurrIndex</a> ()</td></tr>
 <tr class="separator:a0663a5fbf8d533ad04f895a01bef6e4f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a59c4a8dbaea54ecaf73364e9d2dfd0b1"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d13/classDnsHandler.html#a59c4a8dbaea54ecaf73364e9d2dfd0b1">SendDnsQuery</a> (<a class="el" href="../../d6/dce/structDnsHandler_1_1DnsResolverInfo.html">DnsResolverInfo</a> *resolver, uint16_t xid)</td></tr>
-<tr class="separator:a59c4a8dbaea54ecaf73364e9d2dfd0b1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:affc282be779f713af992f879dafc1727"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d13/classDnsHandler.html#affc282be779f713af992f879dafc1727">SendDnsQuery</a> (<a class="el" href="../../d6/dce/structDnsHandler_1_1DnsResolverInfo.html">DnsResolverInfo</a> *resolver, uint16_t xid, uint16_t socket_index)</td></tr>
+<tr class="separator:affc282be779f713af992f879dafc1727"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab6d65222832a3159306332de0897d6ab"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../da/d13/classDnsHandler.html#ab6d65222832a3159306332de0897d6ab">DISALLOW_COPY_AND_ASSIGN</a> (<a class="el" href="../../da/d13/classDnsHandler.html">DnsHandler</a>)</td></tr>
 <tr class="separator:ab6d65222832a3159306332de0897d6ab"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
@@ -583,7 +583,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00096">96</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00098">98</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -734,7 +734,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00281">281</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00285">285</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -822,7 +822,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l01070">1070</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l01090">1090</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -908,7 +908,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l01177">1177</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l01197">1197</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
 
 </div>
 </div>
@@ -946,7 +946,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l01161">1161</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l01181">1181</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
 
 </div>
 </div>
@@ -984,7 +984,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l01120">1120</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l01140">1140</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -1040,7 +1040,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l01145">1145</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l01165">1165</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
 
 </div>
 </div>
@@ -1067,62 +1067,62 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00557">557</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00567">567</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="../../da/d13/classDnsHandler_ac790c8c22f5acb039440759688c7220e_cgraph.png" border="0" usemap="#ada/d13/classDnsHandler_ac790c8c22f5acb039440759688c7220e_cgraph" alt=""/></div>
 <map name="ada/d13/classDnsHandler_ac790c8c22f5acb039440759688c7220e_cgraph" id="ada/d13/classDnsHandler_ac790c8c22f5acb039440759688c7220e_cgraph">
-<area shape="rect" title=" " alt="" coords="5,1154,229,1181"/>
-<area shape="rect" href="../../df/da5/classProtoHandler.html#a03df49b4b402cfca884456abdd216160" title=" " alt="" coords="1295,766,1434,793"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a71994d53872bfd4cc396f1ccdf3b2f27" title=" " alt="" coords="783,1539,967,1580"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a039580312a6da053d2855ff9f08b1436" title=" " alt="" coords="1055,690,1220,717"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#aed2a289918850da5e612210d3c2c4ece" title=" " alt="" coords="277,1314,488,1341"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a9074b701caf3d9e38984f3da57f3e2c0" title=" " alt="" coords="1039,741,1236,767"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#af16d43599c0e1424b2129552d39d224d" title=" " alt="" coords="542,1095,715,1122"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#aa0b00e82d3a2a27a8d658c51619f78cd" title=" " alt="" coords="1035,791,1239,818"/>
-<area shape="rect" href="../../d8/d1a/classBindUtil.html#a0444758d056656ad8b2e764f5788167e" title=" " alt="" coords="288,1365,477,1391"/>
-<area shape="rect" href="../../d8/dfe/classAgent.html#a0346274c6f2b7f16c5eb0ebe0470277e" title=" " alt="" coords="1295,1095,1435,1122"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a72e9cdb3ce6cf856c3420da8c4676c65" title=" " alt="" coords="277,1415,488,1442"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#ae5476010b97ef9a81b51986d04960e1c" title=" " alt="" coords="294,1147,471,1188"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#ab674b1dd71d1edf1b4d21675e75b0e4a" title=" " alt="" coords="556,1247,701,1274"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a0663a5fbf8d533ad04f895a01bef6e4f" title=" " alt="" coords="785,842,964,869"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#aa6d065e5289059d791e7bf60e09af11a" title=" " alt="" coords="283,1466,483,1493"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#aac35780ee65db236f919e3ce1a283f75" title=" " alt="" coords="292,1517,473,1559"/>
-<area shape="rect" href="../../d8/d1a/classBindUtil.html#ac22506bf9e098165d244a11d8783ab01" title=" " alt="" coords="286,1583,479,1610"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a8a7a41f3f85da8884b23e1755a886865" title=" " alt="" coords="536,480,721,521"/>
-<area shape="rect" href="../../d8/d1a/classBindUtil.html#a11b0847c7eea1b482597b68f7f7ecb7f" title=" " alt="" coords="781,1487,968,1514"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#add13f2551f9e1ea5f4cb9ed4e73bd99d" title=" " alt="" coords="769,1386,980,1413"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a26aa73e5a86adc36cf35bd8cfe66f39c" title=" " alt="" coords="769,1247,980,1274"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a40c929775f9e23ecfa0522ac603f4a2e" title=" " alt="" coords="783,1437,966,1463"/>
-<area shape="rect" href="../../d5/d12/classPacketBuffer.html#aa300eee51b1479818918a18fb7c153ce" title=" " alt="" coords="1057,1247,1217,1274"/>
-<area shape="rect" href="../../df/da5/classProtoHandler.html#a41828042451de578f355b40425f20778" title=" " alt="" coords="1064,1298,1211,1325"/>
-<area shape="rect" href="../../db/d09/classAgentDBTable.html#a224ced1237aec89a4fb72dd3b0f5be13" title=" " alt="" coords="1050,1349,1225,1391"/>
-<area shape="rect" href="../../d5/da8/structPktInfo.html#adc6291078e8952d318306ea58b3c05c0" title=" " alt="" coords="1063,1466,1211,1493"/>
-<area shape="rect" href="../../df/da5/classProtoHandler.html#afcfb4859972a3febd05f08683edee988" title=" " alt="" coords="1048,1517,1227,1559"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a09e590cb16410692c80a392a552735ed" title=" " alt="" coords="1054,893,1221,919"/>
-<area shape="rect" href="../../d8/dfe/classAgent.html#a0510a6f417119f12186f35008eac3f43" title=" " alt="" coords="1062,1583,1213,1610"/>
-<area shape="rect" href="../../df/da5/classProtoHandler.html#a9e7a6af1a6368b4bcd3fbf756bbecfa8" title=" " alt="" coords="1065,1634,1210,1661"/>
-<area shape="rect" href="../../df/da5/classProtoHandler.html#a2884edb979d2ab93c67eab135863cde0" title=" " alt="" coords="1068,1685,1207,1711"/>
-<area shape="rect" href="../../d5/da8/structPktInfo.html#a970adfab6d3a01f5e63e63abf18c773d" title=" " alt="" coords="1063,1735,1212,1762"/>
-<area shape="rect" href="../../df/da5/classProtoHandler.html#a0490d63958a7202fc6d91970ba3cd083" title=" " alt="" coords="1069,1786,1205,1813"/>
-<area shape="rect" href="../../df/da5/classProtoHandler.html#a414315d3d64bc2703e140718ef3bad17" title=" " alt="" coords="1062,1837,1213,1863"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a236d3b62f0352d4b78b7dd878304a5b6" title=" " alt="" coords="1051,1146,1223,1173"/>
-<area shape="rect" href="../../d9/dca/classDnsNameEncoder.html#a587de2ec9d7b2191e3f5ca04b7019f8f" title=" " alt="" coords="1040,1938,1235,1965"/>
-<area shape="rect" href="../../d8/d1a/classBindUtil.html#a7b3bdb9d096b4147404a396b5ce7a426" title=" " alt="" coords="1066,1887,1209,1914"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a3d87b655d9419c7f7d92566bcbbc8f50" title=" " alt="" coords="795,411,954,438"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a4590e50bee0131b14e5dd1cc87448393" title=" " alt="" coords="800,462,949,489"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a1310cd44074e1860cb399e2163dbd7c9" title=" " alt="" coords="795,57,954,83"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a59c4a8dbaea54ecaf73364e9d2dfd0b1" title=" " alt="" coords="780,513,969,539"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#ac1f7cbe0dea13784ccbfea88dbdb3486" title=" " alt="" coords="1053,437,1221,463"/>
-<area shape="rect" href="../../d8/d1a/classBindUtil.html#a1228d61f094bf4864c4171c4eeeabdcf" title=" " alt="" coords="1055,487,1220,514"/>
-<area shape="rect" href="../../dc/dea/classTimer.html#a18a9ec123397a973c72243c8372c237f" title=" " alt="" coords="1086,538,1189,565"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a573cb759aba6cc90a3eb3569dfdedb04" title=" " alt="" coords="1028,133,1247,159"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#aaf31a3db2f1f6585a8728e73ae62efb2" title=" " alt="" coords="1060,183,1215,210"/>
-<area shape="rect" href="../../d0/d5b/classBindResolver.html#a784fbf313fe05a09e6e70cc427b21baf" title=" " alt="" coords="1059,285,1215,311"/>
-<area shape="rect" href="../../dc/dea/classTimer.html#a884738fb312e353e7d89fce007f02485" title=" " alt="" coords="1091,335,1183,362"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#ab2e80968f45d4d333cd9c928977b7807" title=" " alt="" coords="1073,386,1201,413"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a8c6bac72366d8092968368237973ea58" title=" " alt="" coords="1052,589,1223,615"/>
+<area shape="rect" title=" " alt="" coords="5,993,229,1020"/>
+<area shape="rect" href="../../df/da5/classProtoHandler.html#a03df49b4b402cfca884456abdd216160" title=" " alt="" coords="1299,867,1438,893"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a71994d53872bfd4cc396f1ccdf3b2f27" title=" " alt="" coords="791,379,975,421"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a066e2f97fc77643e1a2185da767b63a3" title=" " alt="" coords="800,931,965,957"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#aed2a289918850da5e612210d3c2c4ece" title=" " alt="" coords="277,699,488,725"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#ac576f02d55179047ffcb1e283a774e9f" title=" " alt="" coords="784,993,981,1020"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#af16d43599c0e1424b2129552d39d224d" title=" " alt="" coords="544,867,717,893"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#aa0b00e82d3a2a27a8d658c51619f78cd" title=" " alt="" coords="781,1120,985,1147"/>
+<area shape="rect" href="../../d8/d1a/classBindUtil.html#a0444758d056656ad8b2e764f5788167e" title=" " alt="" coords="288,917,477,944"/>
+<area shape="rect" href="../../d8/dfe/classAgent.html#a0346274c6f2b7f16c5eb0ebe0470277e" title=" " alt="" coords="1299,1095,1439,1121"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#ab52500e9403933b1d8dd4c82f6c19699" title=" " alt="" coords="277,1019,488,1045"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#ae5476010b97ef9a81b51986d04960e1c" title=" " alt="" coords="294,750,471,791"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#ab674b1dd71d1edf1b4d21675e75b0e4a" title=" " alt="" coords="558,547,703,573"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a0663a5fbf8d533ad04f895a01bef6e4f" title=" " alt="" coords="541,1272,720,1299"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#aa6d065e5289059d791e7bf60e09af11a" title=" " alt="" coords="283,1221,483,1248"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a73188fb6bca19105b6be5b421fd6ecd7" title=" " alt="" coords="789,1171,977,1197"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#aac35780ee65db236f919e3ce1a283f75" title=" " alt="" coords="292,1323,473,1365"/>
+<area shape="rect" href="../../d8/d1a/classBindUtil.html#ac22506bf9e098165d244a11d8783ab01" title=" " alt="" coords="286,1389,479,1416"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a8a7a41f3f85da8884b23e1755a886865" title=" " alt="" coords="290,1542,475,1583"/>
+<area shape="rect" href="../../d8/d1a/classBindUtil.html#a11b0847c7eea1b482597b68f7f7ecb7f" title=" " alt="" coords="789,547,976,573"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#add13f2551f9e1ea5f4cb9ed4e73bd99d" title=" " alt="" coords="777,597,988,624"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a26aa73e5a86adc36cf35bd8cfe66f39c" title=" " alt="" coords="1040,75,1251,101"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a40c929775f9e23ecfa0522ac603f4a2e" title=" " alt="" coords="791,496,974,523"/>
+<area shape="rect" href="../../d5/d12/classPacketBuffer.html#aa300eee51b1479818918a18fb7c153ce" title=" " alt="" coords="1065,699,1225,725"/>
+<area shape="rect" href="../../df/da5/classProtoHandler.html#a41828042451de578f355b40425f20778" title=" " alt="" coords="1072,749,1219,776"/>
+<area shape="rect" href="../../db/d09/classAgentDBTable.html#a224ced1237aec89a4fb72dd3b0f5be13" title=" " alt="" coords="1058,801,1233,842"/>
+<area shape="rect" href="../../d5/da8/structPktInfo.html#adc6291078e8952d318306ea58b3c05c0" title=" " alt="" coords="1071,227,1219,253"/>
+<area shape="rect" href="../../df/da5/classProtoHandler.html#afcfb4859972a3febd05f08683edee988" title=" " alt="" coords="1056,278,1235,319"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a09e590cb16410692c80a392a552735ed" title=" " alt="" coords="1062,1069,1229,1096"/>
+<area shape="rect" href="../../d8/dfe/classAgent.html#a0510a6f417119f12186f35008eac3f43" title=" " alt="" coords="1070,344,1221,371"/>
+<area shape="rect" href="../../df/da5/classProtoHandler.html#a9e7a6af1a6368b4bcd3fbf756bbecfa8" title=" " alt="" coords="1073,395,1218,421"/>
+<area shape="rect" href="../../df/da5/classProtoHandler.html#a2884edb979d2ab93c67eab135863cde0" title=" " alt="" coords="1076,445,1215,472"/>
+<area shape="rect" href="../../d5/da8/structPktInfo.html#a970adfab6d3a01f5e63e63abf18c773d" title=" " alt="" coords="1071,496,1220,523"/>
+<area shape="rect" href="../../df/da5/classProtoHandler.html#a0490d63958a7202fc6d91970ba3cd083" title=" " alt="" coords="1077,547,1213,573"/>
+<area shape="rect" href="../../df/da5/classProtoHandler.html#a414315d3d64bc2703e140718ef3bad17" title=" " alt="" coords="1070,597,1221,624"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a236d3b62f0352d4b78b7dd878304a5b6" title=" " alt="" coords="1059,867,1231,893"/>
+<area shape="rect" href="../../d9/dca/classDnsNameEncoder.html#a587de2ec9d7b2191e3f5ca04b7019f8f" title=" " alt="" coords="1048,125,1243,152"/>
+<area shape="rect" href="../../d8/d1a/classBindUtil.html#a7b3bdb9d096b4147404a396b5ce7a426" title=" " alt="" coords="1074,176,1217,203"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a3d87b655d9419c7f7d92566bcbbc8f50" title=" " alt="" coords="551,1728,710,1755"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a4590e50bee0131b14e5dd1cc87448393" title=" " alt="" coords="556,1779,705,1805"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a1310cd44074e1860cb399e2163dbd7c9" title=" " alt="" coords="551,1829,710,1856"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#affc282be779f713af992f879dafc1727" title=" " alt="" coords="536,1449,725,1476"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#aede77bf320310342de1547cf41b67a95" title=" " alt="" coords="799,1627,967,1653"/>
+<area shape="rect" href="../../d8/d1a/classBindUtil.html#a1228d61f094bf4864c4171c4eeeabdcf" title=" " alt="" coords="800,1677,965,1704"/>
+<area shape="rect" href="../../dc/dea/classTimer.html#a18a9ec123397a973c72243c8372c237f" title=" " alt="" coords="831,1728,934,1755"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a4a02d7b86dbd0f71f180e5469a283034" title=" " alt="" coords="773,1779,992,1805"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#aaf31a3db2f1f6585a8728e73ae62efb2" title=" " alt="" coords="805,1373,960,1400"/>
+<area shape="rect" href="../../d0/d5b/classBindResolver.html#a784fbf313fe05a09e6e70cc427b21baf" title=" " alt="" coords="805,1424,961,1451"/>
+<area shape="rect" href="../../dc/dea/classTimer.html#a884738fb312e353e7d89fce007f02485" title=" " alt="" coords="837,1475,929,1501"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#ab2e80968f45d4d333cd9c928977b7807" title=" " alt="" coords="819,1525,947,1552"/>
 </map>
 </div>
 
@@ -1152,7 +1152,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00214">214</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00218">218</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -1203,11 +1203,11 @@ Here is the call graph for this function:</div>
 <area shape="rect" href="../../d6/df7/classDnsProto.html#a4590e50bee0131b14e5dd1cc87448393" title=" " alt="" coords="539,1397,688,1424"/>
 <area shape="rect" href="../../da/d13/classDnsHandler.html#a0663a5fbf8d533ad04f895a01bef6e4f" title=" " alt="" coords="524,1448,703,1475"/>
 <area shape="rect" href="../../da/d13/classDnsHandler.html#a1310cd44074e1860cb399e2163dbd7c9" title=" " alt="" coords="534,1195,693,1221"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a59c4a8dbaea54ecaf73364e9d2dfd0b1" title=" " alt="" coords="519,1245,708,1272"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#ac1f7cbe0dea13784ccbfea88dbdb3486" title=" " alt="" coords="786,1195,954,1221"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#affc282be779f713af992f879dafc1727" title=" " alt="" coords="519,1245,708,1272"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#aede77bf320310342de1547cf41b67a95" title=" " alt="" coords="786,1195,954,1221"/>
 <area shape="rect" href="../../d8/d1a/classBindUtil.html#a1228d61f094bf4864c4171c4eeeabdcf" title=" " alt="" coords="787,1245,953,1272"/>
 <area shape="rect" href="../../dc/dea/classTimer.html#a18a9ec123397a973c72243c8372c237f" title=" " alt="" coords="819,1296,921,1323"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a039580312a6da053d2855ff9f08b1436" title=" " alt="" coords="787,1347,953,1373"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a066e2f97fc77643e1a2185da767b63a3" title=" " alt="" coords="787,1347,953,1373"/>
 </map>
 </div>
 
@@ -1236,7 +1236,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00550">550</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00560">560</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -1338,7 +1338,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00638">638</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00650">650</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -1403,62 +1403,62 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00520">520</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00530">530</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="../../da/d13/classDnsHandler_afb39b0dfe84c54a6317fdf0f124ec40d_cgraph.png" border="0" usemap="#ada/d13/classDnsHandler_afb39b0dfe84c54a6317fdf0f124ec40d_cgraph" alt=""/></div>
 <map name="ada/d13/classDnsHandler_afb39b0dfe84c54a6317fdf0f124ec40d_cgraph" id="ada/d13/classDnsHandler_afb39b0dfe84c54a6317fdf0f124ec40d_cgraph">
-<area shape="rect" title=" " alt="" coords="5,688,199,715"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#ac790c8c22f5acb039440759688c7220e" title=" " alt="" coords="247,1155,471,1181"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a3f243a6a3f99670d4f638a1f5ebb0607" title=" " alt="" coords="267,681,450,722"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a497516dd54abcfd7ebdf6404b3ca5f9b" title=" " alt="" coords="519,345,729,372"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a468820bd5a6d4e8ffa3e277965d2c2ed" title=" " alt="" coords="253,1699,464,1725"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a90137bca7b32337ea29fb60ccf54d8a7" title=" " alt="" coords="533,548,715,575"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a4ef35eb6964a0fb552c842f718f9e6d4" title=" " alt="" coords="267,1750,450,1791"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a213bad7a17ca1daa286b9e29935b485c" title=" " alt="" coords="794,53,950,80"/>
-<area shape="rect" href="../../df/da5/classProtoHandler.html#a03df49b4b402cfca884456abdd216160" title=" " alt="" coords="1311,965,1450,992"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a71994d53872bfd4cc396f1ccdf3b2f27" title=" " alt="" coords="1028,1321,1212,1362"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a039580312a6da053d2855ff9f08b1436" title=" " alt="" coords="1037,1488,1203,1515"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#aed2a289918850da5e612210d3c2c4ece" title=" " alt="" coords="519,899,729,925"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a9074b701caf3d9e38984f3da57f3e2c0" title=" " alt="" coords="1021,1589,1219,1616"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#af16d43599c0e1424b2129552d39d224d" title=" " alt="" coords="785,1016,959,1043"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#aa0b00e82d3a2a27a8d658c51619f78cd" title=" " alt="" coords="1018,1016,1222,1043"/>
-<area shape="rect" href="../../d8/d1a/classBindUtil.html#a0444758d056656ad8b2e764f5788167e" title=" " alt="" coords="777,852,967,879"/>
-<area shape="rect" href="../../d8/dfe/classAgent.html#a0346274c6f2b7f16c5eb0ebe0470277e" title=" " alt="" coords="1311,813,1451,840"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a72e9cdb3ce6cf856c3420da8c4676c65" title=" " alt="" coords="519,1488,729,1515"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#ae5476010b97ef9a81b51986d04960e1c" title=" " alt="" coords="535,1118,713,1159"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#ab674b1dd71d1edf1b4d21675e75b0e4a" title=" " alt="" coords="799,1184,945,1211"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a0663a5fbf8d533ad04f895a01bef6e4f" title=" " alt="" coords="783,1437,961,1464"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#aa6d065e5289059d791e7bf60e09af11a" title=" " alt="" coords="524,1539,724,1565"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#aac35780ee65db236f919e3ce1a283f75" title=" " alt="" coords="533,950,715,991"/>
-<area shape="rect" href="../../d8/d1a/classBindUtil.html#ac22506bf9e098165d244a11d8783ab01" title=" " alt="" coords="527,1016,721,1043"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a8a7a41f3f85da8884b23e1755a886865" title=" " alt="" coords="531,1691,717,1733"/>
-<area shape="rect" href="../../d8/d1a/classBindUtil.html#a11b0847c7eea1b482597b68f7f7ecb7f" title=" " alt="" coords="1027,1269,1213,1296"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#add13f2551f9e1ea5f4cb9ed4e73bd99d" title=" " alt="" coords="1015,965,1225,992"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a26aa73e5a86adc36cf35bd8cfe66f39c" title=" " alt="" coords="1015,1168,1225,1195"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a40c929775f9e23ecfa0522ac603f4a2e" title=" " alt="" coords="1029,1219,1211,1245"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a3d87b655d9419c7f7d92566bcbbc8f50" title=" " alt="" coords="793,1808,951,1835"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a4590e50bee0131b14e5dd1cc87448393" title=" " alt="" coords="1306,547,1455,573"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a1310cd44074e1860cb399e2163dbd7c9" title=" " alt="" coords="793,1601,951,1628"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a59c4a8dbaea54ecaf73364e9d2dfd0b1" title=" " alt="" coords="777,1703,967,1729"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#ac1f7cbe0dea13784ccbfea88dbdb3486" title=" " alt="" coords="1036,1741,1204,1768"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a08b1eaedffc9bb5866749fdf762a3f2e" title=" " alt="" coords="527,681,721,722"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#ac95cdcb932383ab03cd848cac4cb854c" title=" " alt="" coords="1023,712,1217,739"/>
-<area shape="rect" href="../../d8/dfe/classAgent.html#a3f2f00dc400a1d6fbcbfa14f75714424" title=" " alt="" coords="1032,560,1208,587"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a504e22ef1302d180ae5d6b5480c0b294" title=" " alt="" coords="1017,155,1223,181"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a8351eddc69a79b60876b001d8b8879e8" title=" " alt="" coords="801,447,943,473"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a683679e0bbda18e3ae70a868136232ac" title=" " alt="" coords="1045,104,1195,131"/>
-<area shape="rect" href="../../db/dfa/classDnsAgentXmpp.html#a79bf9946d37d3cd812cfd3da5b5d416a" title=" " alt="" coords="1273,115,1488,157"/>
-<area shape="rect" href="../../d5/d06/classAgentDnsXmppChannel.html#ab8d313e9a0a1183c66d1b602d565b623" title=" " alt="" coords="1299,181,1462,222"/>
-<area shape="rect" href="../../d8/dfe/classAgent.html#a5530aaeb8613a0e0f594a21099522ae7" title=" " alt="" coords="1310,246,1451,287"/>
-<area shape="rect" href="../../d5/d06/classAgentDnsXmppChannel.html#a119badb54ea53b6d49df6f7bad7d2075" title=" " alt="" coords="1299,50,1462,91"/>
-<area shape="rect" href="../../de/d3d/structDnsUpdateData.html#a26714565a7f15827341e2dc98c931d22" title=" " alt="" coords="1034,307,1206,333"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a95abb121979f68f397de51a19ea300a2" title=" " alt="" coords="1021,357,1219,384"/>
-<area shape="rect" href="../../de/d3d/structDnsUpdateData.html#a61e1111836d69d73e0bd8ea501f63613" title=" " alt="" coords="1035,408,1205,435"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#afc691ea1aed2d495a4c09699c429f8b3" title=" " alt="" coords="1020,611,1220,637"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#ad7d8512f38db973c4597f9bb680fcadf" title=" " alt="" coords="522,1910,726,1951"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a09993e5352ad47c61bbaa6c00c067010" title=" " alt="" coords="791,548,953,575"/>
+<area shape="rect" title=" " alt="" coords="5,830,199,857"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#ac790c8c22f5acb039440759688c7220e" title=" " alt="" coords="247,1326,471,1353"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a3f243a6a3f99670d4f638a1f5ebb0607" title=" " alt="" coords="267,823,450,864"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a497516dd54abcfd7ebdf6404b3ca5f9b" title=" " alt="" coords="519,566,729,593"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a468820bd5a6d4e8ffa3e277965d2c2ed" title=" " alt="" coords="253,1921,464,1947"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a90137bca7b32337ea29fb60ccf54d8a7" title=" " alt="" coords="533,515,715,542"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a4ef35eb6964a0fb552c842f718f9e6d4" title=" " alt="" coords="267,1972,450,2013"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a213bad7a17ca1daa286b9e29935b485c" title=" " alt="" coords="794,211,950,238"/>
+<area shape="rect" href="../../df/da5/classProtoHandler.html#a03df49b4b402cfca884456abdd216160" title=" " alt="" coords="1311,1073,1450,1099"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a71994d53872bfd4cc396f1ccdf3b2f27" title=" " alt="" coords="1028,1428,1212,1469"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a066e2f97fc77643e1a2185da767b63a3" title=" " alt="" coords="1037,1731,1203,1758"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#aed2a289918850da5e612210d3c2c4ece" title=" " alt="" coords="519,990,729,1017"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#ac576f02d55179047ffcb1e283a774e9f" title=" " alt="" coords="1021,1833,1219,1859"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#af16d43599c0e1424b2129552d39d224d" title=" " alt="" coords="785,1326,959,1353"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#aa0b00e82d3a2a27a8d658c51619f78cd" title=" " alt="" coords="1018,1123,1222,1150"/>
+<area shape="rect" href="../../d8/d1a/classBindUtil.html#a0444758d056656ad8b2e764f5788167e" title=" " alt="" coords="777,1022,967,1049"/>
+<area shape="rect" href="../../d8/dfe/classAgent.html#a0346274c6f2b7f16c5eb0ebe0470277e" title=" " alt="" coords="1311,845,1451,871"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#ab52500e9403933b1d8dd4c82f6c19699" title=" " alt="" coords="519,1681,729,1707"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#ae5476010b97ef9a81b51986d04960e1c" title=" " alt="" coords="535,1209,713,1251"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#ab674b1dd71d1edf1b4d21675e75b0e4a" title=" " alt="" coords="799,1275,945,1302"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a0663a5fbf8d533ad04f895a01bef6e4f" title=" " alt="" coords="783,1630,961,1657"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#aa6d065e5289059d791e7bf60e09af11a" title=" " alt="" coords="524,1731,724,1758"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a73188fb6bca19105b6be5b421fd6ecd7" title=" " alt="" coords="1026,2001,1214,2027"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#aac35780ee65db236f919e3ce1a283f75" title=" " alt="" coords="533,1041,715,1083"/>
+<area shape="rect" href="../../d8/d1a/classBindUtil.html#ac22506bf9e098165d244a11d8783ab01" title=" " alt="" coords="527,1107,721,1134"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a8a7a41f3f85da8884b23e1755a886865" title=" " alt="" coords="531,1884,717,1925"/>
+<area shape="rect" href="../../d8/d1a/classBindUtil.html#a11b0847c7eea1b482597b68f7f7ecb7f" title=" " alt="" coords="1027,1326,1213,1353"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#add13f2551f9e1ea5f4cb9ed4e73bd99d" title=" " alt="" coords="1015,1073,1225,1099"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a26aa73e5a86adc36cf35bd8cfe66f39c" title=" " alt="" coords="1015,1377,1225,1403"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a40c929775f9e23ecfa0522ac603f4a2e" title=" " alt="" coords="1029,1275,1211,1302"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a3d87b655d9419c7f7d92566bcbbc8f50" title=" " alt="" coords="793,2051,951,2078"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a4590e50bee0131b14e5dd1cc87448393" title=" " alt="" coords="1306,527,1455,554"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a1310cd44074e1860cb399e2163dbd7c9" title=" " alt="" coords="793,1849,951,1875"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#affc282be779f713af992f879dafc1727" title=" " alt="" coords="777,2001,967,2027"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a08b1eaedffc9bb5866749fdf762a3f2e" title=" " alt="" coords="527,823,721,864"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#ac95cdcb932383ab03cd848cac4cb854c" title=" " alt="" coords="1023,465,1217,491"/>
+<area shape="rect" href="../../d8/dfe/classAgent.html#a3f2f00dc400a1d6fbcbfa14f75714424" title=" " alt="" coords="1032,515,1208,542"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a504e22ef1302d180ae5d6b5480c0b294" title=" " alt="" coords="1017,110,1223,137"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a8351eddc69a79b60876b001d8b8879e8" title=" " alt="" coords="801,566,943,593"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a683679e0bbda18e3ae70a868136232ac" title=" " alt="" coords="1045,262,1195,289"/>
+<area shape="rect" href="../../db/dfa/classDnsAgentXmpp.html#a79bf9946d37d3cd812cfd3da5b5d416a" title=" " alt="" coords="1273,201,1488,243"/>
+<area shape="rect" href="../../d5/d06/classAgentDnsXmppChannel.html#ab8d313e9a0a1183c66d1b602d565b623" title=" " alt="" coords="1299,5,1462,47"/>
+<area shape="rect" href="../../d8/dfe/classAgent.html#a5530aaeb8613a0e0f594a21099522ae7" title=" " alt="" coords="1310,71,1451,112"/>
+<area shape="rect" href="../../d5/d06/classAgentDnsXmppChannel.html#a119badb54ea53b6d49df6f7bad7d2075" title=" " alt="" coords="1299,136,1462,177"/>
+<area shape="rect" href="../../de/d3d/structDnsUpdateData.html#a26714565a7f15827341e2dc98c931d22" title=" " alt="" coords="1034,566,1206,593"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a95abb121979f68f397de51a19ea300a2" title=" " alt="" coords="1021,617,1219,643"/>
+<area shape="rect" href="../../de/d3d/structDnsUpdateData.html#a61e1111836d69d73e0bd8ea501f63613" title=" " alt="" coords="1035,667,1205,694"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#afc691ea1aed2d495a4c09699c429f8b3" title=" " alt="" coords="1020,414,1220,441"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#afb0832dfd01ecd1729f06055d8ba403e" title=" " alt="" coords="522,2255,726,2296"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a09993e5352ad47c61bbaa6c00c067010" title=" " alt="" coords="791,414,953,441"/>
 </map>
 </div>
 
@@ -1487,7 +1487,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00738">738</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00758">758</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -1551,7 +1551,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00128">128</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00132">132</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -1606,7 +1606,7 @@ Here is the call graph for this function:</div>
 <area shape="rect" href="../../da/d13/classDnsHandler.html#afecb59c1520a869b1ece41e358a63484" title=" " alt="" coords="509,675,693,717"/>
 <area shape="rect" href="../../da/d13/classDnsHandler.html#a8a7a41f3f85da8884b23e1755a886865" title=" " alt="" coords="509,507,694,549"/>
 <area shape="rect" href="../../d6/df7/classDnsProto.html#a4590e50bee0131b14e5dd1cc87448393" title=" " alt="" coords="792,920,941,947"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a1d30af4f9c1f8138e86aa8dbafa16a43" title=" " alt="" coords="501,1299,701,1325"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#abb95b5d716472b53af5aa164aeaccb7a" title=" " alt="" coords="501,1299,701,1325"/>
 </map>
 </div>
 
@@ -1635,62 +1635,62 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00688">688</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00701">701</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="../../da/d13/classDnsHandler_a468820bd5a6d4e8ffa3e277965d2c2ed_cgraph.png" border="0" usemap="#ada/d13/classDnsHandler_a468820bd5a6d4e8ffa3e277965d2c2ed_cgraph" alt=""/></div>
 <map name="ada/d13/classDnsHandler_a468820bd5a6d4e8ffa3e277965d2c2ed_cgraph" id="ada/d13/classDnsHandler_a468820bd5a6d4e8ffa3e277965d2c2ed_cgraph">
-<area shape="rect" title=" " alt="" coords="5,1553,216,1580"/>
-<area shape="rect" href="../../df/da5/classProtoHandler.html#a03df49b4b402cfca884456abdd216160" title=" " alt="" coords="1036,1072,1175,1099"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a3d87b655d9419c7f7d92566bcbbc8f50" title=" " alt="" coords="538,1452,697,1479"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a71994d53872bfd4cc396f1ccdf3b2f27" title=" " alt="" coords="277,1605,461,1646"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#af16d43599c0e1424b2129552d39d224d" title=" " alt="" coords="283,1671,456,1697"/>
+<area shape="rect" title=" " alt="" coords="5,1680,216,1707"/>
+<area shape="rect" href="../../df/da5/classProtoHandler.html#a03df49b4b402cfca884456abdd216160" title=" " alt="" coords="1036,1123,1175,1149"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a3d87b655d9419c7f7d92566bcbbc8f50" title=" " alt="" coords="538,1553,697,1580"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a71994d53872bfd4cc396f1ccdf3b2f27" title=" " alt="" coords="277,1757,461,1798"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#af16d43599c0e1424b2129552d39d224d" title=" " alt="" coords="283,1823,456,1849"/>
 <area shape="rect" href="../../d8/dfe/classAgent.html#a0346274c6f2b7f16c5eb0ebe0470277e" title=" " alt="" coords="1035,1477,1175,1504"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a72e9cdb3ce6cf856c3420da8c4676c65" title=" " alt="" coords="264,1721,475,1748"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#ad7d8512f38db973c4597f9bb680fcadf" title=" " alt="" coords="267,1773,471,1814"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a0663a5fbf8d533ad04f895a01bef6e4f" title=" " alt="" coords="528,1503,707,1529"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#aa6d065e5289059d791e7bf60e09af11a" title=" " alt="" coords="269,1839,469,1865"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a59c4a8dbaea54ecaf73364e9d2dfd0b1" title=" " alt="" coords="523,1097,712,1124"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a8a7a41f3f85da8884b23e1755a886865" title=" " alt="" coords="277,1365,462,1406"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#ac1f7cbe0dea13784ccbfea88dbdb3486" title=" " alt="" coords="785,1148,953,1175"/>
-<area shape="rect" href="../../d8/d1a/classBindUtil.html#a1228d61f094bf4864c4171c4eeeabdcf" title=" " alt="" coords="787,1199,952,1225"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#ab52500e9403933b1d8dd4c82f6c19699" title=" " alt="" coords="264,1873,475,1900"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#afb0832dfd01ecd1729f06055d8ba403e" title=" " alt="" coords="267,1925,471,1966"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a0663a5fbf8d533ad04f895a01bef6e4f" title=" " alt="" coords="528,1604,707,1631"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#aa6d065e5289059d791e7bf60e09af11a" title=" " alt="" coords="269,1991,469,2017"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a73188fb6bca19105b6be5b421fd6ecd7" title=" " alt="" coords="775,1604,963,1631"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#affc282be779f713af992f879dafc1727" title=" " alt="" coords="523,1123,712,1149"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a8a7a41f3f85da8884b23e1755a886865" title=" " alt="" coords="277,1466,462,1507"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#aede77bf320310342de1547cf41b67a95" title=" " alt="" coords="785,1199,953,1225"/>
+<area shape="rect" href="../../d8/d1a/classBindUtil.html#a1228d61f094bf4864c4171c4eeeabdcf" title=" " alt="" coords="787,1249,952,1276"/>
 <area shape="rect" href="../../dc/dea/classTimer.html#a18a9ec123397a973c72243c8372c237f" title=" " alt="" coords="818,616,921,643"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a039580312a6da053d2855ff9f08b1436" title=" " alt="" coords="787,1351,952,1377"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a9074b701caf3d9e38984f3da57f3e2c0" title=" " alt="" coords="771,1401,968,1428"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#aa0b00e82d3a2a27a8d658c51619f78cd" title=" " alt="" coords="767,793,971,820"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a09e590cb16410692c80a392a552735ed" title=" " alt="" coords="786,844,953,871"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a573cb759aba6cc90a3eb3569dfdedb04" title=" " alt="" coords="760,945,979,972"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#aaf31a3db2f1f6585a8728e73ae62efb2" title=" " alt="" coords="792,996,947,1023"/>
-<area shape="rect" href="../../d0/d5b/classBindResolver.html#a784fbf313fe05a09e6e70cc427b21baf" title=" " alt="" coords="791,1047,947,1073"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a066e2f97fc77643e1a2185da767b63a3" title=" " alt="" coords="787,1300,952,1327"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#ac576f02d55179047ffcb1e283a774e9f" title=" " alt="" coords="771,793,968,820"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#aa0b00e82d3a2a27a8d658c51619f78cd" title=" " alt="" coords="767,844,971,871"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a09e590cb16410692c80a392a552735ed" title=" " alt="" coords="786,945,953,972"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a4a02d7b86dbd0f71f180e5469a283034" title=" " alt="" coords="760,996,979,1023"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#aaf31a3db2f1f6585a8728e73ae62efb2" title=" " alt="" coords="792,1047,947,1073"/>
+<area shape="rect" href="../../d0/d5b/classBindResolver.html#a784fbf313fe05a09e6e70cc427b21baf" title=" " alt="" coords="791,1097,947,1124"/>
 <area shape="rect" href="../../dc/dea/classTimer.html#a884738fb312e353e7d89fce007f02485" title=" " alt="" coords="823,692,915,719"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#ab2e80968f45d4d333cd9c928977b7807" title=" " alt="" coords="805,1097,933,1124"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a8c6bac72366d8092968368237973ea58" title=" " alt="" coords="784,1300,955,1327"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#ab2e80968f45d4d333cd9c928977b7807" title=" " alt="" coords="805,1148,933,1175"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#af1ca3dac83c9e1e2f81fbe00404f588a" title=" " alt="" coords="784,1401,955,1428"/>
 <area shape="rect" href="../../df/ddc/classTaskScheduler.html#adc75dda98486053fdcc079259a069dba" title="Cancels a Task that can be in RUN/WAIT state. The caller needs to ensure that the task exists when Ca..." alt="" coords="1027,351,1183,377"/>
 <area shape="rect" href="../../df/ddc/classTaskScheduler.html#a951ae2a1d1b7700618defdcc1ea53a70" title=" " alt="" coords="1240,680,1427,707"/>
 <area shape="rect" href="../../dc/dea/classTimer.html#a17836a643bf23f904ba878379bdb6d66" title=" " alt="" coords="1048,655,1163,681"/>
-<area shape="rect" href="../../d9/daa/classTaskEntry.html#ad1e299ed899484cf3345fd5796faa9f4" title="Adds a task to deferq_. Only one task of a given instance goes into deferq_ for its policies." alt="" coords="1249,427,1417,453"/>
-<area shape="rect" href="../../d1/d72/classTaskGroup.html#a7b09b746cd37fd33b6e66ec612aba7b0" title="Add task to deferq_ Only one task of a given instance goes into deferq_ for its policies." alt="" coords="1247,477,1419,504"/>
-<area shape="rect" href="../../d9/daa/classTaskEntry.html#ac00fd1b95fc5639c9fe784b7c87f618e" title="Deletes a task from deferq_." alt="" coords="1234,528,1433,555"/>
-<area shape="rect" href="../../d1/d72/classTaskGroup.html#a5a2a8cedf0b9eb9c19b1dbd8e0b23101" title="Delete task from deferq_." alt="" coords="1232,579,1435,605"/>
-<area shape="rect" href="../../d9/daa/classTaskEntry.html#a0a22e1c5b06a2edd312872eab4c00e63" title=" " alt="" coords="1237,629,1430,656"/>
-<area shape="rect" href="../../d1/d72/classTaskGroup.html#a9603ac4fad9d7c6d6ee28fe89aaa9011" title=" " alt="" coords="1238,5,1429,32"/>
-<area shape="rect" href="../../d9/daa/classTaskEntry.html#a26a37e37bbbfb17a1c756149e94c435d" title=" " alt="" coords="1258,56,1409,83"/>
-<area shape="rect" href="../../d1/d72/classTaskGroup.html#a6f583e0f79fdda4c333fa1d2631e734b" title=" " alt="" coords="1256,107,1411,133"/>
-<area shape="rect" href="../../df/ddc/classTaskScheduler.html#aa2450ffe71d1f61ce6edb05b24181c18" title="Query TaskEntry for a task&#45;id and task&#45;instance." alt="" coords="1243,209,1423,250"/>
-<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a3ab2594ccd7ae1114f15b17954b1081e" title="Query TaskGroup for a task_id.Assumes valid entry is present for task_id." alt="" coords="1494,179,1674,221"/>
-<area shape="rect" href="../../d6/d9c/classTask.html#aa79d027f39885d32a58754b3aa7acf82" title="Returns the code ID of this task." alt="" coords="1266,275,1401,301"/>
-<area shape="rect" href="../../d6/d9c/classTask.html#aaeaeb071eac555ab3e4c211a04838457" title="Returns the data ID of this task." alt="" coords="1268,325,1399,352"/>
-<area shape="rect" href="../../d9/daa/classTaskEntry.html#ada5e66d0e7cc9226a4362826c2a83710" title=" " alt="" coords="1258,376,1409,403"/>
+<area shape="rect" href="../../d9/daa/classTaskEntry.html#ad1e299ed899484cf3345fd5796faa9f4" title="Adds a task to deferq_. Only one task of a given instance goes into deferq_ for its policies." alt="" coords="1249,325,1417,352"/>
+<area shape="rect" href="../../d1/d72/classTaskGroup.html#a7b09b746cd37fd33b6e66ec612aba7b0" title="Add task to deferq_ Only one task of a given instance goes into deferq_ for its policies." alt="" coords="1247,376,1419,403"/>
+<area shape="rect" href="../../d9/daa/classTaskEntry.html#ac00fd1b95fc5639c9fe784b7c87f618e" title="Deletes a task from deferq_." alt="" coords="1234,427,1433,453"/>
+<area shape="rect" href="../../d1/d72/classTaskGroup.html#a5a2a8cedf0b9eb9c19b1dbd8e0b23101" title="Delete task from deferq_." alt="" coords="1232,477,1435,504"/>
+<area shape="rect" href="../../d9/daa/classTaskEntry.html#a0a22e1c5b06a2edd312872eab4c00e63" title=" " alt="" coords="1237,528,1430,555"/>
+<area shape="rect" href="../../d1/d72/classTaskGroup.html#a9603ac4fad9d7c6d6ee28fe89aaa9011" title=" " alt="" coords="1238,579,1429,605"/>
+<area shape="rect" href="../../d9/daa/classTaskEntry.html#a26a37e37bbbfb17a1c756149e94c435d" title=" " alt="" coords="1258,629,1409,656"/>
+<area shape="rect" href="../../d1/d72/classTaskGroup.html#a6f583e0f79fdda4c333fa1d2631e734b" title=" " alt="" coords="1256,5,1411,32"/>
+<area shape="rect" href="../../df/ddc/classTaskScheduler.html#aa2450ffe71d1f61ce6edb05b24181c18" title="Query TaskEntry for a task&#45;id and task&#45;instance." alt="" coords="1243,107,1423,149"/>
+<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a3ab2594ccd7ae1114f15b17954b1081e" title="Query TaskGroup for a task_id.Assumes valid entry is present for task_id." alt="" coords="1494,78,1674,119"/>
+<area shape="rect" href="../../d6/d9c/classTask.html#aa79d027f39885d32a58754b3aa7acf82" title="Returns the code ID of this task." alt="" coords="1266,173,1401,200"/>
+<area shape="rect" href="../../d6/d9c/classTask.html#aaeaeb071eac555ab3e4c211a04838457" title="Returns the data ID of this task." alt="" coords="1268,224,1399,251"/>
+<area shape="rect" href="../../d9/daa/classTaskEntry.html#ada5e66d0e7cc9226a4362826c2a83710" title=" " alt="" coords="1258,275,1409,301"/>
 <area shape="rect" href="../../df/ddc/classTaskScheduler.html#a51698e1056f0a1694680e8fc9481a2c8" title="TaskScheduler constructor. TBB assumes it can use the &quot;thread&quot; invoking tbb::scheduler can be used fo..." alt="" coords="1483,680,1685,707"/>
 <area shape="rect" href="../../dc/dea/classTimer.html#ad2ba96910994cdf5e2374fff710faa83" title=" " alt="" coords="1029,705,1182,732"/>
 <area shape="rect" href="../../dc/dea/classTimer.html#aef17b80e215a73272b170b15b7d559fa" title=" " alt="" coords="1061,756,1149,783"/>
 <area shape="rect" href="../../df/ddc/classTaskScheduler.html#a5f93f3e598f38ca60fbe8e9d159bb633" title="Enqueues a task for running. Starts task if all policy rules are met else puts task in waitq...." alt="" coords="1250,731,1417,757"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a5e3f1bfa897d417146124d3d71d83267" title=" " alt="" coords="1027,1300,1184,1327"/>
-<area shape="rect" href="../../d8/dfe/classAgent.html#af787ed7e0bd4a146b543158be03fcc85" title=" " alt="" coords="1292,1325,1375,1352"/>
-<area shape="rect" href="../../d3/d55/classPktModule.html#a702e512b54931edf89b116338fcb240f" title=" " alt="" coords="1254,1275,1413,1301"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a4590e50bee0131b14e5dd1cc87448393" title=" " alt="" coords="543,1351,692,1377"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a1310cd44074e1860cb399e2163dbd7c9" title=" " alt="" coords="538,1199,697,1225"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a0f7aa3ce6077647767b93c681b18b47e" title=" " alt="" coords="1027,1401,1184,1428"/>
+<area shape="rect" href="../../d8/dfe/classAgent.html#af787ed7e0bd4a146b543158be03fcc85" title=" " alt="" coords="1292,1401,1375,1428"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a4590e50bee0131b14e5dd1cc87448393" title=" " alt="" coords="543,1401,692,1428"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a1310cd44074e1860cb399e2163dbd7c9" title=" " alt="" coords="538,1452,697,1479"/>
 </map>
 </div>
 
@@ -1719,7 +1719,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00727">727</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00747">747</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -1783,7 +1783,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00720">720</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00740">740</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
 
 </div>
 </div>
@@ -1811,62 +1811,62 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00297">297</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00301">301</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="../../da/d13/classDnsHandler_a3360dbb5533a2dfd6a58990b92bcdb9d_cgraph.png" border="0" usemap="#ada/d13/classDnsHandler_a3360dbb5533a2dfd6a58990b92bcdb9d_cgraph" alt=""/></div>
 <map name="ada/d13/classDnsHandler_a3360dbb5533a2dfd6a58990b92bcdb9d_cgraph" id="ada/d13/classDnsHandler_a3360dbb5533a2dfd6a58990b92bcdb9d_cgraph">
-<area shape="rect" title=" " alt="" coords="5,470,184,511"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a1d30af4f9c1f8138e86aa8dbafa16a43" title=" " alt="" coords="244,5,444,32"/>
+<area shape="rect" title=" " alt="" coords="5,1474,184,1515"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#abb95b5d716472b53af5aa164aeaccb7a" title=" " alt="" coords="244,5,444,32"/>
 <area shape="rect" href="../../d6/df7/classDnsProto.html#a8e2af4020a486c1bf2294b7c0a209b0b" title=" " alt="" coords="256,56,432,83"/>
-<area shape="rect" href="../../df/da5/classProtoHandler.html#a03df49b4b402cfca884456abdd216160" title=" " alt="" coords="801,959,939,985"/>
-<area shape="rect" href="../../d8/d1a/classBindUtil.html#a6f9957520a3a70ec1c8e27474a4c1700" title=" " alt="" coords="259,173,429,200"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#af16d43599c0e1424b2129552d39d224d" title=" " alt="" coords="257,224,431,251"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#aa0b00e82d3a2a27a8d658c51619f78cd" title=" " alt="" coords="511,325,715,352"/>
-<area shape="rect" href="../../d8/dfe/classAgent.html#a0346274c6f2b7f16c5eb0ebe0470277e" title=" " alt="" coords="800,1263,940,1289"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a4590e50bee0131b14e5dd1cc87448393" title=" " alt="" coords="269,376,419,403"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a698a1fa1f9a931c1d268de026f65319a" title=" " alt="" coords="232,427,456,453"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#ac1aff8575ecb84d19f142f20380668d2" title=" " alt="" coords="235,477,453,504"/>
-<area shape="rect" href="../../d8/d1a/classBindUtil.html#af6d3759ebdb555b278c0e2dc026a9481" title=" " alt="" coords="259,528,429,555"/>
-<area shape="rect" href="../../d8/d1a/classBindUtil.html#a142ad5eac44a3822007662641d598e62" title=" " alt="" coords="255,579,433,605"/>
-<area shape="rect" href="../../d8/d1a/classBindUtil.html#a387755a56637baa432d331e0daf3f2da" title=" " alt="" coords="243,629,445,656"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#afecb59c1520a869b1ece41e358a63484" title=" " alt="" coords="252,107,436,149"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a59c4a8dbaea54ecaf73364e9d2dfd0b1" title=" " alt="" coords="249,680,439,707"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#add13f2551f9e1ea5f4cb9ed4e73bd99d" title=" " alt="" coords="239,1364,449,1391"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a8351eddc69a79b60876b001d8b8879e8" title=" " alt="" coords="543,1877,684,1904"/>
+<area shape="rect" href="../../df/da5/classProtoHandler.html#a03df49b4b402cfca884456abdd216160" title=" " alt="" coords="801,368,939,395"/>
+<area shape="rect" href="../../d8/d1a/classBindUtil.html#a6f9957520a3a70ec1c8e27474a4c1700" title=" " alt="" coords="259,1456,429,1483"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#af16d43599c0e1424b2129552d39d224d" title=" " alt="" coords="257,1507,431,1533"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#aa0b00e82d3a2a27a8d658c51619f78cd" title=" " alt="" coords="511,1000,715,1027"/>
+<area shape="rect" href="../../d8/dfe/classAgent.html#a0346274c6f2b7f16c5eb0ebe0470277e" title=" " alt="" coords="800,1076,940,1103"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a4590e50bee0131b14e5dd1cc87448393" title=" " alt="" coords="269,1557,419,1584"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a698a1fa1f9a931c1d268de026f65319a" title=" " alt="" coords="232,1608,456,1635"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#ac1aff8575ecb84d19f142f20380668d2" title=" " alt="" coords="235,1659,453,1685"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a73188fb6bca19105b6be5b421fd6ecd7" title=" " alt="" coords="519,1709,707,1736"/>
+<area shape="rect" href="../../d8/d1a/classBindUtil.html#af6d3759ebdb555b278c0e2dc026a9481" title=" " alt="" coords="259,1709,429,1736"/>
+<area shape="rect" href="../../d8/d1a/classBindUtil.html#a142ad5eac44a3822007662641d598e62" title=" " alt="" coords="255,1760,433,1787"/>
+<area shape="rect" href="../../d8/d1a/classBindUtil.html#a387755a56637baa432d331e0daf3f2da" title=" " alt="" coords="243,1811,445,1837"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#afecb59c1520a869b1ece41e358a63484" title=" " alt="" coords="252,1862,436,1903"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#affc282be779f713af992f879dafc1727" title=" " alt="" coords="249,1304,439,1331"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#add13f2551f9e1ea5f4cb9ed4e73bd99d" title=" " alt="" coords="239,616,449,643"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a8351eddc69a79b60876b001d8b8879e8" title=" " alt="" coords="543,107,684,133"/>
 <area shape="rect" href="../../da/d13/classDnsHandler.html#a2d7ed9e4c78d7d3995e2e4b02a9b44fb" title=" " alt="" coords="235,1928,453,1955"/>
 <area shape="rect" href="../../d5/d21/classVmInterface.html#abcc2f5c7e6fe5ed8717b89df0ceed238" title=" " alt="" coords="265,1979,423,2005"/>
-<area shape="rect" href="../../d8/d1a/classBindUtil.html#a11b0847c7eea1b482597b68f7f7ecb7f" title=" " alt="" coords="520,85,707,112"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a3c0e7904ac296a9539a7cb386911dfb8" title=" " alt="" coords="513,137,713,178"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#ac1f7cbe0dea13784ccbfea88dbdb3486" title=" " alt="" coords="529,883,697,909"/>
-<area shape="rect" href="../../d8/d1a/classBindUtil.html#a1228d61f094bf4864c4171c4eeeabdcf" title=" " alt="" coords="531,933,696,960"/>
-<area shape="rect" href="../../dc/dea/classTimer.html#a18a9ec123397a973c72243c8372c237f" title=" " alt="" coords="562,376,665,403"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a039580312a6da053d2855ff9f08b1436" title=" " alt="" coords="531,427,696,453"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a9074b701caf3d9e38984f3da57f3e2c0" title=" " alt="" coords="515,477,712,504"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a09e590cb16410692c80a392a552735ed" title=" " alt="" coords="530,1035,697,1061"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a573cb759aba6cc90a3eb3569dfdedb04" title=" " alt="" coords="504,528,723,555"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#aaf31a3db2f1f6585a8728e73ae62efb2" title=" " alt="" coords="536,579,691,605"/>
-<area shape="rect" href="../../d0/d5b/classBindResolver.html#a784fbf313fe05a09e6e70cc427b21baf" title=" " alt="" coords="535,629,691,656"/>
-<area shape="rect" href="../../dc/dea/classTimer.html#a884738fb312e353e7d89fce007f02485" title=" " alt="" coords="567,731,659,757"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#ab2e80968f45d4d333cd9c928977b7807" title=" " alt="" coords="549,781,677,808"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a8c6bac72366d8092968368237973ea58" title=" " alt="" coords="528,832,699,859"/>
-<area shape="rect" href="../../d5/d12/classPacketBuffer.html#aa300eee51b1479818918a18fb7c153ce" title=" " alt="" coords="533,1491,693,1517"/>
-<area shape="rect" href="../../df/da5/classProtoHandler.html#a41828042451de578f355b40425f20778" title=" " alt="" coords="540,1541,687,1568"/>
-<area shape="rect" href="../../db/d09/classAgentDBTable.html#a224ced1237aec89a4fb72dd3b0f5be13" title=" " alt="" coords="526,1593,701,1634"/>
-<area shape="rect" href="../../d5/da8/structPktInfo.html#adc6291078e8952d318306ea58b3c05c0" title=" " alt="" coords="539,1659,687,1685"/>
-<area shape="rect" href="../../df/da5/classProtoHandler.html#afcfb4859972a3febd05f08683edee988" title=" " alt="" coords="524,1710,703,1751"/>
-<area shape="rect" href="../../d8/dfe/classAgent.html#a0510a6f417119f12186f35008eac3f43" title=" " alt="" coords="538,1776,689,1803"/>
-<area shape="rect" href="../../df/da5/classProtoHandler.html#a9e7a6af1a6368b4bcd3fbf756bbecfa8" title=" " alt="" coords="541,1187,686,1213"/>
-<area shape="rect" href="../../df/da5/classProtoHandler.html#a2884edb979d2ab93c67eab135863cde0" title=" " alt="" coords="544,1237,683,1264"/>
-<area shape="rect" href="../../d5/da8/structPktInfo.html#a970adfab6d3a01f5e63e63abf18c773d" title=" " alt="" coords="539,1288,688,1315"/>
-<area shape="rect" href="../../df/da5/classProtoHandler.html#a0490d63958a7202fc6d91970ba3cd083" title=" " alt="" coords="545,1339,681,1365"/>
-<area shape="rect" href="../../df/da5/classProtoHandler.html#a414315d3d64bc2703e140718ef3bad17" title=" " alt="" coords="538,1440,689,1467"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a236d3b62f0352d4b78b7dd878304a5b6" title=" " alt="" coords="527,1136,699,1163"/>
-<area shape="rect" href="../../de/d3d/structDnsUpdateData.html#a26714565a7f15827341e2dc98c931d22" title=" " alt="" coords="784,1903,956,1929"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a95abb121979f68f397de51a19ea300a2" title=" " alt="" coords="771,1953,969,1980"/>
-<area shape="rect" href="../../de/d3d/structDnsUpdateData.html#a61e1111836d69d73e0bd8ea501f63613" title=" " alt="" coords="785,1801,955,1828"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#ac95cdcb932383ab03cd848cac4cb854c" title=" " alt="" coords="773,1852,967,1879"/>
+<area shape="rect" href="../../d8/d1a/classBindUtil.html#a11b0847c7eea1b482597b68f7f7ecb7f" title=" " alt="" coords="520,1840,707,1867"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a3c0e7904ac296a9539a7cb386911dfb8" title=" " alt="" coords="513,1891,713,1933"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#aede77bf320310342de1547cf41b67a95" title=" " alt="" coords="529,1101,697,1128"/>
+<area shape="rect" href="../../d8/d1a/classBindUtil.html#a1228d61f094bf4864c4171c4eeeabdcf" title=" " alt="" coords="531,1152,696,1179"/>
+<area shape="rect" href="../../dc/dea/classTimer.html#a18a9ec123397a973c72243c8372c237f" title=" " alt="" coords="562,1203,665,1229"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a066e2f97fc77643e1a2185da767b63a3" title=" " alt="" coords="531,1304,696,1331"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#ac576f02d55179047ffcb1e283a774e9f" title=" " alt="" coords="515,1355,712,1381"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a09e590cb16410692c80a392a552735ed" title=" " alt="" coords="530,949,697,976"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a4a02d7b86dbd0f71f180e5469a283034" title=" " alt="" coords="504,1405,723,1432"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#aaf31a3db2f1f6585a8728e73ae62efb2" title=" " alt="" coords="536,1456,691,1483"/>
+<area shape="rect" href="../../d0/d5b/classBindResolver.html#a784fbf313fe05a09e6e70cc427b21baf" title=" " alt="" coords="535,1507,691,1533"/>
+<area shape="rect" href="../../dc/dea/classTimer.html#a884738fb312e353e7d89fce007f02485" title=" " alt="" coords="567,1608,659,1635"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#ab2e80968f45d4d333cd9c928977b7807" title=" " alt="" coords="549,1659,677,1685"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#af1ca3dac83c9e1e2f81fbe00404f588a" title=" " alt="" coords="528,1253,699,1280"/>
+<area shape="rect" href="../../d5/d12/classPacketBuffer.html#aa300eee51b1479818918a18fb7c153ce" title=" " alt="" coords="533,309,693,336"/>
+<area shape="rect" href="../../df/da5/classProtoHandler.html#a41828042451de578f355b40425f20778" title=" " alt="" coords="540,360,687,387"/>
+<area shape="rect" href="../../db/d09/classAgentDBTable.html#a224ced1237aec89a4fb72dd3b0f5be13" title=" " alt="" coords="526,411,701,453"/>
+<area shape="rect" href="../../d5/da8/structPktInfo.html#adc6291078e8952d318306ea58b3c05c0" title=" " alt="" coords="539,477,687,504"/>
+<area shape="rect" href="../../df/da5/classProtoHandler.html#afcfb4859972a3febd05f08683edee988" title=" " alt="" coords="524,579,703,621"/>
+<area shape="rect" href="../../d8/dfe/classAgent.html#a0510a6f417119f12186f35008eac3f43" title=" " alt="" coords="538,645,689,672"/>
+<area shape="rect" href="../../df/da5/classProtoHandler.html#a9e7a6af1a6368b4bcd3fbf756bbecfa8" title=" " alt="" coords="541,696,686,723"/>
+<area shape="rect" href="../../df/da5/classProtoHandler.html#a2884edb979d2ab93c67eab135863cde0" title=" " alt="" coords="544,747,683,773"/>
+<area shape="rect" href="../../d5/da8/structPktInfo.html#a970adfab6d3a01f5e63e63abf18c773d" title=" " alt="" coords="539,797,688,824"/>
+<area shape="rect" href="../../df/da5/classProtoHandler.html#a0490d63958a7202fc6d91970ba3cd083" title=" " alt="" coords="545,848,681,875"/>
+<area shape="rect" href="../../df/da5/classProtoHandler.html#a414315d3d64bc2703e140718ef3bad17" title=" " alt="" coords="538,259,689,285"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a236d3b62f0352d4b78b7dd878304a5b6" title=" " alt="" coords="527,528,699,555"/>
+<area shape="rect" href="../../de/d3d/structDnsUpdateData.html#a26714565a7f15827341e2dc98c931d22" title=" " alt="" coords="784,107,956,133"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a95abb121979f68f397de51a19ea300a2" title=" " alt="" coords="771,157,969,184"/>
+<area shape="rect" href="../../de/d3d/structDnsUpdateData.html#a61e1111836d69d73e0bd8ea501f63613" title=" " alt="" coords="785,56,955,83"/>
 </map>
 </div>
 
@@ -1950,7 +1950,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00657">657</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00669">669</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
 
 </div>
 </div>
@@ -2031,7 +2031,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00845">845</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00865">865</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -2094,7 +2094,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00498">498</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00508">508</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -2149,7 +2149,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00445">445</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00455">455</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -2194,69 +2194,69 @@ Here is the call graph for this function:</div>
 
 <p>Implements <a class="el" href="../../df/da5/classProtoHandler.html#af215e4b9961232d34d8f302e1b9b0b5b">ProtoHandler</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00118">118</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00122">122</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="../../da/d13/classDnsHandler_a7df6293bcd0533a87a8a92072a408da3_cgraph.png" border="0" usemap="#ada/d13/classDnsHandler_a7df6293bcd0533a87a8a92072a408da3_cgraph" alt=""/></div>
 <map name="ada/d13/classDnsHandler_a7df6293bcd0533a87a8a92072a408da3_cgraph" id="ada/d13/classDnsHandler_a7df6293bcd0533a87a8a92072a408da3_cgraph">
-<area shape="rect" title=" " alt="" coords="5,1237,128,1264"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#afb39b0dfe84c54a6317fdf0f124ec40d" title=" " alt="" coords="176,643,369,669"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a04929469c76a4426268320914eca724b" title=" " alt="" coords="435,1887,623,1913"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#ac790c8c22f5acb039440759688c7220e" title=" " alt="" coords="417,668,641,695"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a3f243a6a3f99670d4f638a1f5ebb0607" title=" " alt="" coords="438,1149,621,1190"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a497516dd54abcfd7ebdf6404b3ca5f9b" title=" " alt="" coords="1207,31,1417,57"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a468820bd5a6d4e8ffa3e277965d2c2ed" title=" " alt="" coords="689,233,900,260"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a90137bca7b32337ea29fb60ccf54d8a7" title=" " alt="" coords="438,500,621,527"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a4ef35eb6964a0fb552c842f718f9e6d4" title=" " alt="" coords="438,551,621,593"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a213bad7a17ca1daa286b9e29935b485c" title=" " alt="" coords="1234,908,1390,935"/>
-<area shape="rect" href="../../df/da5/classProtoHandler.html#a03df49b4b402cfca884456abdd216160" title=" " alt="" coords="1493,1212,1632,1239"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a71994d53872bfd4cc396f1ccdf3b2f27" title=" " alt="" coords="1220,226,1404,267"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a039580312a6da053d2855ff9f08b1436" title=" " alt="" coords="712,924,877,951"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#aed2a289918850da5e612210d3c2c4ece" title=" " alt="" coords="689,284,900,311"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a9074b701caf3d9e38984f3da57f3e2c0" title=" " alt="" coords="696,335,893,361"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#af16d43599c0e1424b2129552d39d224d" title=" " alt="" coords="1225,1009,1399,1036"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#aa0b00e82d3a2a27a8d658c51619f78cd" title=" " alt="" coords="1210,1263,1414,1289"/>
-<area shape="rect" href="../../d8/d1a/classBindUtil.html#a0444758d056656ad8b2e764f5788167e" title=" " alt="" coords="1217,1111,1407,1137"/>
-<area shape="rect" href="../../d8/dfe/classAgent.html#a0346274c6f2b7f16c5eb0ebe0470277e" title=" " alt="" coords="1493,933,1633,960"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a72e9cdb3ce6cf856c3420da8c4676c65" title=" " alt="" coords="948,385,1159,412"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#ae5476010b97ef9a81b51986d04960e1c" title=" " alt="" coords="706,807,883,849"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#ab674b1dd71d1edf1b4d21675e75b0e4a" title=" " alt="" coords="981,857,1126,884"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a0663a5fbf8d533ad04f895a01bef6e4f" title=" " alt="" coords="1223,469,1401,496"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#aa6d065e5289059d791e7bf60e09af11a" title=" " alt="" coords="953,436,1153,463"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#aac35780ee65db236f919e3ce1a283f75" title=" " alt="" coords="704,690,885,731"/>
-<area shape="rect" href="../../d8/d1a/classBindUtil.html#ac22506bf9e098165d244a11d8783ab01" title=" " alt="" coords="698,756,891,783"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a8a7a41f3f85da8884b23e1755a886865" title=" " alt="" coords="961,538,1146,579"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#add13f2551f9e1ea5f4cb9ed4e73bd99d" title=" " alt="" coords="1207,1735,1417,1761"/>
-<area shape="rect" href="../../df/da5/classProtoHandler.html#afcfb4859972a3febd05f08683edee988" title=" " alt="" coords="1473,2402,1652,2443"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a09e590cb16410692c80a392a552735ed" title=" " alt="" coords="1479,1816,1646,1843"/>
-<area shape="rect" href="../../d8/dfe/classAgent.html#a0510a6f417119f12186f35008eac3f43" title=" " alt="" coords="1487,2028,1638,2055"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a08b1eaedffc9bb5866749fdf762a3f2e" title=" " alt="" coords="956,1162,1151,1203"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#ac95cdcb932383ab03cd848cac4cb854c" title=" " alt="" coords="1465,5,1660,32"/>
-<area shape="rect" href="../../d8/dfe/classAgent.html#a3f2f00dc400a1d6fbcbfa14f75714424" title=" " alt="" coords="1475,56,1651,83"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#af483b005b86899c18ed26cca5b81dece" title=" " alt="" coords="1227,1365,1397,1406"/>
-<area shape="rect" href="../../d8/d1a/classBindUtil.html#a6f9957520a3a70ec1c8e27474a4c1700" title=" " alt="" coords="968,1532,1139,1559"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a56acc736b0f5fa69164072861c24c236" title=" " alt="" coords="948,1887,1159,1913"/>
-<area shape="rect" href="../../d2/d73/classInterfaceTable.html#a76a4011aaa7b61e58e813d7f19fc7395" title=" " alt="" coords="699,1684,890,1711"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a1dae4449fcdd31575efb075b5bc6aa90" title=" " alt="" coords="695,1735,895,1761"/>
-<area shape="rect" href="../../d8/d00/classVnEntry.html#aa37dc86663eb7bdf2badabdb152cee52" title=" " alt="" coords="717,1785,872,1812"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#af0074b486402605ba81f49ed9472a01b" title=" " alt="" coords="703,1402,886,1443"/>
-<area shape="rect" href="../../d5/d21/classVmInterface.html#abcc2f5c7e6fe5ed8717b89df0ceed238" title=" " alt="" coords="974,1836,1133,1863"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a3360dbb5533a2dfd6a58990b92bcdb9d" title=" " alt="" coords="705,1567,884,1609"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a28140563b4b370f4e48e8dffd7a4b964" title=" " alt="" coords="714,1988,875,2015"/>
-<area shape="rect" href="../../d5/d21/classVmInterface.html#a0afd1d4ec51787738edfa64eef5948a6" title=" " alt="" coords="727,2141,863,2182"/>
-<area shape="rect" href="../../d0/dcc/classInterface.html#a72fda10b9eb89b425df5358b06059d77" title=" " alt="" coords="737,2207,852,2233"/>
-<area shape="rect" href="../../d5/d21/classVmInterface.html#ae0f4f55a7fa051b7d37511346db8909b" title=" " alt="" coords="721,2258,868,2299"/>
-<area shape="rect" href="../../d5/d21/classVmInterface.html#ab01e19a4e25871f7d1d9359ca4605dbd" title=" " alt="" coords="721,2323,868,2365"/>
-<area shape="rect" href="../../d0/dcc/classInterface.html#af0605da7d9b1f9af45c6d428342a6313" title=" " alt="" coords="741,2389,848,2416"/>
-<area shape="rect" href="../../d5/d21/classVmInterface.html#aaa25daa0a8e92f49a7dfa642c3345bf9" title=" " alt="" coords="737,1633,853,1660"/>
+<area shape="rect" title=" " alt="" coords="5,1216,128,1243"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#afb39b0dfe84c54a6317fdf0f124ec40d" title=" " alt="" coords="176,617,369,644"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a04929469c76a4426268320914eca724b" title=" " alt="" coords="435,1928,623,1955"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#ac790c8c22f5acb039440759688c7220e" title=" " alt="" coords="417,731,641,757"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a3f243a6a3f99670d4f638a1f5ebb0607" title=" " alt="" coords="438,1315,621,1357"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a497516dd54abcfd7ebdf6404b3ca5f9b" title=" " alt="" coords="1207,123,1417,149"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a468820bd5a6d4e8ffa3e277965d2c2ed" title=" " alt="" coords="689,325,900,352"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a90137bca7b32337ea29fb60ccf54d8a7" title=" " alt="" coords="438,5,621,32"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a4ef35eb6964a0fb552c842f718f9e6d4" title=" " alt="" coords="438,57,621,98"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a213bad7a17ca1daa286b9e29935b485c" title=" " alt="" coords="1234,1051,1390,1077"/>
+<area shape="rect" href="../../df/da5/classProtoHandler.html#a03df49b4b402cfca884456abdd216160" title=" " alt="" coords="1493,1269,1632,1296"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a71994d53872bfd4cc396f1ccdf3b2f27" title=" " alt="" coords="1220,567,1404,609"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a066e2f97fc77643e1a2185da767b63a3" title=" " alt="" coords="712,1065,877,1092"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#aed2a289918850da5e612210d3c2c4ece" title=" " alt="" coords="689,376,900,403"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#ac576f02d55179047ffcb1e283a774e9f" title=" " alt="" coords="696,427,893,453"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#af16d43599c0e1424b2129552d39d224d" title=" " alt="" coords="1225,1219,1399,1245"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#aa0b00e82d3a2a27a8d658c51619f78cd" title=" " alt="" coords="1210,1447,1414,1473"/>
+<area shape="rect" href="../../d8/d1a/classBindUtil.html#a0444758d056656ad8b2e764f5788167e" title=" " alt="" coords="1217,1000,1407,1027"/>
+<area shape="rect" href="../../d8/dfe/classAgent.html#a0346274c6f2b7f16c5eb0ebe0470277e" title=" " alt="" coords="1493,1000,1633,1027"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#ab52500e9403933b1d8dd4c82f6c19699" title=" " alt="" coords="948,477,1159,504"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#ae5476010b97ef9a81b51986d04960e1c" title=" " alt="" coords="706,883,883,925"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#ab674b1dd71d1edf1b4d21675e75b0e4a" title=" " alt="" coords="981,1051,1126,1077"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a0663a5fbf8d533ad04f895a01bef6e4f" title=" " alt="" coords="1223,633,1401,660"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#aa6d065e5289059d791e7bf60e09af11a" title=" " alt="" coords="953,528,1153,555"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a73188fb6bca19105b6be5b421fd6ecd7" title=" " alt="" coords="959,848,1147,875"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#aac35780ee65db236f919e3ce1a283f75" title=" " alt="" coords="704,949,885,990"/>
+<area shape="rect" href="../../d8/d1a/classBindUtil.html#ac22506bf9e098165d244a11d8783ab01" title=" " alt="" coords="698,1015,891,1041"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a8a7a41f3f85da8884b23e1755a886865" title=" " alt="" coords="961,681,1146,722"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#add13f2551f9e1ea5f4cb9ed4e73bd99d" title=" " alt="" coords="1207,1877,1417,1904"/>
+<area shape="rect" href="../../df/da5/classProtoHandler.html#afcfb4859972a3febd05f08683edee988" title=" " alt="" coords="1473,2037,1652,2078"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a09e590cb16410692c80a392a552735ed" title=" " alt="" coords="1479,2139,1646,2165"/>
+<area shape="rect" href="../../d8/dfe/classAgent.html#a0510a6f417119f12186f35008eac3f43" title=" " alt="" coords="1487,1913,1638,1940"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a08b1eaedffc9bb5866749fdf762a3f2e" title=" " alt="" coords="956,1355,1151,1397"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#ac95cdcb932383ab03cd848cac4cb854c" title=" " alt="" coords="1465,123,1660,149"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#af483b005b86899c18ed26cca5b81dece" title=" " alt="" coords="1227,1102,1397,1143"/>
+<area shape="rect" href="../../d8/d1a/classBindUtil.html#a6f9957520a3a70ec1c8e27474a4c1700" title=" " alt="" coords="968,1675,1139,1701"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a56acc736b0f5fa69164072861c24c236" title=" " alt="" coords="948,2131,1159,2157"/>
+<area shape="rect" href="../../d2/d73/classInterfaceTable.html#a76a4011aaa7b61e58e813d7f19fc7395" title=" " alt="" coords="699,1877,890,1904"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a1dae4449fcdd31575efb075b5bc6aa90" title=" " alt="" coords="695,1928,895,1955"/>
+<area shape="rect" href="../../d8/d00/classVnEntry.html#aa37dc86663eb7bdf2badabdb152cee52" title=" " alt="" coords="717,1979,872,2005"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#af0074b486402605ba81f49ed9472a01b" title=" " alt="" coords="703,1542,886,1583"/>
+<area shape="rect" href="../../d5/d21/classVmInterface.html#abcc2f5c7e6fe5ed8717b89df0ceed238" title=" " alt="" coords="974,1979,1133,2005"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a3360dbb5533a2dfd6a58990b92bcdb9d" title=" " alt="" coords="705,1761,884,1802"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a28140563b4b370f4e48e8dffd7a4b964" title=" " alt="" coords="714,2333,875,2360"/>
+<area shape="rect" href="../../d5/d21/classVmInterface.html#a0afd1d4ec51787738edfa64eef5948a6" title=" " alt="" coords="727,2385,863,2426"/>
+<area shape="rect" href="../../d0/dcc/classInterface.html#a72fda10b9eb89b425df5358b06059d77" title=" " alt="" coords="737,2451,852,2477"/>
+<area shape="rect" href="../../d5/d21/classVmInterface.html#ae0f4f55a7fa051b7d37511346db8909b" title=" " alt="" coords="721,2502,868,2543"/>
+<area shape="rect" href="../../d5/d21/classVmInterface.html#ab01e19a4e25871f7d1d9359ca4605dbd" title=" " alt="" coords="721,1477,868,1518"/>
+<area shape="rect" href="../../d0/dcc/classInterface.html#af0605da7d9b1f9af45c6d428342a6313" title=" " alt="" coords="741,1608,848,1635"/>
+<area shape="rect" href="../../d5/d21/classVmInterface.html#aaa25daa0a8e92f49a7dfa642c3345bf9" title=" " alt="" coords="737,1659,853,1685"/>
 </map>
 </div>
 
 </div>
 </div>
-<a id="a59c4a8dbaea54ecaf73364e9d2dfd0b1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a59c4a8dbaea54ecaf73364e9d2dfd0b1">&#9670;&nbsp;</a></span>SendDnsQuery()</h2>
+<a id="affc282be779f713af992f879dafc1727"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#affc282be779f713af992f879dafc1727">&#9670;&nbsp;</a></span>SendDnsQuery()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -2274,7 +2274,13 @@ Here is the call graph for this function:</div>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">uint16_t&#160;</td>
-          <td class="paramname"><em>xid</em>&#160;</td>
+          <td class="paramname"><em>xid</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramname"><em>socket_index</em>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -2289,62 +2295,62 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00400">400</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00406">406</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><img src="../../da/d13/classDnsHandler_a59c4a8dbaea54ecaf73364e9d2dfd0b1_cgraph.png" border="0" usemap="#ada/d13/classDnsHandler_a59c4a8dbaea54ecaf73364e9d2dfd0b1_cgraph" alt=""/></div>
-<map name="ada/d13/classDnsHandler_a59c4a8dbaea54ecaf73364e9d2dfd0b1_cgraph" id="ada/d13/classDnsHandler_a59c4a8dbaea54ecaf73364e9d2dfd0b1_cgraph">
-<area shape="rect" title=" " alt="" coords="5,360,195,387"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#ac1f7cbe0dea13784ccbfea88dbdb3486" title=" " alt="" coords="268,5,436,32"/>
-<area shape="rect" href="../../df/da5/classProtoHandler.html#a03df49b4b402cfca884456abdd216160" title=" " alt="" coords="519,81,657,108"/>
-<area shape="rect" href="../../d8/d1a/classBindUtil.html#a1228d61f094bf4864c4171c4eeeabdcf" title=" " alt="" coords="269,107,435,133"/>
-<area shape="rect" href="../../dc/dea/classTimer.html#a18a9ec123397a973c72243c8372c237f" title=" " alt="" coords="753,563,855,589"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a039580312a6da053d2855ff9f08b1436" title=" " alt="" coords="269,208,435,235"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a9074b701caf3d9e38984f3da57f3e2c0" title=" " alt="" coords="253,259,451,285"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#aa0b00e82d3a2a27a8d658c51619f78cd" title=" " alt="" coords="250,309,454,336"/>
-<area shape="rect" href="../../d8/dfe/classAgent.html#a0346274c6f2b7f16c5eb0ebe0470277e" title=" " alt="" coords="518,276,658,303"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a09e590cb16410692c80a392a552735ed" title=" " alt="" coords="269,411,435,437"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a573cb759aba6cc90a3eb3569dfdedb04" title=" " alt="" coords="243,461,461,488"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#aaf31a3db2f1f6585a8728e73ae62efb2" title=" " alt="" coords="275,512,429,539"/>
-<area shape="rect" href="../../d0/d5b/classBindResolver.html#a784fbf313fe05a09e6e70cc427b21baf" title=" " alt="" coords="274,563,430,589"/>
-<area shape="rect" href="../../dc/dea/classTimer.html#a884738fb312e353e7d89fce007f02485" title=" " alt="" coords="306,613,398,640"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#ab2e80968f45d4d333cd9c928977b7807" title=" " alt="" coords="288,664,416,691"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a8c6bac72366d8092968368237973ea58" title=" " alt="" coords="267,157,437,184"/>
-<area shape="rect" href="../../df/ddc/classTaskScheduler.html#adc75dda98486053fdcc079259a069dba" title="Cancels a Task that can be in RUN/WAIT state. The caller needs to ensure that the task exists when Ca..." alt="" coords="955,613,1111,640"/>
-<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a951ae2a1d1b7700618defdcc1ea53a70" title=" " alt="" coords="1676,293,1863,320"/>
-<area shape="rect" href="../../dc/dea/classTimer.html#a17836a643bf23f904ba878379bdb6d66" title=" " alt="" coords="976,664,1091,691"/>
-<area shape="rect" href="../../d9/daa/classTaskEntry.html#ad1e299ed899484cf3345fd5796faa9f4" title="Adds a task to deferq_. Only one task of a given instance goes into deferq_ for its policies." alt="" coords="1439,1247,1607,1273"/>
-<area shape="rect" href="../../d1/d72/classTaskGroup.html#a7b09b746cd37fd33b6e66ec612aba7b0" title="Add task to deferq_ Only one task of a given instance goes into deferq_ for its policies." alt="" coords="1437,816,1609,843"/>
-<area shape="rect" href="../../d9/daa/classTaskEntry.html#ac00fd1b95fc5639c9fe784b7c87f618e" title="Deletes a task from deferq_." alt="" coords="1175,563,1374,589"/>
-<area shape="rect" href="../../d1/d72/classTaskGroup.html#a5a2a8cedf0b9eb9c19b1dbd8e0b23101" title="Delete task from deferq_." alt="" coords="1173,613,1376,640"/>
-<area shape="rect" href="../../d9/daa/classTaskEntry.html#a0a22e1c5b06a2edd312872eab4c00e63" title=" " alt="" coords="1178,344,1371,371"/>
-<area shape="rect" href="../../d1/d72/classTaskGroup.html#a9603ac4fad9d7c6d6ee28fe89aaa9011" title=" " alt="" coords="1179,395,1370,421"/>
-<area shape="rect" href="../../d9/daa/classTaskEntry.html#a26a37e37bbbfb17a1c756149e94c435d" title=" " alt="" coords="1199,765,1350,792"/>
-<area shape="rect" href="../../d1/d72/classTaskGroup.html#a6f583e0f79fdda4c333fa1d2631e734b" title=" " alt="" coords="1197,816,1352,843"/>
-<area shape="rect" href="../../df/ddc/classTaskScheduler.html#aa2450ffe71d1f61ce6edb05b24181c18" title="Query TaskEntry for a task&#45;id and task&#45;instance." alt="" coords="1185,446,1365,487"/>
-<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a3ab2594ccd7ae1114f15b17954b1081e" title="Query TaskGroup for a task_id.Assumes valid entry is present for task_id." alt="" coords="1433,505,1613,546"/>
-<area shape="rect" href="../../d6/d9c/classTask.html#aa79d027f39885d32a58754b3aa7acf82" title="Returns the code ID of this task." alt="" coords="1207,867,1342,893"/>
-<area shape="rect" href="../../d6/d9c/classTask.html#aaeaeb071eac555ab3e4c211a04838457" title="Returns the data ID of this task." alt="" coords="1209,917,1340,944"/>
-<area shape="rect" href="../../d9/daa/classTaskEntry.html#ada5e66d0e7cc9226a4362826c2a83710" title=" " alt="" coords="1447,993,1598,1020"/>
-<area shape="rect" href="../../d1/d72/classTaskGroup.html#adbbe9dbe539167ea8fec08d2d4f3ee5c" title=" " alt="" coords="1428,453,1617,480"/>
-<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a51698e1056f0a1694680e8fc9481a2c8" title="TaskScheduler constructor. TBB assumes it can use the &quot;thread&quot; invoking tbb::scheduler can be used fo..." alt="" coords="1917,293,2120,320"/>
-<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a309fd50fb8c035c5346e05663c6e4377" title="Get number of tbb worker threads. For testing purposes only. Limit the number of tbb worker threads." alt="" coords="2168,286,2345,327"/>
-<area shape="rect" href="../../dc/dea/classTimer.html#ad2ba96910994cdf5e2374fff710faa83" title=" " alt="" coords="511,563,665,589"/>
-<area shape="rect" href="../../dc/dea/classTimer.html#aef17b80e215a73272b170b15b7d559fa" title=" " alt="" coords="544,613,632,640"/>
-<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a5f93f3e598f38ca60fbe8e9d159bb633" title="Enqueues a task for running. Starts task if all policy rules are met else puts task in waitq...." alt="" coords="721,613,887,640"/>
-<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a036341eb30a8caf89197acd5363607a5" title=" " alt="" coords="941,1037,1125,1078"/>
-<area shape="rect" href="../../d1/d72/classTaskGroup.html#a5988850ba190eed287453464b0802638" title="Enqueue TaskEntry in disable_entry&#39;s deferQ." alt="" coords="1183,1272,1367,1299"/>
-<area shape="rect" href="../../d9/daa/classTaskEntry.html#a7e0b6e3108a3ba0217cfd139874ec114" title=" " alt="" coords="1441,1069,1604,1096"/>
-<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a98c4400927aded3c90e81d68abdfa25b" title="Get TaskGroup for a task_id. Grows task_entry_db_ if necessary." alt="" coords="1669,1373,1869,1400"/>
-<area shape="rect" href="../../d0/d91/time__util_8h.html#a2f270cfe648c0ce445c232fdd0c8d811" title=" " alt="" coords="1201,1120,1348,1147"/>
-<area shape="rect" href="../../d9/daa/classTaskEntry.html#a9f9995e79b253357f7dfa643793c8921" title=" " alt="" coords="1177,1171,1372,1197"/>
-<area shape="rect" href="../../d1/d72/classTaskGroup.html#a24ebbf084ed102baa1dc58c862ea59b1" title=" " alt="" coords="1175,1019,1374,1045"/>
-<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a90b7b783be74c5bbf43be4cb4cbbac03" title="Get TaskGroup for a task_id. Grows task_entry_db_ if necessary." alt="" coords="1424,1424,1621,1451"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a5e3f1bfa897d417146124d3d71d83267" title=" " alt="" coords="509,149,667,176"/>
-<area shape="rect" href="../../d8/dfe/classAgent.html#af787ed7e0bd4a146b543158be03fcc85" title=" " alt="" coords="763,141,845,168"/>
-<area shape="rect" href="../../d3/d55/classPktModule.html#a702e512b54931edf89b116338fcb240f" title=" " alt="" coords="725,192,883,219"/>
-<area shape="rect" href="../../d5/d94/classPktHandler.html#ab5a99acd484c2d1099bfa8e09a074506" title=" " alt="" coords="715,91,893,117"/>
+<div class="center"><img src="../../da/d13/classDnsHandler_affc282be779f713af992f879dafc1727_cgraph.png" border="0" usemap="#ada/d13/classDnsHandler_affc282be779f713af992f879dafc1727_cgraph" alt=""/></div>
+<map name="ada/d13/classDnsHandler_affc282be779f713af992f879dafc1727_cgraph" id="ada/d13/classDnsHandler_affc282be779f713af992f879dafc1727_cgraph">
+<area shape="rect" title=" " alt="" coords="5,667,195,694"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#aede77bf320310342de1547cf41b67a95" title=" " alt="" coords="268,287,436,314"/>
+<area shape="rect" href="../../df/da5/classProtoHandler.html#a03df49b4b402cfca884456abdd216160" title=" " alt="" coords="519,578,657,605"/>
+<area shape="rect" href="../../d8/d1a/classBindUtil.html#a1228d61f094bf4864c4171c4eeeabdcf" title=" " alt="" coords="269,389,435,415"/>
+<area shape="rect" href="../../dc/dea/classTimer.html#a18a9ec123397a973c72243c8372c237f" title=" " alt="" coords="753,363,855,390"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a066e2f97fc77643e1a2185da767b63a3" title=" " alt="" coords="269,490,435,517"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#ac576f02d55179047ffcb1e283a774e9f" title=" " alt="" coords="253,541,451,567"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#aa0b00e82d3a2a27a8d658c51619f78cd" title=" " alt="" coords="250,591,454,618"/>
+<area shape="rect" href="../../d8/dfe/classAgent.html#a0346274c6f2b7f16c5eb0ebe0470277e" title=" " alt="" coords="518,769,658,795"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a09e590cb16410692c80a392a552735ed" title=" " alt="" coords="269,693,435,719"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a4a02d7b86dbd0f71f180e5469a283034" title=" " alt="" coords="243,743,461,770"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a73188fb6bca19105b6be5b421fd6ecd7" title=" " alt="" coords="258,794,446,821"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#aaf31a3db2f1f6585a8728e73ae62efb2" title=" " alt="" coords="275,845,429,871"/>
+<area shape="rect" href="../../d0/d5b/classBindResolver.html#a784fbf313fe05a09e6e70cc427b21baf" title=" " alt="" coords="274,895,430,922"/>
+<area shape="rect" href="../../dc/dea/classTimer.html#a884738fb312e353e7d89fce007f02485" title=" " alt="" coords="306,1047,398,1074"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#ab2e80968f45d4d333cd9c928977b7807" title=" " alt="" coords="288,997,416,1023"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#af1ca3dac83c9e1e2f81fbe00404f588a" title=" " alt="" coords="267,946,437,973"/>
+<area shape="rect" href="../../df/ddc/classTaskScheduler.html#adc75dda98486053fdcc079259a069dba" title="Cancels a Task that can be in RUN/WAIT state. The caller needs to ensure that the task exists when Ca..." alt="" coords="955,375,1111,402"/>
+<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a951ae2a1d1b7700618defdcc1ea53a70" title=" " alt="" coords="1661,794,1848,821"/>
+<area shape="rect" href="../../dc/dea/classTimer.html#a17836a643bf23f904ba878379bdb6d66" title=" " alt="" coords="976,599,1091,626"/>
+<area shape="rect" href="../../d9/daa/classTaskEntry.html#ad1e299ed899484cf3345fd5796faa9f4" title="Adds a task to deferq_. Only one task of a given instance goes into deferq_ for its policies." alt="" coords="1435,921,1603,947"/>
+<area shape="rect" href="../../d1/d72/classTaskGroup.html#a7b09b746cd37fd33b6e66ec612aba7b0" title="Add task to deferq_ Only one task of a given instance goes into deferq_ for its policies." alt="" coords="1433,469,1605,495"/>
+<area shape="rect" href="../../d9/daa/classTaskEntry.html#ac00fd1b95fc5639c9fe784b7c87f618e" title="Deletes a task from deferq_." alt="" coords="1175,287,1374,314"/>
+<area shape="rect" href="../../d1/d72/classTaskGroup.html#a5a2a8cedf0b9eb9c19b1dbd8e0b23101" title="Delete task from deferq_." alt="" coords="1173,338,1376,365"/>
+<area shape="rect" href="../../d9/daa/classTaskEntry.html#a0a22e1c5b06a2edd312872eab4c00e63" title=" " alt="" coords="1178,389,1371,415"/>
+<area shape="rect" href="../../d1/d72/classTaskGroup.html#a9603ac4fad9d7c6d6ee28fe89aaa9011" title=" " alt="" coords="1179,69,1370,95"/>
+<area shape="rect" href="../../d9/daa/classTaskEntry.html#a26a37e37bbbfb17a1c756149e94c435d" title=" " alt="" coords="1199,642,1350,669"/>
+<area shape="rect" href="../../d1/d72/classTaskGroup.html#a6f583e0f79fdda4c333fa1d2631e734b" title=" " alt="" coords="1197,490,1352,517"/>
+<area shape="rect" href="../../df/ddc/classTaskScheduler.html#aa2450ffe71d1f61ce6edb05b24181c18" title="Query TaskEntry for a task&#45;id and task&#45;instance." alt="" coords="1185,120,1365,161"/>
+<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a3ab2594ccd7ae1114f15b17954b1081e" title="Query TaskGroup for a task_id.Assumes valid entry is present for task_id." alt="" coords="1429,179,1609,220"/>
+<area shape="rect" href="../../d6/d9c/classTask.html#aa79d027f39885d32a58754b3aa7acf82" title="Returns the code ID of this task." alt="" coords="1207,541,1342,567"/>
+<area shape="rect" href="../../d6/d9c/classTask.html#aaeaeb071eac555ab3e4c211a04838457" title="Returns the data ID of this task." alt="" coords="1209,591,1340,618"/>
+<area shape="rect" href="../../d9/daa/classTaskEntry.html#ada5e66d0e7cc9226a4362826c2a83710" title=" " alt="" coords="1443,718,1594,745"/>
+<area shape="rect" href="../../d1/d72/classTaskGroup.html#adbbe9dbe539167ea8fec08d2d4f3ee5c" title=" " alt="" coords="1424,127,1613,154"/>
+<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a51698e1056f0a1694680e8fc9481a2c8" title="TaskScheduler constructor. TBB assumes it can use the &quot;thread&quot; invoking tbb::scheduler can be used fo..." alt="" coords="1896,794,2099,821"/>
+<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a309fd50fb8c035c5346e05663c6e4377" title="Get number of tbb worker threads. For testing purposes only. Limit the number of tbb worker threads." alt="" coords="2147,787,2324,828"/>
+<area shape="rect" href="../../dc/dea/classTimer.html#ad2ba96910994cdf5e2374fff710faa83" title=" " alt="" coords="511,1098,665,1125"/>
+<area shape="rect" href="../../dc/dea/classTimer.html#aef17b80e215a73272b170b15b7d559fa" title=" " alt="" coords="544,997,632,1023"/>
+<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a5f93f3e598f38ca60fbe8e9d159bb633" title="Enqueues a task for running. Starts task if all policy rules are met else puts task in waitq...." alt="" coords="721,1098,887,1125"/>
+<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a036341eb30a8caf89197acd5363607a5" title=" " alt="" coords="941,787,1125,828"/>
+<area shape="rect" href="../../d1/d72/classTaskGroup.html#a5988850ba190eed287453464b0802638" title="Enqueue TaskEntry in disable_entry&#39;s deferQ." alt="" coords="1183,946,1367,973"/>
+<area shape="rect" href="../../d9/daa/classTaskEntry.html#a7e0b6e3108a3ba0217cfd139874ec114" title=" " alt="" coords="1437,794,1600,821"/>
+<area shape="rect" href="../../d0/d91/time__util_8h.html#a2f270cfe648c0ce445c232fdd0c8d811" title=" " alt="" coords="1201,997,1348,1023"/>
+<area shape="rect" href="../../d9/daa/classTaskEntry.html#a9f9995e79b253357f7dfa643793c8921" title=" " alt="" coords="1177,794,1372,821"/>
+<area shape="rect" href="../../d1/d72/classTaskGroup.html#a24ebbf084ed102baa1dc58c862ea59b1" title=" " alt="" coords="1175,743,1374,770"/>
+<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a90b7b783be74c5bbf43be4cb4cbbac03" title="Get TaskGroup for a task_id. Grows task_entry_db_ if necessary." alt="" coords="1176,1098,1373,1125"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a0f7aa3ce6077647767b93c681b18b47e" title=" " alt="" coords="509,946,667,973"/>
+<area shape="rect" href="../../d8/dfe/classAgent.html#af787ed7e0bd4a146b543158be03fcc85" title=" " alt="" coords="763,946,845,973"/>
+<area shape="rect" href="../../d3/d55/classPktModule.html#a702e512b54931edf89b116338fcb240f" title=" " alt="" coords="725,997,883,1023"/>
+<area shape="rect" href="../../d5/d94/classPktHandler.html#ab5a99acd484c2d1099bfa8e09a074506" title=" " alt="" coords="715,895,893,922"/>
 </map>
 </div>
 
@@ -2373,7 +2379,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00891">891</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00911">911</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -2429,62 +2435,62 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00669">669</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00681">681</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="../../da/d13/classDnsHandler_a8a7a41f3f85da8884b23e1755a886865_cgraph.png" border="0" usemap="#ada/d13/classDnsHandler_a8a7a41f3f85da8884b23e1755a886865_cgraph" alt=""/></div>
 <map name="ada/d13/classDnsHandler_a8a7a41f3f85da8884b23e1755a886865_cgraph" id="ada/d13/classDnsHandler_a8a7a41f3f85da8884b23e1755a886865_cgraph">
-<area shape="rect" title=" " alt="" coords="5,351,191,393"/>
-<area shape="rect" href="../../df/da5/classProtoHandler.html#a03df49b4b402cfca884456abdd216160" title=" " alt="" coords="752,207,891,233"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a3d87b655d9419c7f7d92566bcbbc8f50" title=" " alt="" coords="254,257,413,284"/>
-<area shape="rect" href="../../d8/dfe/classAgent.html#a0346274c6f2b7f16c5eb0ebe0470277e" title=" " alt="" coords="751,308,891,335"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a4590e50bee0131b14e5dd1cc87448393" title=" " alt="" coords="259,359,408,385"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a0663a5fbf8d533ad04f895a01bef6e4f" title=" " alt="" coords="244,409,423,436"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a1310cd44074e1860cb399e2163dbd7c9" title=" " alt="" coords="254,460,413,487"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a59c4a8dbaea54ecaf73364e9d2dfd0b1" title=" " alt="" coords="239,587,428,613"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#ac1f7cbe0dea13784ccbfea88dbdb3486" title=" " alt="" coords="501,460,669,487"/>
-<area shape="rect" href="../../d8/d1a/classBindUtil.html#a1228d61f094bf4864c4171c4eeeabdcf" title=" " alt="" coords="503,511,668,537"/>
-<area shape="rect" href="../../dc/dea/classTimer.html#a18a9ec123397a973c72243c8372c237f" title=" " alt="" coords="986,803,1089,829"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a039580312a6da053d2855ff9f08b1436" title=" " alt="" coords="503,612,668,639"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a9074b701caf3d9e38984f3da57f3e2c0" title=" " alt="" coords="487,663,684,689"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#aa0b00e82d3a2a27a8d658c51619f78cd" title=" " alt="" coords="483,713,687,740"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a09e590cb16410692c80a392a552735ed" title=" " alt="" coords="502,764,669,791"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a573cb759aba6cc90a3eb3569dfdedb04" title=" " alt="" coords="476,815,695,841"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#aaf31a3db2f1f6585a8728e73ae62efb2" title=" " alt="" coords="508,865,663,892"/>
-<area shape="rect" href="../../d0/d5b/classBindResolver.html#a784fbf313fe05a09e6e70cc427b21baf" title=" " alt="" coords="507,916,663,943"/>
-<area shape="rect" href="../../dc/dea/classTimer.html#a884738fb312e353e7d89fce007f02485" title=" " alt="" coords="539,967,631,993"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#ab2e80968f45d4d333cd9c928977b7807" title=" " alt="" coords="521,359,649,385"/>
-<area shape="rect" href="../../da/d13/classDnsHandler.html#a8c6bac72366d8092968368237973ea58" title=" " alt="" coords="500,257,671,284"/>
-<area shape="rect" href="../../df/ddc/classTaskScheduler.html#adc75dda98486053fdcc079259a069dba" title="Cancels a Task that can be in RUN/WAIT state. The caller needs to ensure that the task exists when Ca..." alt="" coords="1189,359,1345,385"/>
-<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a951ae2a1d1b7700618defdcc1ea53a70" title=" " alt="" coords="1659,840,1845,867"/>
-<area shape="rect" href="../../dc/dea/classTimer.html#a17836a643bf23f904ba878379bdb6d66" title=" " alt="" coords="1209,941,1324,968"/>
-<area shape="rect" href="../../d9/daa/classTaskEntry.html#ad1e299ed899484cf3345fd5796faa9f4" title="Adds a task to deferq_. Only one task of a given instance goes into deferq_ for its policies." alt="" coords="1668,688,1836,715"/>
-<area shape="rect" href="../../d1/d72/classTaskGroup.html#a7b09b746cd37fd33b6e66ec612aba7b0" title="Add task to deferq_ Only one task of a given instance goes into deferq_ for its policies." alt="" coords="1422,131,1594,157"/>
-<area shape="rect" href="../../d9/daa/classTaskEntry.html#ac00fd1b95fc5639c9fe784b7c87f618e" title="Deletes a task from deferq_." alt="" coords="1409,181,1607,208"/>
-<area shape="rect" href="../../d1/d72/classTaskGroup.html#a5a2a8cedf0b9eb9c19b1dbd8e0b23101" title="Delete task from deferq_." alt="" coords="1407,232,1609,259"/>
-<area shape="rect" href="../../d9/daa/classTaskEntry.html#a0a22e1c5b06a2edd312872eab4c00e63" title=" " alt="" coords="1411,283,1605,309"/>
-<area shape="rect" href="../../d1/d72/classTaskGroup.html#a9603ac4fad9d7c6d6ee28fe89aaa9011" title=" " alt="" coords="1413,333,1603,360"/>
-<area shape="rect" href="../../d9/daa/classTaskEntry.html#a26a37e37bbbfb17a1c756149e94c435d" title=" " alt="" coords="1433,435,1583,461"/>
-<area shape="rect" href="../../d1/d72/classTaskGroup.html#a6f583e0f79fdda4c333fa1d2631e734b" title=" " alt="" coords="1431,485,1585,512"/>
-<area shape="rect" href="../../df/ddc/classTaskScheduler.html#aa2450ffe71d1f61ce6edb05b24181c18" title="Query TaskEntry for a task&#45;id and task&#45;instance." alt="" coords="1418,65,1598,106"/>
-<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a3ab2594ccd7ae1114f15b17954b1081e" title="Query TaskGroup for a task_id.Assumes valid entry is present for task_id." alt="" coords="1662,6,1842,47"/>
-<area shape="rect" href="../../d6/d9c/classTask.html#aa79d027f39885d32a58754b3aa7acf82" title="Returns the code ID of this task." alt="" coords="1441,536,1575,563"/>
-<area shape="rect" href="../../d6/d9c/classTask.html#aaeaeb071eac555ab3e4c211a04838457" title="Returns the data ID of this task." alt="" coords="1443,587,1573,613"/>
-<area shape="rect" href="../../d9/daa/classTaskEntry.html#ada5e66d0e7cc9226a4362826c2a83710" title=" " alt="" coords="1433,637,1583,664"/>
-<area shape="rect" href="../../d1/d72/classTaskGroup.html#adbbe9dbe539167ea8fec08d2d4f3ee5c" title=" " alt="" coords="1657,72,1847,99"/>
-<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a51698e1056f0a1694680e8fc9481a2c8" title="TaskScheduler constructor. TBB assumes it can use the &quot;thread&quot; invoking tbb::scheduler can be used fo..." alt="" coords="1895,840,2097,867"/>
-<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a309fd50fb8c035c5346e05663c6e4377" title="Get number of tbb worker threads. For testing purposes only. Limit the number of tbb worker threads." alt="" coords="2145,833,2323,874"/>
-<area shape="rect" href="../../dc/dea/classTimer.html#ad2ba96910994cdf5e2374fff710faa83" title=" " alt="" coords="745,891,898,917"/>
-<area shape="rect" href="../../dc/dea/classTimer.html#aef17b80e215a73272b170b15b7d559fa" title=" " alt="" coords="777,992,865,1019"/>
-<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a5f93f3e598f38ca60fbe8e9d159bb633" title="Enqueues a task for running. Starts task if all policy rules are met else puts task in waitq...." alt="" coords="954,713,1121,740"/>
-<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a036341eb30a8caf89197acd5363607a5" title=" " alt="" coords="1175,630,1359,671"/>
-<area shape="rect" href="../../d1/d72/classTaskGroup.html#a5988850ba190eed287453464b0802638" title="Enqueue TaskEntry in disable_entry&#39;s deferQ." alt="" coords="1416,688,1600,715"/>
-<area shape="rect" href="../../d9/daa/classTaskEntry.html#a7e0b6e3108a3ba0217cfd139874ec114" title=" " alt="" coords="1427,789,1589,816"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a5e3f1bfa897d417146124d3d71d83267" title=" " alt="" coords="743,257,900,284"/>
-<area shape="rect" href="../../d8/dfe/classAgent.html#af787ed7e0bd4a146b543158be03fcc85" title=" " alt="" coords="996,257,1079,284"/>
-<area shape="rect" href="../../d3/d55/classPktModule.html#a702e512b54931edf89b116338fcb240f" title=" " alt="" coords="958,308,1117,335"/>
-<area shape="rect" href="../../d5/d94/classPktHandler.html#ab5a99acd484c2d1099bfa8e09a074506" title=" " alt="" coords="948,207,1127,233"/>
+<area shape="rect" title=" " alt="" coords="5,170,191,212"/>
+<area shape="rect" href="../../df/da5/classProtoHandler.html#a03df49b4b402cfca884456abdd216160" title=" " alt="" coords="752,26,891,52"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a3d87b655d9419c7f7d92566bcbbc8f50" title=" " alt="" coords="254,76,413,103"/>
+<area shape="rect" href="../../d8/dfe/classAgent.html#a0346274c6f2b7f16c5eb0ebe0470277e" title=" " alt="" coords="751,127,891,154"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a4590e50bee0131b14e5dd1cc87448393" title=" " alt="" coords="259,178,408,204"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a0663a5fbf8d533ad04f895a01bef6e4f" title=" " alt="" coords="244,228,423,255"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#a1310cd44074e1860cb399e2163dbd7c9" title=" " alt="" coords="254,279,413,306"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#affc282be779f713af992f879dafc1727" title=" " alt="" coords="239,431,428,458"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#aede77bf320310342de1547cf41b67a95" title=" " alt="" coords="501,279,669,306"/>
+<area shape="rect" href="../../d8/d1a/classBindUtil.html#a1228d61f094bf4864c4171c4eeeabdcf" title=" " alt="" coords="503,330,668,356"/>
+<area shape="rect" href="../../dc/dea/classTimer.html#a18a9ec123397a973c72243c8372c237f" title=" " alt="" coords="770,576,873,603"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a066e2f97fc77643e1a2185da767b63a3" title=" " alt="" coords="503,431,668,458"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#ac576f02d55179047ffcb1e283a774e9f" title=" " alt="" coords="487,482,684,508"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#aa0b00e82d3a2a27a8d658c51619f78cd" title=" " alt="" coords="483,532,687,559"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a09e590cb16410692c80a392a552735ed" title=" " alt="" coords="502,583,669,610"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a4a02d7b86dbd0f71f180e5469a283034" title=" " alt="" coords="476,634,695,660"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a73188fb6bca19105b6be5b421fd6ecd7" title=" " alt="" coords="491,684,679,711"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#aaf31a3db2f1f6585a8728e73ae62efb2" title=" " alt="" coords="508,735,663,762"/>
+<area shape="rect" href="../../d0/d5b/classBindResolver.html#a784fbf313fe05a09e6e70cc427b21baf" title=" " alt="" coords="507,786,663,812"/>
+<area shape="rect" href="../../dc/dea/classTimer.html#a884738fb312e353e7d89fce007f02485" title=" " alt="" coords="539,836,631,863"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#ab2e80968f45d4d333cd9c928977b7807" title=" " alt="" coords="521,178,649,204"/>
+<area shape="rect" href="../../da/d13/classDnsHandler.html#af1ca3dac83c9e1e2f81fbe00404f588a" title=" " alt="" coords="500,76,671,103"/>
+<area shape="rect" href="../../df/ddc/classTaskScheduler.html#adc75dda98486053fdcc079259a069dba" title="Cancels a Task that can be in RUN/WAIT state. The caller needs to ensure that the task exists when Ca..." alt="" coords="1206,558,1362,584"/>
+<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a951ae2a1d1b7700618defdcc1ea53a70" title=" " alt="" coords="948,836,1135,863"/>
+<area shape="rect" href="../../dc/dea/classTimer.html#a17836a643bf23f904ba878379bdb6d66" title=" " alt="" coords="984,678,1099,704"/>
+<area shape="rect" href="../../d9/daa/classTaskEntry.html#ad1e299ed899484cf3345fd5796faa9f4" title="Adds a task to deferq_. Only one task of a given instance goes into deferq_ for its policies." alt="" coords="1695,887,1863,914"/>
+<area shape="rect" href="../../d1/d72/classTaskGroup.html#a7b09b746cd37fd33b6e66ec612aba7b0" title="Add task to deferq_ Only one task of a given instance goes into deferq_ for its policies." alt="" coords="1449,279,1621,306"/>
+<area shape="rect" href="../../d9/daa/classTaskEntry.html#ac00fd1b95fc5639c9fe784b7c87f618e" title="Deletes a task from deferq_." alt="" coords="1435,330,1634,356"/>
+<area shape="rect" href="../../d1/d72/classTaskGroup.html#a5a2a8cedf0b9eb9c19b1dbd8e0b23101" title="Delete task from deferq_." alt="" coords="1433,380,1636,407"/>
+<area shape="rect" href="../../d9/daa/classTaskEntry.html#a0a22e1c5b06a2edd312872eab4c00e63" title=" " alt="" coords="1438,431,1631,458"/>
+<area shape="rect" href="../../d1/d72/classTaskGroup.html#a9603ac4fad9d7c6d6ee28fe89aaa9011" title=" " alt="" coords="1439,482,1630,508"/>
+<area shape="rect" href="../../d9/daa/classTaskEntry.html#a26a37e37bbbfb17a1c756149e94c435d" title=" " alt="" coords="1459,786,1610,812"/>
+<area shape="rect" href="../../d1/d72/classTaskGroup.html#a6f583e0f79fdda4c333fa1d2631e734b" title=" " alt="" coords="1457,836,1612,863"/>
+<area shape="rect" href="../../df/ddc/classTaskScheduler.html#aa2450ffe71d1f61ce6edb05b24181c18" title="Query TaskEntry for a task&#45;id and task&#45;instance." alt="" coords="1445,213,1625,254"/>
+<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a3ab2594ccd7ae1114f15b17954b1081e" title="Query TaskGroup for a task_id.Assumes valid entry is present for task_id." alt="" coords="1689,398,1869,440"/>
+<area shape="rect" href="../../d6/d9c/classTask.html#aa79d027f39885d32a58754b3aa7acf82" title="Returns the code ID of this task." alt="" coords="1467,634,1602,660"/>
+<area shape="rect" href="../../d6/d9c/classTask.html#aaeaeb071eac555ab3e4c211a04838457" title="Returns the data ID of this task." alt="" coords="1469,684,1600,711"/>
+<area shape="rect" href="../../d9/daa/classTaskEntry.html#ada5e66d0e7cc9226a4362826c2a83710" title=" " alt="" coords="1459,735,1610,762"/>
+<area shape="rect" href="../../d1/d72/classTaskGroup.html#adbbe9dbe539167ea8fec08d2d4f3ee5c" title=" " alt="" coords="1684,220,1873,247"/>
+<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a51698e1056f0a1694680e8fc9481a2c8" title="TaskScheduler constructor. TBB assumes it can use the &quot;thread&quot; invoking tbb::scheduler can be used fo..." alt="" coords="1183,920,1385,947"/>
+<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a309fd50fb8c035c5346e05663c6e4377" title="Get number of tbb worker threads. For testing purposes only. Limit the number of tbb worker threads." alt="" coords="1446,989,1623,1030"/>
+<area shape="rect" href="../../dc/dea/classTimer.html#ad2ba96910994cdf5e2374fff710faa83" title=" " alt="" coords="745,811,898,838"/>
+<area shape="rect" href="../../dc/dea/classTimer.html#aef17b80e215a73272b170b15b7d559fa" title=" " alt="" coords="777,862,865,888"/>
+<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a5f93f3e598f38ca60fbe8e9d159bb633" title="Enqueues a task for running. Starts task if all policy rules are met else puts task in waitq...." alt="" coords="958,786,1125,812"/>
+<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a036341eb30a8caf89197acd5363607a5" title=" " alt="" coords="1192,778,1376,820"/>
+<area shape="rect" href="../../d1/d72/classTaskGroup.html#a5988850ba190eed287453464b0802638" title="Enqueue TaskEntry in disable_entry&#39;s deferQ." alt="" coords="1443,887,1627,914"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a0f7aa3ce6077647767b93c681b18b47e" title=" " alt="" coords="743,76,900,103"/>
+<area shape="rect" href="../../d8/dfe/classAgent.html#af787ed7e0bd4a146b543158be03fcc85" title=" " alt="" coords="1000,76,1083,103"/>
+<area shape="rect" href="../../d3/d55/classPktModule.html#a702e512b54931edf89b116338fcb240f" title=" " alt="" coords="962,127,1121,154"/>
+<area shape="rect" href="../../d5/d94/classPktHandler.html#ab5a99acd484c2d1099bfa8e09a074506" title=" " alt="" coords="952,26,1131,52"/>
 </map>
 </div>
 
@@ -2524,7 +2530,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00807">807</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00827">827</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -2556,8 +2562,8 @@ Here is the call graph for this function:</div>
 
 </div>
 </div>
-<a id="a8c6bac72366d8092968368237973ea58"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a8c6bac72366d8092968368237973ea58">&#9670;&nbsp;</a></span>TimerExpiry()</h2>
+<a id="af1ca3dac83c9e1e2f81fbe00404f588a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af1ca3dac83c9e1e2f81fbe00404f588a">&#9670;&nbsp;</a></span>TimerExpiry()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -2566,22 +2572,32 @@ Here is the call graph for this function:</div>
           <td class="memname">bool DnsHandler::TimerExpiry </td>
           <td>(</td>
           <td class="paramtype">uint16_t&#160;</td>
-          <td class="paramname"><em>xid</em></td><td>)</td>
+          <td class="paramname"><em>xid</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramname"><em>socket_index</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l01114">1114</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l01134">1134</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><img src="../../da/d13/classDnsHandler_a8c6bac72366d8092968368237973ea58_cgraph.png" border="0" usemap="#ada/d13/classDnsHandler_a8c6bac72366d8092968368237973ea58_cgraph" alt=""/></div>
-<map name="ada/d13/classDnsHandler_a8c6bac72366d8092968368237973ea58_cgraph" id="ada/d13/classDnsHandler_a8c6bac72366d8092968368237973ea58_cgraph">
+<div class="center"><img src="../../da/d13/classDnsHandler_af1ca3dac83c9e1e2f81fbe00404f588a_cgraph.png" border="0" usemap="#ada/d13/classDnsHandler_af1ca3dac83c9e1e2f81fbe00404f588a_cgraph" alt=""/></div>
+<map name="ada/d13/classDnsHandler_af1ca3dac83c9e1e2f81fbe00404f588a_cgraph" id="ada/d13/classDnsHandler_af1ca3dac83c9e1e2f81fbe00404f588a_cgraph">
 <area shape="rect" title=" " alt="" coords="5,56,176,83"/>
 <area shape="rect" href="../../df/da5/classProtoHandler.html#a03df49b4b402cfca884456abdd216160" title=" " alt="" coords="233,5,372,32"/>
 <area shape="rect" href="../../d8/dfe/classAgent.html#a0346274c6f2b7f16c5eb0ebe0470277e" title=" " alt="" coords="233,56,373,83"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a5e3f1bfa897d417146124d3d71d83267" title=" " alt="" coords="224,107,381,133"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a0f7aa3ce6077647767b93c681b18b47e" title=" " alt="" coords="224,107,381,133"/>
 <area shape="rect" href="../../d8/dfe/classAgent.html#af787ed7e0bd4a146b543158be03fcc85" title=" " alt="" coords="477,56,560,83"/>
 <area shape="rect" href="../../d3/d55/classPktModule.html#a702e512b54931edf89b116338fcb240f" title=" " alt="" coords="439,107,598,133"/>
 <area shape="rect" href="../../d5/d94/classPktHandler.html#ab5a99acd484c2d1099bfa8e09a074506" title=" " alt="" coords="429,157,608,184"/>
@@ -2614,7 +2630,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l01028">1028</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l01048">1048</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -2676,7 +2692,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00793">793</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00813">813</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -2734,7 +2750,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l01019">1019</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l01039">1039</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -2781,7 +2797,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00995">995</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l01015">1015</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -2818,7 +2834,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00972">972</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l00992">992</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
 
 </div>
 </div>
@@ -2845,7 +2861,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l01093">1093</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../da/d40/dns__handler_8cc_source.html#l01113">1113</a> of file <a class="el" href="../../da/d40/dns__handler_8cc_source.html">dns_handler.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -2932,7 +2948,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d5/d80/dns__handler_8h_source.html#l00130">130</a> of file <a class="el" href="../../d5/d80/dns__handler_8h_source.html">dns_handler.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d5/d80/dns__handler_8h_source.html#l00132">132</a> of file <a class="el" href="../../d5/d80/dns__handler_8h_source.html">dns_handler.h</a>.</p>
 
 </div>
 </div>
@@ -2956,7 +2972,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d5/d80/dns__handler_8h_source.html#l00116">116</a> of file <a class="el" href="../../d5/d80/dns__handler_8h_source.html">dns_handler.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d5/d80/dns__handler_8h_source.html#l00118">118</a> of file <a class="el" href="../../d5/d80/dns__handler_8h_source.html">dns_handler.h</a>.</p>
 
 </div>
 </div>
@@ -2980,7 +2996,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d5/d80/dns__handler_8h_source.html#l00129">129</a> of file <a class="el" href="../../d5/d80/dns__handler_8h_source.html">dns_handler.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d5/d80/dns__handler_8h_source.html#l00131">131</a> of file <a class="el" href="../../d5/d80/dns__handler_8h_source.html">dns_handler.h</a>.</p>
 
 </div>
 </div>
@@ -3028,7 +3044,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d5/d80/dns__handler_8h_source.html#l00115">115</a> of file <a class="el" href="../../d5/d80/dns__handler_8h_source.html">dns_handler.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d5/d80/dns__handler_8h_source.html#l00117">117</a> of file <a class="el" href="../../d5/d80/dns__handler_8h_source.html">dns_handler.h</a>.</p>
 
 </div>
 </div>
@@ -3076,7 +3092,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d5/d80/dns__handler_8h_source.html#l00118">118</a> of file <a class="el" href="../../d5/d80/dns__handler_8h_source.html">dns_handler.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d5/d80/dns__handler_8h_source.html#l00120">120</a> of file <a class="el" href="../../d5/d80/dns__handler_8h_source.html">dns_handler.h</a>.</p>
 
 </div>
 </div>
@@ -3100,7 +3116,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d5/d80/dns__handler_8h_source.html#l00117">117</a> of file <a class="el" href="../../d5/d80/dns__handler_8h_source.html">dns_handler.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d5/d80/dns__handler_8h_source.html#l00119">119</a> of file <a class="el" href="../../d5/d80/dns__handler_8h_source.html">dns_handler.h</a>.</p>
 
 </div>
 </div>
@@ -3124,7 +3140,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d5/d80/dns__handler_8h_source.html#l00119">119</a> of file <a class="el" href="../../d5/d80/dns__handler_8h_source.html">dns_handler.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d5/d80/dns__handler_8h_source.html#l00121">121</a> of file <a class="el" href="../../d5/d80/dns__handler_8h_source.html">dns_handler.h</a>.</p>
 
 </div>
 </div>
@@ -3148,7 +3164,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d5/d80/dns__handler_8h_source.html#l00121">121</a> of file <a class="el" href="../../d5/d80/dns__handler_8h_source.html">dns_handler.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d5/d80/dns__handler_8h_source.html#l00123">123</a> of file <a class="el" href="../../d5/d80/dns__handler_8h_source.html">dns_handler.h</a>.</p>
 
 </div>
 </div>
@@ -3172,7 +3188,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d5/d80/dns__handler_8h_source.html#l00122">122</a> of file <a class="el" href="../../d5/d80/dns__handler_8h_source.html">dns_handler.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d5/d80/dns__handler_8h_source.html#l00124">124</a> of file <a class="el" href="../../d5/d80/dns__handler_8h_source.html">dns_handler.h</a>.</p>
 
 </div>
 </div>
@@ -3220,7 +3236,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d5/d80/dns__handler_8h_source.html#l00128">128</a> of file <a class="el" href="../../d5/d80/dns__handler_8h_source.html">dns_handler.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d5/d80/dns__handler_8h_source.html#l00130">130</a> of file <a class="el" href="../../d5/d80/dns__handler_8h_source.html">dns_handler.h</a>.</p>
 
 </div>
 </div>
@@ -3244,7 +3260,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d5/d80/dns__handler_8h_source.html#l00123">123</a> of file <a class="el" href="../../d5/d80/dns__handler_8h_source.html">dns_handler.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d5/d80/dns__handler_8h_source.html#l00125">125</a> of file <a class="el" href="../../d5/d80/dns__handler_8h_source.html">dns_handler.h</a>.</p>
 
 </div>
 </div>
@@ -3268,7 +3284,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d5/d80/dns__handler_8h_source.html#l00126">126</a> of file <a class="el" href="../../d5/d80/dns__handler_8h_source.html">dns_handler.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d5/d80/dns__handler_8h_source.html#l00128">128</a> of file <a class="el" href="../../d5/d80/dns__handler_8h_source.html">dns_handler.h</a>.</p>
 
 </div>
 </div>
@@ -3292,7 +3308,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d5/d80/dns__handler_8h_source.html#l00124">124</a> of file <a class="el" href="../../d5/d80/dns__handler_8h_source.html">dns_handler.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d5/d80/dns__handler_8h_source.html#l00126">126</a> of file <a class="el" href="../../d5/d80/dns__handler_8h_source.html">dns_handler.h</a>.</p>
 
 </div>
 </div>
@@ -3316,7 +3332,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d5/d80/dns__handler_8h_source.html#l00125">125</a> of file <a class="el" href="../../d5/d80/dns__handler_8h_source.html">dns_handler.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d5/d80/dns__handler_8h_source.html#l00127">127</a> of file <a class="el" href="../../d5/d80/dns__handler_8h_source.html">dns_handler.h</a>.</p>
 
 </div>
 </div>
@@ -3340,7 +3356,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d5/d80/dns__handler_8h_source.html#l00127">127</a> of file <a class="el" href="../../d5/d80/dns__handler_8h_source.html">dns_handler.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d5/d80/dns__handler_8h_source.html#l00129">129</a> of file <a class="el" href="../../d5/d80/dns__handler_8h_source.html">dns_handler.h</a>.</p>
 
 </div>
 </div>
@@ -3412,7 +3428,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d5/d80/dns__handler_8h_source.html#l00120">120</a> of file <a class="el" href="../../d5/d80/dns__handler_8h_source.html">dns_handler.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d5/d80/dns__handler_8h_source.html#l00122">122</a> of file <a class="el" href="../../d5/d80/dns__handler_8h_source.html">dns_handler.h</a>.</p>
 
 </div>
 </div>

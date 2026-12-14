@@ -110,24 +110,28 @@ Collaboration diagram for BindResolver:</div>
 Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d9/de2/structBindResolver_1_1DnsServer.html">DnsServer</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../dd/de9/structBindResolver_1_1SocketContext.html">SocketContext</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-types"></a>
 Public Types</h2></td></tr>
-<tr class="memitem:ab426a3f6bdf6e0311af161ebf05fff39"><td class="memItemLeft" align="right" valign="top">typedef boost::function&lt; void(uint8_t *, std::size_t)&gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d5b/classBindResolver.html#ab426a3f6bdf6e0311af161ebf05fff39">Callback</a></td></tr>
-<tr class="separator:ab426a3f6bdf6e0311af161ebf05fff39"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeb2b62aaab8d80677d78102c7a3898c1"><td class="memItemLeft" align="right" valign="top">typedef boost::function&lt; void(uint8_t *, std::size_t, uint16_t)&gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d5b/classBindResolver.html#aeb2b62aaab8d80677d78102c7a3898c1">Callback</a></td></tr>
+<tr class="separator:aeb2b62aaab8d80677d78102c7a3898c1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
-<tr class="memitem:a7f67088e7fc8af1247e70a272e6c0fa7"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d5b/classBindResolver.html#a7f67088e7fc8af1247e70a272e6c0fa7">BindResolver</a> (boost::asio::io_context &amp;io, const std::vector&lt; <a class="el" href="../../d9/de2/structBindResolver_1_1DnsServer.html">DnsServer</a> &gt; &amp;dns_servers, uint16_t client_port, <a class="el" href="../../d0/d5b/classBindResolver.html#ab426a3f6bdf6e0311af161ebf05fff39">Callback</a> cb, uint8_t dscp)</td></tr>
-<tr class="separator:a7f67088e7fc8af1247e70a272e6c0fa7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4e6a7bd95ec912f275b629a3a0f73b0d"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d5b/classBindResolver.html#a4e6a7bd95ec912f275b629a3a0f73b0d">BindResolver</a> (boost::asio::io_context &amp;io, const std::vector&lt; <a class="el" href="../../d9/de2/structBindResolver_1_1DnsServer.html">DnsServer</a> &gt; &amp;dns_servers, uint16_t client_port, <a class="el" href="../../d0/d5b/classBindResolver.html#aeb2b62aaab8d80677d78102c7a3898c1">Callback</a> cb, uint8_t dscp, uint16_t pool_size=1)</td></tr>
+<tr class="separator:a4e6a7bd95ec912f275b629a3a0f73b0d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:adba6674d1b195854d1a473f07714f7f2"><td class="memItemLeft" align="right" valign="top">virtual&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d5b/classBindResolver.html#adba6674d1b195854d1a473f07714f7f2">~BindResolver</a> ()</td></tr>
 <tr class="separator:adba6674d1b195854d1a473f07714f7f2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a74e43f45e72d53eeba58e597f23d3139"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d5b/classBindResolver.html#a74e43f45e72d53eeba58e597f23d3139">SetupResolver</a> (const <a class="el" href="../../d9/de2/structBindResolver_1_1DnsServer.html">DnsServer</a> &amp;server, uint8_t idx)</td></tr>
 <tr class="separator:a74e43f45e72d53eeba58e597f23d3139"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a90350e190996a6c3bf3cbd3f687e572f"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d5b/classBindResolver.html#a90350e190996a6c3bf3cbd3f687e572f">DnsSend</a> (uint8_t *pkt, unsigned int dns_srv_index, std::size_t len)</td></tr>
-<tr class="separator:a90350e190996a6c3bf3cbd3f687e572f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:afaedbb58664e084f119caee00bc0cadf"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d5b/classBindResolver.html#afaedbb58664e084f119caee00bc0cadf">DnsSend</a> (uint8_t *pkt, boost::asio::ip::udp::endpoint ep, std::size_t len)</td></tr>
-<tr class="separator:afaedbb58664e084f119caee00bc0cadf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac3bac0a5c91a443043c80beca36ff2f9"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d5b/classBindResolver.html#ac3bac0a5c91a443043c80beca36ff2f9">DnsSend</a> (uint8_t *pkt, unsigned int dns_srv_index, std::size_t len, uint16_t socket_index=0)</td></tr>
+<tr class="separator:ac3bac0a5c91a443043c80beca36ff2f9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1481c3eb6dfedbdbcec8b979c4ab57ea"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d5b/classBindResolver.html#a1481c3eb6dfedbdbcec8b979c4ab57ea">DnsSend</a> (uint8_t *pkt, boost::asio::ip::udp::endpoint ep, std::size_t len, uint16_t socket_index=0)</td></tr>
+<tr class="separator:a1481c3eb6dfedbdbcec8b979c4ab57ea"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aee9b27bdcc8a715dd397afbcdfdc1e96"><td class="memItemLeft" align="right" valign="top">uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d5b/classBindResolver.html#aee9b27bdcc8a715dd397afbcdfdc1e96">GetSocketPoolSize</a> () const</td></tr>
+<tr class="separator:aee9b27bdcc8a715dd397afbcdfdc1e96"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad140c92e7bbb2afd354d4d845396529f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d5b/classBindResolver.html#ad140c92e7bbb2afd354d4d845396529f">SetDscpValue</a> (uint8_t val)</td></tr>
 <tr class="separator:ad140c92e7bbb2afd354d4d845396529f"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afb8cc0a4f52efff26fce8a55f8d8363e"><td class="memItemLeft" align="right" valign="top">uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d5b/classBindResolver.html#afb8cc0a4f52efff26fce8a55f8d8363e">GetDscpValue</a> ()</td></tr>
@@ -135,8 +139,8 @@ Public Member Functions</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
-<tr class="memitem:abc8743e442f4f0fb6a5abd2b5422b9a8"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d5b/classBindResolver.html#abc8743e442f4f0fb6a5abd2b5422b9a8">Init</a> (boost::asio::io_context &amp;io, const std::vector&lt; <a class="el" href="../../d9/de2/structBindResolver_1_1DnsServer.html">DnsServer</a> &gt; &amp;dns_servers, uint16_t client_port, <a class="el" href="../../d0/d5b/classBindResolver.html#ab426a3f6bdf6e0311af161ebf05fff39">Callback</a> cb, uint8_t dscp)</td></tr>
-<tr class="separator:abc8743e442f4f0fb6a5abd2b5422b9a8"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a822ec9f68f933c350936e9a418a20807"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d5b/classBindResolver.html#a822ec9f68f933c350936e9a418a20807">Init</a> (boost::asio::io_context &amp;io, const std::vector&lt; <a class="el" href="../../d9/de2/structBindResolver_1_1DnsServer.html">DnsServer</a> &gt; &amp;dns_servers, uint16_t client_port, <a class="el" href="../../d0/d5b/classBindResolver.html#aeb2b62aaab8d80677d78102c7a3898c1">Callback</a> cb, uint8_t dscp=0, uint16_t pool_size=1)</td></tr>
+<tr class="separator:a822ec9f68f933c350936e9a418a20807"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7cf3732a8d46617d9ec72cfaadcb39a2"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d5b/classBindResolver.html#a7cf3732a8d46617d9ec72cfaadcb39a2">Shutdown</a> ()</td></tr>
 <tr class="separator:a7cf3732a8d46617d9ec72cfaadcb39a2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a784fbf313fe05a09e6e70cc427b21baf"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../d0/d5b/classBindResolver.html">BindResolver</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d5b/classBindResolver.html#a784fbf313fe05a09e6e70cc427b21baf">Resolver</a> ()</td></tr>
@@ -144,6 +148,8 @@ Static Public Member Functions</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-static-attribs"></a>
 Static Public Attributes</h2></td></tr>
+<tr class="memitem:a702349e26d4aefc165e4f4caf84d4cbb"><td class="memItemLeft" align="right" valign="top">static constexpr uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d5b/classBindResolver.html#a702349e26d4aefc165e4f4caf84d4cbb">kDefaultSocketPoolSize</a> = 64</td></tr>
+<tr class="separator:a702349e26d4aefc165e4f4caf84d4cbb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a9de8e5c10bd859baf4062efaa7086416"><td class="memItemLeft" align="right" valign="top">static const int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d5b/classBindResolver.html#a9de8e5c10bd859baf4062efaa7086416">max_pkt_size</a> = 1024</td></tr>
 <tr class="separator:a9de8e5c10bd859baf4062efaa7086416"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad0a165d8f6dca7a6c692d553fa9b78fb"><td class="memItemLeft" align="right" valign="top">static const uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d5b/classBindResolver.html#ad0a165d8f6dca7a6c692d553fa9b78fb">max_dns_servers</a> = 2</td></tr>
@@ -153,23 +159,21 @@ Static Public Attributes</h2></td></tr>
 Private Member Functions</h2></td></tr>
 <tr class="memitem:ade2ceedbc18c3850e8c3a671a2cf9409"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d5b/classBindResolver.html#ade2ceedbc18c3850e8c3a671a2cf9409">SetDscpSocketOption</a> ()</td></tr>
 <tr class="separator:ade2ceedbc18c3850e8c3a671a2cf9409"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a6e443b6a4776be99b07d86d816092576"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d5b/classBindResolver.html#a6e443b6a4776be99b07d86d816092576">AsyncRead</a> ()</td></tr>
-<tr class="separator:a6e443b6a4776be99b07d86d816092576"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab89e72e35116860c9540af90327cac43"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d5b/classBindResolver.html#ab89e72e35116860c9540af90327cac43">AsyncRead</a> (uint16_t socket_index)</td></tr>
+<tr class="separator:ab89e72e35116860c9540af90327cac43"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aad79dd9db53d8811b11d41d12e9f09db"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d5b/classBindResolver.html#aad79dd9db53d8811b11d41d12e9f09db">DnsSendHandler</a> (const boost::system::error_code &amp;error, std::size_t length, uint8_t *pkt)</td></tr>
 <tr class="separator:aad79dd9db53d8811b11d41d12e9f09db"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5acf68efe317912a9ace1ea06dc05b10"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d5b/classBindResolver.html#a5acf68efe317912a9ace1ea06dc05b10">DnsRcvHandler</a> (const boost::system::error_code &amp;error, std::size_t length)</td></tr>
-<tr class="separator:a5acf68efe317912a9ace1ea06dc05b10"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af3dc40cf40992072f8a266e62656d5fa"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d5b/classBindResolver.html#af3dc40cf40992072f8a266e62656d5fa">DnsRcvHandler</a> (const boost::system::error_code &amp;error, std::size_t length, uint16_t socket_index)</td></tr>
+<tr class="separator:af3dc40cf40992072f8a266e62656d5fa"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad0edeebf0e6468a04f24e0eba4a66afa"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d5b/classBindResolver.html#ad0edeebf0e6468a04f24e0eba4a66afa">DISALLOW_COPY_AND_ASSIGN</a> (<a class="el" href="../../d0/d5b/classBindResolver.html">BindResolver</a>)</td></tr>
 <tr class="separator:ad0edeebf0e6468a04f24e0eba4a66afa"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pri-attribs"></a>
 Private Attributes</h2></td></tr>
-<tr class="memitem:ae69300e3cb9f8189c01618d00a7a45b6"><td class="memItemLeft" align="right" valign="top">uint8_t *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d5b/classBindResolver.html#ae69300e3cb9f8189c01618d00a7a45b6">pkt_buf_</a></td></tr>
-<tr class="separator:ae69300e3cb9f8189c01618d00a7a45b6"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9c8ca70b6b58b4c11cc725a359910824"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d0/d5b/classBindResolver.html#ab426a3f6bdf6e0311af161ebf05fff39">Callback</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d5b/classBindResolver.html#a9c8ca70b6b58b4c11cc725a359910824">cb_</a></td></tr>
+<tr class="memitem:a9c8ca70b6b58b4c11cc725a359910824"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d0/d5b/classBindResolver.html#aeb2b62aaab8d80677d78102c7a3898c1">Callback</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d5b/classBindResolver.html#a9c8ca70b6b58b4c11cc725a359910824">cb_</a></td></tr>
 <tr class="separator:a9c8ca70b6b58b4c11cc725a359910824"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:aaa7e4e152680d4fe9c3455079d53363f"><td class="memItemLeft" align="right" valign="top">boost::asio::ip::udp::socket&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d5b/classBindResolver.html#aaa7e4e152680d4fe9c3455079d53363f">sock_</a></td></tr>
-<tr class="separator:aaa7e4e152680d4fe9c3455079d53363f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a23e51a39b19ebed0cadfdbbf1aaff505"><td class="memItemLeft" align="right" valign="top">std::vector&lt; std::shared_ptr&lt; <a class="el" href="../../dd/de9/structBindResolver_1_1SocketContext.html">SocketContext</a> &gt; &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d5b/classBindResolver.html#a23e51a39b19ebed0cadfdbbf1aaff505">sockets_</a></td></tr>
+<tr class="separator:a23e51a39b19ebed0cadfdbbf1aaff505"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af4ef27f9e72616adc4c6f71fd9037200"><td class="memItemLeft" align="right" valign="top">std::vector&lt; boost::asio::ip::udp::endpoint * &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d5b/classBindResolver.html#af4ef27f9e72616adc4c6f71fd9037200">dns_ep_</a></td></tr>
 <tr class="separator:af4ef27f9e72616adc4c6f71fd9037200"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aaf1a5b02354a2c0693bebaf6b5c6fc1e"><td class="memItemLeft" align="right" valign="top">uint8_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d0/d5b/classBindResolver.html#aaf1a5b02354a2c0693bebaf6b5c6fc1e">dscp_value_</a></td></tr>
@@ -182,27 +186,27 @@ Static Private Attributes</h2></td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
 <div class="textblock">
-<p class="definition">Definition at line <a class="el" href="../../d4/d54/bind__resolver_8h_source.html#l00015">15</a> of file <a class="el" href="../../d4/d54/bind__resolver_8h_source.html">bind_resolver.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d4/d54/bind__resolver_8h_source.html#l00016">16</a> of file <a class="el" href="../../d4/d54/bind__resolver_8h_source.html">bind_resolver.h</a>.</p>
 </div><h2 class="groupheader">Member Typedef Documentation</h2>
-<a id="ab426a3f6bdf6e0311af161ebf05fff39"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ab426a3f6bdf6e0311af161ebf05fff39">&#9670;&nbsp;</a></span>Callback</h2>
+<a id="aeb2b62aaab8d80677d78102c7a3898c1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeb2b62aaab8d80677d78102c7a3898c1">&#9670;&nbsp;</a></span>Callback</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">typedef boost::function&lt;void(uint8_t *, std::size_t)&gt; <a class="el" href="../../d0/d5b/classBindResolver.html#ab426a3f6bdf6e0311af161ebf05fff39">BindResolver::Callback</a></td>
+          <td class="memname">typedef boost::function&lt;void(uint8_t *, std::size_t, uint16_t)&gt; <a class="el" href="../../d0/d5b/classBindResolver.html#aeb2b62aaab8d80677d78102c7a3898c1">BindResolver::Callback</a></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d4/d54/bind__resolver_8h_source.html#l00017">17</a> of file <a class="el" href="../../d4/d54/bind__resolver_8h_source.html">bind_resolver.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d4/d54/bind__resolver_8h_source.html#l00019">19</a> of file <a class="el" href="../../d4/d54/bind__resolver_8h_source.html">bind_resolver.h</a>.</p>
 
 </div>
 </div>
 <h2 class="groupheader">Constructor &amp; Destructor Documentation</h2>
-<a id="a7f67088e7fc8af1247e70a272e6c0fa7"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a7f67088e7fc8af1247e70a272e6c0fa7">&#9670;&nbsp;</a></span>BindResolver()</h2>
+<a id="a4e6a7bd95ec912f275b629a3a0f73b0d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4e6a7bd95ec912f275b629a3a0f73b0d">&#9670;&nbsp;</a></span>BindResolver()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -228,14 +232,20 @@ Static Private Attributes</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="../../d0/d5b/classBindResolver.html#ab426a3f6bdf6e0311af161ebf05fff39">Callback</a>&#160;</td>
+          <td class="paramtype"><a class="el" href="../../d0/d5b/classBindResolver.html#aeb2b62aaab8d80677d78102c7a3898c1">Callback</a>&#160;</td>
           <td class="paramname"><em>cb</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">uint8_t&#160;</td>
-          <td class="paramname"><em>dscp</em>&#160;</td>
+          <td class="paramname"><em>dscp</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramname"><em>pool_size</em> = <code>1</code>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -245,18 +255,18 @@ Static Private Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html#l00029">29</a> of file <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html">bind_resolver.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html#l00033">33</a> of file <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html">bind_resolver.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><img src="../../d0/d5b/classBindResolver_a7f67088e7fc8af1247e70a272e6c0fa7_cgraph.png" border="0" usemap="#ad0/d5b/classBindResolver_a7f67088e7fc8af1247e70a272e6c0fa7_cgraph" alt=""/></div>
-<map name="ad0/d5b/classBindResolver_a7f67088e7fc8af1247e70a272e6c0fa7_cgraph" id="ad0/d5b/classBindResolver_a7f67088e7fc8af1247e70a272e6c0fa7_cgraph">
+<div class="center"><img src="../../d0/d5b/classBindResolver_a4e6a7bd95ec912f275b629a3a0f73b0d_cgraph.png" border="0" usemap="#ad0/d5b/classBindResolver_a4e6a7bd95ec912f275b629a3a0f73b0d_cgraph" alt=""/></div>
+<map name="ad0/d5b/classBindResolver_a4e6a7bd95ec912f275b629a3a0f73b0d_cgraph" id="ad0/d5b/classBindResolver_a4e6a7bd95ec912f275b629a3a0f73b0d_cgraph">
 <area shape="rect" title=" " alt="" coords="5,56,188,83"/>
 <area shape="rect" href="../../de/d5f/address__util_8cc.html#ae69ead6c79c371290b0c6cd1b2145b63" title=" " alt="" coords="267,5,402,32"/>
-<area shape="rect" href="../../d0/d5b/classBindResolver.html#a6e443b6a4776be99b07d86d816092576" title=" " alt="" coords="249,56,421,83"/>
+<area shape="rect" href="../../d0/d5b/classBindResolver.html#ab89e72e35116860c9540af90327cac43" title=" " alt="" coords="249,56,421,83"/>
 <area shape="rect" href="../../d0/d5b/classBindResolver.html#ade2ceedbc18c3850e8c3a671a2cf9409" title=" " alt="" coords="236,107,433,149"/>
 <area shape="rect" href="../../de/d5f/address__util_8cc.html#a479eb5db1688548ad6ea91f45e2b1d45" title=" " alt="" coords="539,5,622,32"/>
-<area shape="rect" href="../../d0/d5b/classBindResolver.html#a5acf68efe317912a9ace1ea06dc05b10" title=" " alt="" coords="481,56,680,83"/>
+<area shape="rect" href="../../d0/d5b/classBindResolver.html#af3dc40cf40992072f8a266e62656d5fa" title=" " alt="" coords="481,56,680,83"/>
 </map>
 </div>
 
@@ -285,13 +295,13 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html#l00097">97</a> of file <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html">bind_resolver.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html#l00127">127</a> of file <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html">bind_resolver.cc</a>.</p>
 
 </div>
 </div>
 <h2 class="groupheader">Member Function Documentation</h2>
-<a id="a6e443b6a4776be99b07d86d816092576"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a6e443b6a4776be99b07d86d816092576">&#9670;&nbsp;</a></span>AsyncRead()</h2>
+<a id="ab89e72e35116860c9540af90327cac43"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab89e72e35116860c9540af90327cac43">&#9670;&nbsp;</a></span>AsyncRead()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -302,7 +312,8 @@ Here is the call graph for this function:</div>
         <tr>
           <td class="memname">void BindResolver::AsyncRead </td>
           <td>(</td>
-          <td class="paramname"></td><td>)</td>
+          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramname"><em>socket_index</em></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -313,14 +324,14 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html#l00171">171</a> of file <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html">bind_resolver.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html#l00206">206</a> of file <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html">bind_resolver.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><img src="../../d0/d5b/classBindResolver_a6e443b6a4776be99b07d86d816092576_cgraph.png" border="0" usemap="#ad0/d5b/classBindResolver_a6e443b6a4776be99b07d86d816092576_cgraph" alt=""/></div>
-<map name="ad0/d5b/classBindResolver_a6e443b6a4776be99b07d86d816092576_cgraph" id="ad0/d5b/classBindResolver_a6e443b6a4776be99b07d86d816092576_cgraph">
+<div class="center"><img src="../../d0/d5b/classBindResolver_ab89e72e35116860c9540af90327cac43_cgraph.png" border="0" usemap="#ad0/d5b/classBindResolver_ab89e72e35116860c9540af90327cac43_cgraph" alt=""/></div>
+<map name="ad0/d5b/classBindResolver_ab89e72e35116860c9540af90327cac43_cgraph" id="ad0/d5b/classBindResolver_ab89e72e35116860c9540af90327cac43_cgraph">
 <area shape="rect" title=" " alt="" coords="5,5,177,32"/>
-<area shape="rect" href="../../d0/d5b/classBindResolver.html#a5acf68efe317912a9ace1ea06dc05b10" title=" " alt="" coords="225,5,424,32"/>
+<area shape="rect" href="../../d0/d5b/classBindResolver.html#af3dc40cf40992072f8a266e62656d5fa" title=" " alt="" coords="225,5,424,32"/>
 </map>
 </div>
 
@@ -352,8 +363,8 @@ Here is the call graph for this function:</div>
 
 </div>
 </div>
-<a id="a5acf68efe317912a9ace1ea06dc05b10"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5acf68efe317912a9ace1ea06dc05b10">&#9670;&nbsp;</a></span>DnsRcvHandler()</h2>
+<a id="af3dc40cf40992072f8a266e62656d5fa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af3dc40cf40992072f8a266e62656d5fa">&#9670;&nbsp;</a></span>DnsRcvHandler()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -371,7 +382,13 @@ Here is the call graph for this function:</div>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">std::size_t&#160;</td>
-          <td class="paramname"><em>length</em>&#160;</td>
+          <td class="paramname"><em>length</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramname"><em>socket_index</em>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -386,21 +403,21 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html#l00179">179</a> of file <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html">bind_resolver.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html#l00216">216</a> of file <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html">bind_resolver.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><img src="../../d0/d5b/classBindResolver_a5acf68efe317912a9ace1ea06dc05b10_cgraph.png" border="0" usemap="#ad0/d5b/classBindResolver_a5acf68efe317912a9ace1ea06dc05b10_cgraph" alt=""/></div>
-<map name="ad0/d5b/classBindResolver_a5acf68efe317912a9ace1ea06dc05b10_cgraph" id="ad0/d5b/classBindResolver_a5acf68efe317912a9ace1ea06dc05b10_cgraph">
+<div class="center"><img src="../../d0/d5b/classBindResolver_af3dc40cf40992072f8a266e62656d5fa_cgraph.png" border="0" usemap="#ad0/d5b/classBindResolver_af3dc40cf40992072f8a266e62656d5fa_cgraph" alt=""/></div>
+<map name="ad0/d5b/classBindResolver_af3dc40cf40992072f8a266e62656d5fa_cgraph" id="ad0/d5b/classBindResolver_af3dc40cf40992072f8a266e62656d5fa_cgraph">
 <area shape="rect" title=" " alt="" coords="5,5,204,32"/>
-<area shape="rect" href="../../d0/d5b/classBindResolver.html#a6e443b6a4776be99b07d86d816092576" title=" " alt="" coords="252,5,424,32"/>
+<area shape="rect" href="../../d0/d5b/classBindResolver.html#ab89e72e35116860c9540af90327cac43" title=" " alt="" coords="252,5,424,32"/>
 </map>
 </div>
 
 </div>
 </div>
-<a id="afaedbb58664e084f119caee00bc0cadf"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#afaedbb58664e084f119caee00bc0cadf">&#9670;&nbsp;</a></span>DnsSend() <span class="overload">[1/2]</span></h2>
+<a id="a1481c3eb6dfedbdbcec8b979c4ab57ea"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1481c3eb6dfedbdbcec8b979c4ab57ea">&#9670;&nbsp;</a></span>DnsSend() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -421,7 +438,13 @@ Here is the call graph for this function:</div>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">std::size_t&#160;</td>
-          <td class="paramname"><em>len</em>&#160;</td>
+          <td class="paramname"><em>len</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramname"><em>socket_index</em> = <code>0</code>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -431,12 +454,12 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html#l00146">146</a> of file <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html">bind_resolver.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html#l00180">180</a> of file <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html">bind_resolver.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><img src="../../d0/d5b/classBindResolver_afaedbb58664e084f119caee00bc0cadf_cgraph.png" border="0" usemap="#ad0/d5b/classBindResolver_afaedbb58664e084f119caee00bc0cadf_cgraph" alt=""/></div>
-<map name="ad0/d5b/classBindResolver_afaedbb58664e084f119caee00bc0cadf_cgraph" id="ad0/d5b/classBindResolver_afaedbb58664e084f119caee00bc0cadf_cgraph">
+<div class="center"><img src="../../d0/d5b/classBindResolver_a1481c3eb6dfedbdbcec8b979c4ab57ea_cgraph.png" border="0" usemap="#ad0/d5b/classBindResolver_a1481c3eb6dfedbdbcec8b979c4ab57ea_cgraph" alt=""/></div>
+<map name="ad0/d5b/classBindResolver_a1481c3eb6dfedbdbcec8b979c4ab57ea_cgraph" id="ad0/d5b/classBindResolver_a1481c3eb6dfedbdbcec8b979c4ab57ea_cgraph">
 <area shape="rect" title=" " alt="" coords="5,5,165,32"/>
 <area shape="rect" href="../../d0/d5b/classBindResolver.html#aad79dd9db53d8811b11d41d12e9f09db" title=" " alt="" coords="213,5,419,32"/>
 </map>
@@ -444,8 +467,8 @@ Here is the call graph for this function:</div>
 
 </div>
 </div>
-<a id="a90350e190996a6c3bf3cbd3f687e572f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a90350e190996a6c3bf3cbd3f687e572f">&#9670;&nbsp;</a></span>DnsSend() <span class="overload">[2/2]</span></h2>
+<a id="ac3bac0a5c91a443043c80beca36ff2f9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac3bac0a5c91a443043c80beca36ff2f9">&#9670;&nbsp;</a></span>DnsSend() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -466,7 +489,13 @@ Here is the call graph for this function:</div>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">std::size_t&#160;</td>
-          <td class="paramname"><em>len</em>&#160;</td>
+          <td class="paramname"><em>len</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramname"><em>socket_index</em> = <code>0</code>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -476,12 +505,12 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html#l00129">129</a> of file <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html">bind_resolver.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html#l00161">161</a> of file <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html">bind_resolver.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><img src="../../d0/d5b/classBindResolver_a90350e190996a6c3bf3cbd3f687e572f_cgraph.png" border="0" usemap="#ad0/d5b/classBindResolver_a90350e190996a6c3bf3cbd3f687e572f_cgraph" alt=""/></div>
-<map name="ad0/d5b/classBindResolver_a90350e190996a6c3bf3cbd3f687e572f_cgraph" id="ad0/d5b/classBindResolver_a90350e190996a6c3bf3cbd3f687e572f_cgraph">
+<div class="center"><img src="../../d0/d5b/classBindResolver_ac3bac0a5c91a443043c80beca36ff2f9_cgraph.png" border="0" usemap="#ad0/d5b/classBindResolver_ac3bac0a5c91a443043c80beca36ff2f9_cgraph" alt=""/></div>
+<map name="ad0/d5b/classBindResolver_ac3bac0a5c91a443043c80beca36ff2f9_cgraph" id="ad0/d5b/classBindResolver_ac3bac0a5c91a443043c80beca36ff2f9_cgraph">
 <area shape="rect" title=" " alt="" coords="5,5,165,32"/>
 <area shape="rect" href="../../d0/d5b/classBindResolver.html#aad79dd9db53d8811b11d41d12e9f09db" title=" " alt="" coords="213,5,419,32"/>
 </map>
@@ -529,7 +558,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html#l00163">163</a> of file <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html">bind_resolver.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html#l00198">198</a> of file <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html">bind_resolver.cc</a>.</p>
 
 </div>
 </div>
@@ -548,12 +577,39 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html#l00084">84</a> of file <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html">bind_resolver.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html#l00112">112</a> of file <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html">bind_resolver.cc</a>.</p>
 
 </div>
 </div>
-<a id="abc8743e442f4f0fb6a5abd2b5422b9a8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abc8743e442f4f0fb6a5abd2b5422b9a8">&#9670;&nbsp;</a></span>Init()</h2>
+<a id="aee9b27bdcc8a715dd397afbcdfdc1e96"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aee9b27bdcc8a715dd397afbcdfdc1e96">&#9670;&nbsp;</a></span>GetSocketPoolSize()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint16_t BindResolver::GetSocketPoolSize </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td> const</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="../../d4/d54/bind__resolver_8h_source.html#l00050">50</a> of file <a class="el" href="../../d4/d54/bind__resolver_8h_source.html">bind_resolver.h</a>.</p>
+
+</div>
+</div>
+<a id="a822ec9f68f933c350936e9a418a20807"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a822ec9f68f933c350936e9a418a20807">&#9670;&nbsp;</a></span>Init()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -582,14 +638,20 @@ Here is the call graph for this function:</div>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="../../d0/d5b/classBindResolver.html#ab426a3f6bdf6e0311af161ebf05fff39">Callback</a>&#160;</td>
+          <td class="paramtype"><a class="el" href="../../d0/d5b/classBindResolver.html#aeb2b62aaab8d80677d78102c7a3898c1">Callback</a>&#160;</td>
           <td class="paramname"><em>cb</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">uint8_t&#160;</td>
-          <td class="paramname"><em>dscp</em>&#160;</td>
+          <td class="paramname"><em>dscp</em> = <code>0</code>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramname"><em>pool_size</em> = <code>1</code>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -604,7 +666,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html#l00015">15</a> of file <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html">bind_resolver.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html#l00018">18</a> of file <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html">bind_resolver.cc</a>.</p>
 
 </div>
 </div>
@@ -631,7 +693,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d4/d54/bind__resolver_8h_source.html#l00044">44</a> of file <a class="el" href="../../d4/d54/bind__resolver_8h_source.html">bind_resolver.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d4/d54/bind__resolver_8h_source.html#l00059">59</a> of file <a class="el" href="../../d4/d54/bind__resolver_8h_source.html">bind_resolver.h</a>.</p>
 
 </div>
 </div>
@@ -658,7 +720,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html#l00065">65</a> of file <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html">bind_resolver.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html#l00088">88</a> of file <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html">bind_resolver.cc</a>.</p>
 
 </div>
 </div>
@@ -678,7 +740,7 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html#l00079">79</a> of file <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html">bind_resolver.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html#l00107">107</a> of file <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html">bind_resolver.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -717,7 +779,7 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html#l00109">109</a> of file <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html">bind_resolver.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html#l00141">141</a> of file <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html">bind_resolver.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -754,7 +816,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html#l00022">22</a> of file <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html">bind_resolver.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html#l00026">26</a> of file <a class="el" href="../../d6/d6a/bind__resolver_8cc_source.html">bind_resolver.cc</a>.</p>
 
 </div>
 </div>
@@ -769,7 +831,7 @@ Here is the call graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="../../d0/d5b/classBindResolver.html#ab426a3f6bdf6e0311af161ebf05fff39">Callback</a> BindResolver::cb_</td>
+          <td class="memname"><a class="el" href="../../d0/d5b/classBindResolver.html#aeb2b62aaab8d80677d78102c7a3898c1">Callback</a> BindResolver::cb_</td>
         </tr>
       </table>
   </td>
@@ -779,7 +841,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d4/d54/bind__resolver_8h_source.html#l00055">55</a> of file <a class="el" href="../../d4/d54/bind__resolver_8h_source.html">bind_resolver.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d4/d54/bind__resolver_8h_source.html#l00069">69</a> of file <a class="el" href="../../d4/d54/bind__resolver_8h_source.html">bind_resolver.h</a>.</p>
 
 </div>
 </div>
@@ -803,7 +865,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d4/d54/bind__resolver_8h_source.html#l00057">57</a> of file <a class="el" href="../../d4/d54/bind__resolver_8h_source.html">bind_resolver.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d4/d54/bind__resolver_8h_source.html#l00071">71</a> of file <a class="el" href="../../d4/d54/bind__resolver_8h_source.html">bind_resolver.h</a>.</p>
 
 </div>
 </div>
@@ -827,7 +889,31 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d4/d54/bind__resolver_8h_source.html#l00058">58</a> of file <a class="el" href="../../d4/d54/bind__resolver_8h_source.html">bind_resolver.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d4/d54/bind__resolver_8h_source.html#l00072">72</a> of file <a class="el" href="../../d4/d54/bind__resolver_8h_source.html">bind_resolver.h</a>.</p>
+
+</div>
+</div>
+<a id="a702349e26d4aefc165e4f4caf84d4cbb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a702349e26d4aefc165e4f4caf84d4cbb">&#9670;&nbsp;</a></span>kDefaultSocketPoolSize</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr uint16_t BindResolver::kDefaultSocketPoolSize = 64</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">static</span><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="../../d4/d54/bind__resolver_8h_source.html#l00018">18</a> of file <a class="el" href="../../d4/d54/bind__resolver_8h_source.html">bind_resolver.h</a>.</p>
 
 </div>
 </div>
@@ -851,7 +937,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d4/d54/bind__resolver_8h_source.html#l00019">19</a> of file <a class="el" href="../../d4/d54/bind__resolver_8h_source.html">bind_resolver.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d4/d54/bind__resolver_8h_source.html#l00021">21</a> of file <a class="el" href="../../d4/d54/bind__resolver_8h_source.html">bind_resolver.h</a>.</p>
 
 </div>
 </div>
@@ -875,31 +961,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d4/d54/bind__resolver_8h_source.html#l00018">18</a> of file <a class="el" href="../../d4/d54/bind__resolver_8h_source.html">bind_resolver.h</a>.</p>
-
-</div>
-</div>
-<a id="ae69300e3cb9f8189c01618d00a7a45b6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ae69300e3cb9f8189c01618d00a7a45b6">&#9670;&nbsp;</a></span>pkt_buf_</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">uint8_t* BindResolver::pkt_buf_</td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">private</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p class="definition">Definition at line <a class="el" href="../../d4/d54/bind__resolver_8h_source.html#l00054">54</a> of file <a class="el" href="../../d4/d54/bind__resolver_8h_source.html">bind_resolver.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d4/d54/bind__resolver_8h_source.html#l00020">20</a> of file <a class="el" href="../../d4/d54/bind__resolver_8h_source.html">bind_resolver.h</a>.</p>
 
 </div>
 </div>
@@ -923,12 +985,12 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d4/d54/bind__resolver_8h_source.html#l00059">59</a> of file <a class="el" href="../../d4/d54/bind__resolver_8h_source.html">bind_resolver.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d4/d54/bind__resolver_8h_source.html#l00073">73</a> of file <a class="el" href="../../d4/d54/bind__resolver_8h_source.html">bind_resolver.h</a>.</p>
 
 </div>
 </div>
-<a id="aaa7e4e152680d4fe9c3455079d53363f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aaa7e4e152680d4fe9c3455079d53363f">&#9670;&nbsp;</a></span>sock_</h2>
+<a id="a23e51a39b19ebed0cadfdbbf1aaff505"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a23e51a39b19ebed0cadfdbbf1aaff505">&#9670;&nbsp;</a></span>sockets_</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -937,7 +999,7 @@ Here is the call graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">boost::asio::ip::udp::socket BindResolver::sock_</td>
+          <td class="memname">std::vector&lt;std::shared_ptr&lt;<a class="el" href="../../dd/de9/structBindResolver_1_1SocketContext.html">SocketContext</a>&gt; &gt; BindResolver::sockets_</td>
         </tr>
       </table>
   </td>
@@ -947,7 +1009,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d4/d54/bind__resolver_8h_source.html#l00056">56</a> of file <a class="el" href="../../d4/d54/bind__resolver_8h_source.html">bind_resolver.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d4/d54/bind__resolver_8h_source.html#l00070">70</a> of file <a class="el" href="../../d4/d54/bind__resolver_8h_source.html">bind_resolver.h</a>.</p>
 
 </div>
 </div>

@@ -425,6 +425,7 @@ var menudata={children:[
 {text:"m",url:"globals_enum.html#index_m"},
 {text:"o",url:"globals_enum.html#index_o"},
 {text:"p",url:"globals_enum.html#index_p"},
+{text:"r",url:"globals_enum.html#index_r"},
 {text:"t",url:"globals_enum.html#index_t"},
 {text:"x",url:"globals_enum.html#index_x"}]},
 {text:"Enumerator",url:"globals_eval.html",children:[

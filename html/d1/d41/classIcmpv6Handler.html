@@ -175,6 +175,8 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a3983cd05661c37a3a1fdac227e87a774"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a08ea3295a124d6dc6339b8edd6511593"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/d41/classIcmpv6Handler.html#a08ea3295a124d6dc6339b8edd6511593">SendNeighborSolicit</a> (const <a class="el" href="../../d9/d9b/address_8h.html#a231be25f722543d7460102bbe5c59f5d">Ip6Address</a> &amp;sip, const <a class="el" href="../../d9/d9b/address_8h.html#a231be25f722543d7460102bbe5c59f5d">Ip6Address</a> &amp;dip, const <a class="el" href="../../d5/d21/classVmInterface.html">VmInterface</a> *vmi, uint32_t vrf, bool send_unicast=false)</td></tr>
 <tr class="separator:a08ea3295a124d6dc6339b8edd6511593"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a021661a2f955c39c494730bcae2b74fa"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/d41/classIcmpv6Handler.html#a021661a2f955c39c494730bcae2b74fa">SendGratuitousNeighborAdvert</a> (const <a class="el" href="../../d9/d9b/address_8h.html#a231be25f722543d7460102bbe5c59f5d">Ip6Address</a> &amp;target, const <a class="el" href="../../d3/df5/classMacAddress.html">MacAddress</a> &amp;target_mac, const <a class="el" href="../../d3/df5/classMacAddress.html">MacAddress</a> &amp;dmac, uint32_t itf, uint32_t vrf)</td></tr>
+<tr class="separator:a021661a2f955c39c494730bcae2b74fa"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_methods_classProtoHandler"><td colspan="2" onclick="javascript:toggleInherit('pub_methods_classProtoHandler')"><img src="../../closed.png" alt="-"/>&#160;Public Member Functions inherited from <a class="el" href="../../df/da5/classProtoHandler.html">ProtoHandler</a></td></tr>
 <tr class="memitem:a867c0a42544249ee7d66be4fb5ee93ac inherit pub_methods_classProtoHandler"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../df/da5/classProtoHandler.html#a867c0a42544249ee7d66be4fb5ee93ac">ProtoHandler</a> (<a class="el" href="../../d8/dfe/classAgent.html">Agent</a> *<a class="el" href="../../df/da5/classProtoHandler.html#a03df49b4b402cfca884456abdd216160">agent</a>, boost::shared_ptr&lt; <a class="el" href="../../d5/da8/structPktInfo.html">PktInfo</a> &gt; info, boost::asio::io_context &amp;io)</td></tr>
 <tr class="separator:a867c0a42544249ee7d66be4fb5ee93ac inherit pub_methods_classProtoHandler"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -264,8 +266,8 @@ Private Member Functions</h2></td></tr>
 <tr class="separator:a916e67720324c872012c58fd7a9e9f47"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7fbd0dabcb963618ce4fcd8d82735d51"><td class="memItemLeft" align="right" valign="top">uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/d41/classIcmpv6Handler.html#a7fbd0dabcb963618ce4fcd8d82735d51">FillRouterAdvertisement</a> (uint8_t *buf, uint32_t ifindex, uint8_t *src, uint8_t *dest, const <a class="el" href="../../d9/d9b/address_8h.html#a231be25f722543d7460102bbe5c59f5d">Ip6Address</a> &amp;prefix, uint8_t plen)</td></tr>
 <tr class="separator:a7fbd0dabcb963618ce4fcd8d82735d51"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:abe10c45cf574e305d8354cbd6f902636"><td class="memItemLeft" align="right" valign="top">uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/d41/classIcmpv6Handler.html#abe10c45cf574e305d8354cbd6f902636">FillNeighborAdvertisement</a> (uint8_t *buf, uint8_t *dip, uint8_t *sip, const <a class="el" href="../../d9/d9b/address_8h.html#a231be25f722543d7460102bbe5c59f5d">Ip6Address</a> &amp;target, const <a class="el" href="../../d3/df5/classMacAddress.html">MacAddress</a> &amp;dmac, bool solicited)</td></tr>
-<tr class="separator:abe10c45cf574e305d8354cbd6f902636"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aab3a9582bfe8eed2af78eb177b4d9439"><td class="memItemLeft" align="right" valign="top">uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/d41/classIcmpv6Handler.html#aab3a9582bfe8eed2af78eb177b4d9439">FillNeighborAdvertisement</a> (uint8_t *buf, uint8_t *dip, uint8_t *sip, const <a class="el" href="../../d9/d9b/address_8h.html#a231be25f722543d7460102bbe5c59f5d">Ip6Address</a> &amp;target, const <a class="el" href="../../d3/df5/classMacAddress.html">MacAddress</a> &amp;dmac, bool solicited, bool override_flag=false)</td></tr>
+<tr class="separator:aab3a9582bfe8eed2af78eb177b4d9439"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1a22b0eae99142d8981f6f6a6b31e162"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/d41/classIcmpv6Handler.html#a1a22b0eae99142d8981f6f6a6b31e162">SendRAResponse</a> (uint32_t ifindex, uint32_t vrfindex, uint8_t *src_ip, uint8_t *dest_ip, const <a class="el" href="../../d3/df5/classMacAddress.html">MacAddress</a> &amp;dest_mac, const <a class="el" href="../../d9/d9b/address_8h.html#a231be25f722543d7460102bbe5c59f5d">Ip6Address</a> &amp;prefix, uint8_t plen)</td></tr>
 <tr class="separator:a1a22b0eae99142d8981f6f6a6b31e162"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2b6b57c8309d40aa134eefc913ce35c5"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d1/d41/classIcmpv6Handler.html#a2b6b57c8309d40aa134eefc913ce35c5">SendPingResponse</a> ()</td></tr>
@@ -487,8 +489,8 @@ Here is the call graph for this function:</div>
 
 </div>
 </div>
-<a id="abe10c45cf574e305d8354cbd6f902636"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abe10c45cf574e305d8354cbd6f902636">&#9670;&nbsp;</a></span>FillNeighborAdvertisement()</h2>
+<a id="aab3a9582bfe8eed2af78eb177b4d9439"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aab3a9582bfe8eed2af78eb177b4d9439">&#9670;&nbsp;</a></span>FillNeighborAdvertisement()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -530,7 +532,13 @@ Here is the call graph for this function:</div>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">bool&#160;</td>
-          <td class="paramname"><em>solicited</em>&#160;</td>
+          <td class="paramname"><em>solicited</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">bool&#160;</td>
+          <td class="paramname"><em>override_flag</em> = <code>false</code>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -549,8 +557,8 @@ Here is the call graph for this function:</div>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><img src="../../d1/d41/classIcmpv6Handler_abe10c45cf574e305d8354cbd6f902636_cgraph.png" border="0" usemap="#ad1/d41/classIcmpv6Handler_abe10c45cf574e305d8354cbd6f902636_cgraph" alt=""/></div>
-<map name="ad1/d41/classIcmpv6Handler_abe10c45cf574e305d8354cbd6f902636_cgraph" id="ad1/d41/classIcmpv6Handler_abe10c45cf574e305d8354cbd6f902636_cgraph">
+<div class="center"><img src="../../d1/d41/classIcmpv6Handler_aab3a9582bfe8eed2af78eb177b4d9439_cgraph.png" border="0" usemap="#ad1/d41/classIcmpv6Handler_aab3a9582bfe8eed2af78eb177b4d9439_cgraph" alt=""/></div>
+<map name="ad1/d41/classIcmpv6Handler_aab3a9582bfe8eed2af78eb177b4d9439_cgraph" id="ad1/d41/classIcmpv6Handler_aab3a9582bfe8eed2af78eb177b4d9439_cgraph">
 <area shape="rect" title=" " alt="" coords="5,49,192,90"/>
 <area shape="rect" href="../../df/da5/classProtoHandler.html#a62b85500c83fd70f18b360add2cf551a" title=" " alt="" coords="240,31,423,57"/>
 <area shape="rect" href="../../d3/df5/classMacAddress.html#af7b41639b04813eeb224dbb4e0136d59" title=" " alt="" coords="257,81,405,108"/>
@@ -915,7 +923,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d7/d5c/icmpv6__handler_8cc_source.html#l00526">526</a> of file <a class="el" href="../../d7/d5c/icmpv6__handler_8cc_source.html">icmpv6_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d7/d5c/icmpv6__handler_8cc_source.html#l00529">529</a> of file <a class="el" href="../../d7/d5c/icmpv6__handler_8cc_source.html">icmpv6_handler.cc</a>.</p>
 
 </div>
 </div>
@@ -953,7 +961,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d7/d5c/icmpv6__handler_8cc_source.html#l00520">520</a> of file <a class="el" href="../../d7/d5c/icmpv6__handler_8cc_source.html">icmpv6_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d7/d5c/icmpv6__handler_8cc_source.html#l00523">523</a> of file <a class="el" href="../../d7/d5c/icmpv6__handler_8cc_source.html">icmpv6_handler.cc</a>.</p>
 
 </div>
 </div>
@@ -991,7 +999,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d7/d5c/icmpv6__handler_8cc_source.html#l00622">622</a> of file <a class="el" href="../../d7/d5c/icmpv6__handler_8cc_source.html">icmpv6_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d7/d5c/icmpv6__handler_8cc_source.html#l00653">653</a> of file <a class="el" href="../../d7/d5c/icmpv6__handler_8cc_source.html">icmpv6_handler.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -1203,6 +1211,73 @@ Here is the call graph for this function:</div>
 
 </div>
 </div>
+<a id="a021661a2f955c39c494730bcae2b74fa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a021661a2f955c39c494730bcae2b74fa">&#9670;&nbsp;</a></span>SendGratuitousNeighborAdvert()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void Icmpv6Handler::SendGratuitousNeighborAdvert </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="../../d9/d9b/address_8h.html#a231be25f722543d7460102bbe5c59f5d">Ip6Address</a> &amp;&#160;</td>
+          <td class="paramname"><em>target</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d3/df5/classMacAddress.html">MacAddress</a> &amp;&#160;</td>
+          <td class="paramname"><em>target_mac</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="../../d3/df5/classMacAddress.html">MacAddress</a> &amp;&#160;</td>
+          <td class="paramname"><em>dmac</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t&#160;</td>
+          <td class="paramname"><em>itf</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint32_t&#160;</td>
+          <td class="paramname"><em>vrf</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="../../d7/d5c/icmpv6__handler_8cc_source.html#l00593">593</a> of file <a class="el" href="../../d7/d5c/icmpv6__handler_8cc_source.html">icmpv6_handler.cc</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../d1/d41/classIcmpv6Handler_a021661a2f955c39c494730bcae2b74fa_cgraph.png" border="0" usemap="#ad1/d41/classIcmpv6Handler_a021661a2f955c39c494730bcae2b74fa_cgraph" alt=""/></div>
+<map name="ad1/d41/classIcmpv6Handler_a021661a2f955c39c494730bcae2b74fa_cgraph" id="ad1/d41/classIcmpv6Handler_a021661a2f955c39c494730bcae2b74fa_cgraph">
+<area shape="rect" title=" " alt="" coords="5,129,213,170"/>
+<area shape="rect" href="../../df/da5/classProtoHandler.html#a03df49b4b402cfca884456abdd216160" title=" " alt="" coords="522,136,661,163"/>
+<area shape="rect" href="../../d1/d41/classIcmpv6Handler.html#aab3a9582bfe8eed2af78eb177b4d9439" title=" " alt="" coords="263,70,450,111"/>
+<area shape="rect" href="../../d1/d41/classIcmpv6Handler.html#a078720f55eb908645e851b9aa4a39f50" title=" " alt="" coords="261,187,452,229"/>
+<area shape="rect" href="../../df/da5/classProtoHandler.html#a62b85500c83fd70f18b360add2cf551a" title=" " alt="" coords="500,31,683,57"/>
+<area shape="rect" href="../../d3/df5/classMacAddress.html#af7b41639b04813eeb224dbb4e0136d59" title=" " alt="" coords="517,81,665,108"/>
+<area shape="rect" href="../../df/da5/classProtoHandler.html#ac27827863b40d2d738930fba2afcbcd9" title=" " alt="" coords="731,31,896,57"/>
+<area shape="rect" href="../../df/da5/classProtoHandler.html#a6e8cc07a9614f0456f4179b523f8e19d" title=" " alt="" coords="944,5,1084,32"/>
+<area shape="rect" href="../../df/da5/classProtoHandler.html#ae3334c5e9a9cdbecd97e38a60c79569e" title=" " alt="" coords="1132,31,1265,57"/>
+<area shape="rect" href="../../df/da5/classProtoHandler.html#a41828042451de578f355b40425f20778" title=" " alt="" coords="518,187,665,213"/>
+<area shape="rect" href="../../df/da5/classProtoHandler.html#a9e7a6af1a6368b4bcd3fbf756bbecfa8" title=" " alt="" coords="519,237,664,264"/>
+<area shape="rect" href="../../df/da5/classProtoHandler.html#a0490d63958a7202fc6d91970ba3cd083" title=" " alt="" coords="523,288,659,315"/>
+</map>
+</div>
+
+</div>
+</div>
 <a id="a078720f55eb908645e851b9aa4a39f50"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a078720f55eb908645e851b9aa4a39f50">&#9670;&nbsp;</a></span>SendIcmpv6Response()</h2>
 
@@ -1333,7 +1408,7 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d7/d5c/icmpv6__handler_8cc_source.html#l00561">561</a> of file <a class="el" href="../../d7/d5c/icmpv6__handler_8cc_source.html">icmpv6_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d7/d5c/icmpv6__handler_8cc_source.html#l00564">564</a> of file <a class="el" href="../../d7/d5c/icmpv6__handler_8cc_source.html">icmpv6_handler.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -1341,7 +1416,7 @@ Here is the call graph for this function:</div>
 <map name="ad1/d41/classIcmpv6Handler_a3983cd05661c37a3a1fdac227e87a774_cgraph" id="ad1/d41/classIcmpv6Handler_a3983cd05661c37a3a1fdac227e87a774_cgraph">
 <area shape="rect" title=" " alt="" coords="5,129,205,170"/>
 <area shape="rect" href="../../df/da5/classProtoHandler.html#a03df49b4b402cfca884456abdd216160" title=" " alt="" coords="514,136,653,163"/>
-<area shape="rect" href="../../d1/d41/classIcmpv6Handler.html#abe10c45cf574e305d8354cbd6f902636" title=" " alt="" coords="255,70,442,111"/>
+<area shape="rect" href="../../d1/d41/classIcmpv6Handler.html#aab3a9582bfe8eed2af78eb177b4d9439" title=" " alt="" coords="255,70,442,111"/>
 <area shape="rect" href="../../d1/d41/classIcmpv6Handler.html#a078720f55eb908645e851b9aa4a39f50" title=" " alt="" coords="253,187,444,229"/>
 <area shape="rect" href="../../df/da5/classProtoHandler.html#a62b85500c83fd70f18b360add2cf551a" title=" " alt="" coords="492,31,675,57"/>
 <area shape="rect" href="../../d3/df5/classMacAddress.html#af7b41639b04813eeb224dbb4e0136d59" title=" " alt="" coords="509,81,657,108"/>
@@ -1400,7 +1475,7 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d7/d5c/icmpv6__handler_8cc_source.html#l00590">590</a> of file <a class="el" href="../../d7/d5c/icmpv6__handler_8cc_source.html">icmpv6_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d7/d5c/icmpv6__handler_8cc_source.html#l00621">621</a> of file <a class="el" href="../../d7/d5c/icmpv6__handler_8cc_source.html">icmpv6_handler.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -1612,7 +1687,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d7/d5c/icmpv6__handler_8cc_source.html#l00532">532</a> of file <a class="el" href="../../d7/d5c/icmpv6__handler_8cc_source.html">icmpv6_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d7/d5c/icmpv6__handler_8cc_source.html#l00535">535</a> of file <a class="el" href="../../d7/d5c/icmpv6__handler_8cc_source.html">icmpv6_handler.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -1651,7 +1726,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d7/d5c/icmpv6__handler_8cc_source.html#l00639">639</a> of file <a class="el" href="../../d7/d5c/icmpv6__handler_8cc_source.html">icmpv6_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d7/d5c/icmpv6__handler_8cc_source.html#l00670">670</a> of file <a class="el" href="../../d7/d5c/icmpv6__handler_8cc_source.html">icmpv6_handler.cc</a>.</p>
 
 </div>
 </div>
@@ -1679,7 +1754,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d7/d5c/icmpv6__handler_8cc_source.html#l00643">643</a> of file <a class="el" href="../../d7/d5c/icmpv6__handler_8cc_source.html">icmpv6_handler.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d7/d5c/icmpv6__handler_8cc_source.html#l00674">674</a> of file <a class="el" href="../../d7/d5c/icmpv6__handler_8cc_source.html">icmpv6_handler.cc</a>.</p>
 
 </div>
 </div>
@@ -1704,7 +1779,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d7/d7f/icmpv6__handler_8h_source.html#l00070">70</a> of file <a class="el" href="../../d7/d7f/icmpv6__handler_8h_source.html">icmpv6_handler.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d7/d7f/icmpv6__handler_8h_source.html#l00080">80</a> of file <a class="el" href="../../d7/d7f/icmpv6__handler_8h_source.html">icmpv6_handler.h</a>.</p>
 
 </div>
 </div>
@@ -1728,7 +1803,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d7/d7f/icmpv6__handler_8h_source.html#l00071">71</a> of file <a class="el" href="../../d7/d7f/icmpv6__handler_8h_source.html">icmpv6_handler.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d7/d7f/icmpv6__handler_8h_source.html#l00081">81</a> of file <a class="el" href="../../d7/d7f/icmpv6__handler_8h_source.html">icmpv6_handler.h</a>.</p>
 
 </div>
 </div>
@@ -1876,7 +1951,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../d7/d7f/icmpv6__handler_8h_source.html#l00072">72</a> of file <a class="el" href="../../d7/d7f/icmpv6__handler_8h_source.html">icmpv6_handler.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../d7/d7f/icmpv6__handler_8h_source.html#l00082">82</a> of file <a class="el" href="../../d7/d7f/icmpv6__handler_8h_source.html">icmpv6_handler.h</a>.</p>
 
 </div>
 </div>

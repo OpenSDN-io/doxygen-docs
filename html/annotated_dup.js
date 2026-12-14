@@ -1645,6 +1645,8 @@ var annotated_dup =
     [ "KSyncVxlanRouteEntry", "d2/d94/classKSyncVxlanRouteEntry.html", "d2/d94/classKSyncVxlanRouteEntry" ],
     [ "KSyncVxlanRouteObject", "d0/d4b/classKSyncVxlanRouteObject.html", "d0/d4b/classKSyncVxlanRouteObject" ],
     [ "KSyncVxlanVrfObject", "d5/dcc/classKSyncVxlanVrfObject.html", "d5/dcc/classKSyncVxlanVrfObject" ],
+    [ "L2GraceGarpCtx", "d2/de3/structL2GraceGarpCtx.html", "d2/de3/structL2GraceGarpCtx" ],
+    [ "L2GraceGarpTarget", "de/d7c/structL2GraceGarpTarget.html", "de/d7c/structL2GraceGarpTarget" ],
     [ "L2ReceiveNH", "d3/d92/classL2ReceiveNH.html", "d3/d92/classL2ReceiveNH" ],
     [ "L2ReceiveNHData", "d5/df7/classL2ReceiveNHData.html", "d5/df7/classL2ReceiveNHData" ],
     [ "L2ReceiveNHKey", "d3/d3c/classL2ReceiveNHKey.html", "d3/d3c/classL2ReceiveNHKey" ],
@@ -1810,6 +1812,7 @@ var annotated_dup =
     [ "MvpnTable", "da/dd1/classMvpnTable.html", "da/dd1/classMvpnTable" ],
     [ "MyTest", "d0/d1c/classMyTest.html", "d0/d1c/classMyTest" ],
     [ "NamedConfig", "d3/d00/classNamedConfig.html", "d3/d00/classNamedConfig" ],
+    [ "NamedReconfigurer", "d7/d48/classNamedReconfigurer.html", "d7/d48/classNamedReconfigurer" ],
     [ "NdpEntry", "d5/da8/classNdpEntry.html", "d5/da8/classNdpEntry" ],
     [ "NdpKey", "d2/d9c/structNdpKey.html", "d2/d9c/structNdpKey" ],
     [ "NdpNH", "dc/d5d/classNdpNH.html", "dc/d5d/classNdpNH" ],
@@ -2035,6 +2038,8 @@ var annotated_dup =
     [ "RibOutUpdates", "d2/db6/classRibOutUpdates.html", "d2/db6/classRibOutUpdates" ],
     [ "RibPeerSet", "d5/d8e/classRibPeerSet.html", null ],
     [ "RibUpdateMonitor", "d0/d5f/classRibUpdateMonitor.html", "d0/d5f/classRibUpdateMonitor" ],
+    [ "RollingApplier", "d4/dc5/classRollingApplier.html", "d4/dc5/classRollingApplier" ],
+    [ "RollingLock", "d3/dd4/classRollingLock.html", "d3/dd4/classRollingLock" ],
     [ "Route", "de/df8/classRoute.html", "de/df8/classRoute" ],
     [ "RouteAggregator", "dd/dcc/classRouteAggregator.html", "dd/dcc/classRouteAggregator" ],
     [ "RouteAggregatorState", "dd/de7/classRouteAggregatorState.html", "dd/de7/classRouteAggregatorState" ],
@@ -2545,5 +2550,6 @@ var annotated_dup =
       [ "XmppStrMessage", "d7/d3f/structXmppStream_1_1XmppStrMessage.html", "d7/d3f/structXmppStream_1_1XmppStrMessage" ]
     ] ],
     [ "XmppXmlImplFactory", "d9/db0/structXmppXmlImplFactory.html", "d9/db0/structXmppXmlImplFactory" ],
-    [ "YamlInstanceData", "d8/d97/classYamlInstanceData.html", "d8/d97/classYamlInstanceData" ]
+    [ "YamlInstanceData", "d8/d97/classYamlInstanceData.html", "d8/d97/classYamlInstanceData" ],
+    [ "ZkLock", "d8/de9/classZkLock.html", "d8/de9/classZkLock" ]
 ];

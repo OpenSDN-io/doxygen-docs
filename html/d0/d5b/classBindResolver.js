@@ -1,17 +1,19 @@
 var classBindResolver =
 [
     [ "DnsServer", "d9/de2/structBindResolver_1_1DnsServer.html", "d9/de2/structBindResolver_1_1DnsServer" ],
-    [ "Callback", "d0/d5b/classBindResolver.html#ab426a3f6bdf6e0311af161ebf05fff39", null ],
-    [ "BindResolver", "d0/d5b/classBindResolver.html#a7f67088e7fc8af1247e70a272e6c0fa7", null ],
+    [ "SocketContext", "dd/de9/structBindResolver_1_1SocketContext.html", "dd/de9/structBindResolver_1_1SocketContext" ],
+    [ "Callback", "d0/d5b/classBindResolver.html#aeb2b62aaab8d80677d78102c7a3898c1", null ],
+    [ "BindResolver", "d0/d5b/classBindResolver.html#a4e6a7bd95ec912f275b629a3a0f73b0d", null ],
     [ "~BindResolver", "d0/d5b/classBindResolver.html#adba6674d1b195854d1a473f07714f7f2", null ],
-    [ "AsyncRead", "d0/d5b/classBindResolver.html#a6e443b6a4776be99b07d86d816092576", null ],
+    [ "AsyncRead", "d0/d5b/classBindResolver.html#ab89e72e35116860c9540af90327cac43", null ],
     [ "DISALLOW_COPY_AND_ASSIGN", "d0/d5b/classBindResolver.html#ad0edeebf0e6468a04f24e0eba4a66afa", null ],
-    [ "DnsRcvHandler", "d0/d5b/classBindResolver.html#a5acf68efe317912a9ace1ea06dc05b10", null ],
-    [ "DnsSend", "d0/d5b/classBindResolver.html#afaedbb58664e084f119caee00bc0cadf", null ],
-    [ "DnsSend", "d0/d5b/classBindResolver.html#a90350e190996a6c3bf3cbd3f687e572f", null ],
+    [ "DnsRcvHandler", "d0/d5b/classBindResolver.html#af3dc40cf40992072f8a266e62656d5fa", null ],
+    [ "DnsSend", "d0/d5b/classBindResolver.html#a1481c3eb6dfedbdbcec8b979c4ab57ea", null ],
+    [ "DnsSend", "d0/d5b/classBindResolver.html#ac3bac0a5c91a443043c80beca36ff2f9", null ],
     [ "DnsSendHandler", "d0/d5b/classBindResolver.html#aad79dd9db53d8811b11d41d12e9f09db", null ],
     [ "GetDscpValue", "d0/d5b/classBindResolver.html#afb8cc0a4f52efff26fce8a55f8d8363e", null ],
-    [ "Init", "d0/d5b/classBindResolver.html#abc8743e442f4f0fb6a5abd2b5422b9a8", null ],
+    [ "GetSocketPoolSize", "d0/d5b/classBindResolver.html#aee9b27bdcc8a715dd397afbcdfdc1e96", null ],
+    [ "Init", "d0/d5b/classBindResolver.html#a822ec9f68f933c350936e9a418a20807", null ],
     [ "Resolver", "d0/d5b/classBindResolver.html#a784fbf313fe05a09e6e70cc427b21baf", null ],
     [ "SetDscpSocketOption", "d0/d5b/classBindResolver.html#ade2ceedbc18c3850e8c3a671a2cf9409", null ],
     [ "SetDscpValue", "d0/d5b/classBindResolver.html#ad140c92e7bbb2afd354d4d845396529f", null ],
@@ -20,9 +22,9 @@ var classBindResolver =
     [ "cb_", "d0/d5b/classBindResolver.html#a9c8ca70b6b58b4c11cc725a359910824", null ],
     [ "dns_ep_", "d0/d5b/classBindResolver.html#af4ef27f9e72616adc4c6f71fd9037200", null ],
     [ "dscp_value_", "d0/d5b/classBindResolver.html#aaf1a5b02354a2c0693bebaf6b5c6fc1e", null ],
+    [ "kDefaultSocketPoolSize", "d0/d5b/classBindResolver.html#a702349e26d4aefc165e4f4caf84d4cbb", null ],
     [ "max_dns_servers", "d0/d5b/classBindResolver.html#ad0a165d8f6dca7a6c692d553fa9b78fb", null ],
     [ "max_pkt_size", "d0/d5b/classBindResolver.html#a9de8e5c10bd859baf4062efaa7086416", null ],
-    [ "pkt_buf_", "d0/d5b/classBindResolver.html#ae69300e3cb9f8189c01618d00a7a45b6", null ],
     [ "resolver_", "d0/d5b/classBindResolver.html#adc9dec79c4232a37b7c097acd7c72385", null ],
-    [ "sock_", "d0/d5b/classBindResolver.html#aaa7e4e152680d4fe9c3455079d53363f", null ]
+    [ "sockets_", "d0/d5b/classBindResolver.html#a23e51a39b19ebed0cadfdbbf1aaff505", null ]
 ];

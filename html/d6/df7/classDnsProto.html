@@ -85,6 +85,7 @@ $(document).ready(function(){initNavTree('d6/df7/classDnsProto.html','../../'); 
 <a href="#nested-classes">Classes</a> &#124;
 <a href="#pub-types">Public Types</a> &#124;
 <a href="#pub-methods">Public Member Functions</a> &#124;
+<a href="#pub-static-methods">Static Public Member Functions</a> &#124;
 <a href="#pub-static-attribs">Static Public Attributes</a> &#124;
 <a href="#pri-methods">Private Member Functions</a> &#124;
 <a href="#pri-attribs">Private Attributes</a> &#124;
@@ -195,6 +196,8 @@ Public Types</h2></td></tr>
 <br />
  }</td></tr>
 <tr class="separator:a30b76de73667b7bba6304a7cfa5d9e6e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abe74385bac13aec7ed96ea504281b69b"><td class="memItemLeft" align="right" valign="top">typedef uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#abe74385bac13aec7ed96ea504281b69b">DnsResolverKey</a></td></tr>
+<tr class="separator:abe74385bac13aec7ed96ea504281b69b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad4cea08a0555768eff75cfe5f7cbe4fb"><td class="memItemLeft" align="right" valign="top">typedef boost::shared_ptr&lt; <a class="el" href="../../d8/d2b/structDnsProto_1_1DnsFipEntry.html">DnsFipEntry</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#ad4cea08a0555768eff75cfe5f7cbe4fb">DnsFipEntryPtr</a></td></tr>
 <tr class="separator:ad4cea08a0555768eff75cfe5f7cbe4fb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab4df5f7cc396c1624d7a1ed3712d376d"><td class="memItemLeft" align="right" valign="top">typedef std::set&lt; <a class="el" href="../../d6/df7/classDnsProto.html#ad4cea08a0555768eff75cfe5f7cbe4fb">DnsFipEntryPtr</a>, <a class="el" href="../../d3/d26/classDnsProto_1_1DnsFipEntryCmp.html">DnsFipEntryCmp</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#ab4df5f7cc396c1624d7a1ed3712d376d">DnsFipSet</a></td></tr>
@@ -215,10 +218,10 @@ Public Types</h2></td></tr>
 <tr class="separator:a83d700cb099071eb76e3588c059a05c0"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae42c1694ff21e1f0ac507799009c76e8"><td class="memItemLeft" align="right" valign="top">typedef std::pair&lt; const <a class="el" href="../../d5/d21/classVmInterface.html">VmInterface</a> *, <a class="el" href="../../d6/df7/classDnsProto.html#a9b0288642ef8d8d59ce0e0a5b321068c">IpVdnsMap</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#ae42c1694ff21e1f0ac507799009c76e8">VmDataPair</a></td></tr>
 <tr class="separator:ae42c1694ff21e1f0ac507799009c76e8"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:abb899d3ae3ebdd737e5cf7ada251262d"><td class="memItemLeft" align="right" valign="top">typedef std::map&lt; uint32_t, int16_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#abb899d3ae3ebdd737e5cf7ada251262d">DnsBindQueryIndexMap</a></td></tr>
-<tr class="separator:abb899d3ae3ebdd737e5cf7ada251262d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a004fc8a9cd6a65b91157faf45ac87d74"><td class="memItemLeft" align="right" valign="top">typedef std::pair&lt; uint32_t, int16_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#a004fc8a9cd6a65b91157faf45ac87d74">DnsBindQueryIndexPair</a></td></tr>
-<tr class="separator:a004fc8a9cd6a65b91157faf45ac87d74"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a57dd7439480db360bc112863a6c6415f"><td class="memItemLeft" align="right" valign="top">typedef std::map&lt; <a class="el" href="../../d6/df7/classDnsProto.html#abe74385bac13aec7ed96ea504281b69b">DnsResolverKey</a>, int16_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#a57dd7439480db360bc112863a6c6415f">DnsBindQueryIndexMap</a></td></tr>
+<tr class="separator:a57dd7439480db360bc112863a6c6415f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5623cdc43722192dff58d419b683bfb2"><td class="memItemLeft" align="right" valign="top">typedef std::pair&lt; <a class="el" href="../../d6/df7/classDnsProto.html#abe74385bac13aec7ed96ea504281b69b">DnsResolverKey</a>, int16_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#a5623cdc43722192dff58d419b683bfb2">DnsBindQueryIndexPair</a></td></tr>
+<tr class="separator:a5623cdc43722192dff58d419b683bfb2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae595e440d5b717e612aca819c803b5b9"><td class="memItemLeft" align="right" valign="top">typedef std::vector&lt; <a class="el" href="../../d9/d9b/address_8h.html#a7055b8d880410aad1e3ba8c041397b6c">IpAddress</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#ae595e440d5b717e612aca819c803b5b9">DefaultServerList</a></td></tr>
 <tr class="separator:ae595e440d5b717e612aca819c803b5b9"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="inherit_header pub_types_classProto"><td colspan="2" onclick="javascript:toggleInherit('pub_types_classProto')"><img src="../../closed.png" alt="-"/>&#160;Public Types inherited from <a class="el" href="../../db/de3/classProto.html">Proto</a></td></tr>
@@ -249,10 +252,12 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a6ef672f9ffd04656c1db04ae9bd5e21e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4590e50bee0131b14e5dd1cc87448393"><td class="memItemLeft" align="right" valign="top">uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#a4590e50bee0131b14e5dd1cc87448393">GetTransId</a> ()</td></tr>
 <tr class="separator:a4590e50bee0131b14e5dd1cc87448393"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a5e3f1bfa897d417146124d3d71d83267"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#a5e3f1bfa897d417146124d3d71d83267">SendDnsIpc</a> (uint8_t *pkt, std::size_t length)</td></tr>
-<tr class="separator:a5e3f1bfa897d417146124d3d71d83267"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a03d7d6fcad6f27822d902c0abcf950d6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#a03d7d6fcad6f27822d902c0abcf950d6">SendDnsIpc</a> (<a class="el" href="../../d6/df7/classDnsProto.html#a30b76de73667b7bba6304a7cfa5d9e6e">InterTaskMessage</a> cmd, uint16_t xid, uint8_t *msg, <a class="el" href="../../da/d13/classDnsHandler.html">DnsHandler</a> *handler)</td></tr>
-<tr class="separator:a03d7d6fcad6f27822d902c0abcf950d6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a5f7951526491b54ece8a58a2b3063932"><td class="memItemLeft" align="right" valign="top">uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#a5f7951526491b54ece8a58a2b3063932">GetTransId</a> (uint16_t &amp;socket_index)</td></tr>
+<tr class="separator:a5f7951526491b54ece8a58a2b3063932"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a0f7aa3ce6077647767b93c681b18b47e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#a0f7aa3ce6077647767b93c681b18b47e">SendDnsIpc</a> (uint8_t *pkt, std::size_t length, uint16_t socket_index=0)</td></tr>
+<tr class="separator:a0f7aa3ce6077647767b93c681b18b47e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aeeef1282beefba9d36058a91c05654d1"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#aeeef1282beefba9d36058a91c05654d1">SendDnsIpc</a> (<a class="el" href="../../d6/df7/classDnsProto.html#a30b76de73667b7bba6304a7cfa5d9e6e">InterTaskMessage</a> cmd, uint16_t xid, uint8_t *msg, <a class="el" href="../../da/d13/classDnsHandler.html">DnsHandler</a> *handler, uint16_t socket_index=0)</td></tr>
+<tr class="separator:aeeef1282beefba9d36058a91c05654d1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8698e5413d8a7d85aad5e73a9cb0cd67"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#a8698e5413d8a7d85aad5e73a9cb0cd67">SendDnsUpdateIpc</a> (<a class="el" href="../../de/d3d/structDnsUpdateData.html">DnsUpdateData</a> *data, <a class="el" href="../../db/dfa/classDnsAgentXmpp.html#a0e4c7ca4efd48d2bb90c3e0fe7455c2d">DnsAgentXmpp::XmppType</a> <a class="el" href="../../de/dcb/load__balance_8h.html#a1d127017fb298b889f4ba24752d08b8e">type</a>, const <a class="el" href="../../d5/d21/classVmInterface.html">VmInterface</a> *vm, bool floating)</td></tr>
 <tr class="separator:a8698e5413d8a7d85aad5e73a9cb0cd67"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a52f47093fa76e9abfdecfbe1e6a3633e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#a52f47093fa76e9abfdecfbe1e6a3633e">SendDnsUpdateIpc</a> (const <a class="el" href="../../d5/d21/classVmInterface.html">VmInterface</a> *vm, const std::string &amp;new_vdns, const std::string &amp;old_vdns, const std::string &amp;new_dom, uint32_t ttl, bool is_floating)</td></tr>
@@ -267,30 +272,30 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:ac95cdcb932383ab03cd848cac4cb854c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afc691ea1aed2d495a4c09699c429f8b3"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d8/df2/structDnsProto_1_1DnsUpdateIpc.html">DnsUpdateIpc</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#afc691ea1aed2d495a4c09699c429f8b3">FindUpdateRequest</a> (<a class="el" href="../../d8/df2/structDnsProto_1_1DnsUpdateIpc.html">DnsUpdateIpc</a> *ipc)</td></tr>
 <tr class="separator:afc691ea1aed2d495a4c09699c429f8b3"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ac1f7cbe0dea13784ccbfea88dbdb3486"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#ac1f7cbe0dea13784ccbfea88dbdb3486">AddDnsQuery</a> (uint16_t xid, <a class="el" href="../../da/d13/classDnsHandler.html">DnsHandler</a> *handler)</td></tr>
-<tr class="separator:ac1f7cbe0dea13784ccbfea88dbdb3486"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a039580312a6da053d2855ff9f08b1436"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#a039580312a6da053d2855ff9f08b1436">DelDnsQuery</a> (uint16_t xid)</td></tr>
-<tr class="separator:a039580312a6da053d2855ff9f08b1436"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aede77bf320310342de1547cf41b67a95"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#aede77bf320310342de1547cf41b67a95">AddDnsQuery</a> (<a class="el" href="../../d6/df7/classDnsProto.html#abe74385bac13aec7ed96ea504281b69b">DnsResolverKey</a> key, <a class="el" href="../../da/d13/classDnsHandler.html">DnsHandler</a> *handler)</td></tr>
+<tr class="separator:aede77bf320310342de1547cf41b67a95"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a066e2f97fc77643e1a2185da767b63a3"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#a066e2f97fc77643e1a2185da767b63a3">DelDnsQuery</a> (<a class="el" href="../../d6/df7/classDnsProto.html#abe74385bac13aec7ed96ea504281b69b">DnsResolverKey</a> key)</td></tr>
+<tr class="separator:a066e2f97fc77643e1a2185da767b63a3"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aed2a289918850da5e612210d3c2c4ece"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#aed2a289918850da5e612210d3c2c4ece">DelDnsQueryHandler</a> (<a class="el" href="../../da/d13/classDnsHandler.html">DnsHandler</a> *handler)</td></tr>
 <tr class="separator:aed2a289918850da5e612210d3c2c4ece"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a573cb759aba6cc90a3eb3569dfdedb04"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#a573cb759aba6cc90a3eb3569dfdedb04">IsDnsQueryInProgress</a> (uint16_t xid)</td></tr>
-<tr class="separator:a573cb759aba6cc90a3eb3569dfdedb04"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4a02d7b86dbd0f71f180e5469a283034"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#a4a02d7b86dbd0f71f180e5469a283034">IsDnsQueryInProgress</a> (<a class="el" href="../../d6/df7/classDnsProto.html#abe74385bac13aec7ed96ea504281b69b">DnsResolverKey</a> key)</td></tr>
+<tr class="separator:a4a02d7b86dbd0f71f180e5469a283034"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa6d065e5289059d791e7bf60e09af11a"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#aa6d065e5289059d791e7bf60e09af11a">IsDnsHandlerInUse</a> (<a class="el" href="../../da/d13/classDnsHandler.html">DnsHandler</a> *handler)</td></tr>
 <tr class="separator:aa6d065e5289059d791e7bf60e09af11a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a72e9cdb3ce6cf856c3420da8c4676c65"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../da/d13/classDnsHandler.html">DnsHandler</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#a72e9cdb3ce6cf856c3420da8c4676c65">GetDnsQueryHandler</a> (uint16_t xid)</td></tr>
-<tr class="separator:a72e9cdb3ce6cf856c3420da8c4676c65"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ab52500e9403933b1d8dd4c82f6c19699"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../da/d13/classDnsHandler.html">DnsHandler</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#ab52500e9403933b1d8dd4c82f6c19699">GetDnsQueryHandler</a> (<a class="el" href="../../d6/df7/classDnsProto.html#abe74385bac13aec7ed96ea504281b69b">DnsResolverKey</a> key)</td></tr>
+<tr class="separator:ab52500e9403933b1d8dd4c82f6c19699"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a83679f19fb4bdecbbbb3d8f112dcabbe"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#a83679f19fb4bdecbbbb3d8f112dcabbe">BuildDefaultServerList</a> ()</td></tr>
 <tr class="separator:a83679f19fb4bdecbbbb3d8f112dcabbe"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a36fcc3c9e49fbe0c7ad892ecbf6a8df8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d6/df7/classDnsProto.html#ae595e440d5b717e612aca819c803b5b9">DefaultServerList</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#a36fcc3c9e49fbe0c7ad892ecbf6a8df8">BuildDefaultServerListImpl</a> ()</td></tr>
 <tr class="separator:a36fcc3c9e49fbe0c7ad892ecbf6a8df8"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1282b9e75ae90c5386bb9a982597f87c"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d6/df7/classDnsProto.html#ae595e440d5b717e612aca819c803b5b9">DefaultServerList</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#a1282b9e75ae90c5386bb9a982597f87c">GetDefaultServerList</a> ()</td></tr>
 <tr class="separator:a1282b9e75ae90c5386bb9a982597f87c"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1d30af4f9c1f8138e86aa8dbafa16a43"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#a1d30af4f9c1f8138e86aa8dbafa16a43">AddDnsQueryIndex</a> (uint16_t xid, int16_t srv_idx)</td></tr>
-<tr class="separator:a1d30af4f9c1f8138e86aa8dbafa16a43"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9074b701caf3d9e38984f3da57f3e2c0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#a9074b701caf3d9e38984f3da57f3e2c0">DelDnsQueryIndex</a> (uint16_t xid)</td></tr>
-<tr class="separator:a9074b701caf3d9e38984f3da57f3e2c0"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad7d8512f38db973c4597f9bb680fcadf"><td class="memItemLeft" align="right" valign="top">int16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#ad7d8512f38db973c4597f9bb680fcadf">GetDnsQueryServerIndex</a> (uint16_t xid)</td></tr>
-<tr class="separator:ad7d8512f38db973c4597f9bb680fcadf"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abb95b5d716472b53af5aa164aeaccb7a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#abb95b5d716472b53af5aa164aeaccb7a">AddDnsQueryIndex</a> (<a class="el" href="../../d6/df7/classDnsProto.html#abe74385bac13aec7ed96ea504281b69b">DnsResolverKey</a> key, int16_t srv_idx)</td></tr>
+<tr class="separator:abb95b5d716472b53af5aa164aeaccb7a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac576f02d55179047ffcb1e283a774e9f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#ac576f02d55179047ffcb1e283a774e9f">DelDnsQueryIndex</a> (<a class="el" href="../../d6/df7/classDnsProto.html#abe74385bac13aec7ed96ea504281b69b">DnsResolverKey</a> key)</td></tr>
+<tr class="separator:ac576f02d55179047ffcb1e283a774e9f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afb0832dfd01ecd1729f06055d8ba403e"><td class="memItemLeft" align="right" valign="top">int16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#afb0832dfd01ecd1729f06055d8ba403e">GetDnsQueryServerIndex</a> (<a class="el" href="../../d6/df7/classDnsProto.html#abe74385bac13aec7ed96ea504281b69b">DnsResolverKey</a> key)</td></tr>
+<tr class="separator:afb0832dfd01ecd1729f06055d8ba403e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8e2af4020a486c1bf2294b7c0a209b0b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#a8e2af4020a486c1bf2294b7c0a209b0b">AddVmRequest</a> (<a class="el" href="../../d0/df9/structDnsHandler_1_1QueryKey.html">DnsHandler::QueryKey</a> *key)</td></tr>
 <tr class="separator:a8e2af4020a486c1bf2294b7c0a209b0b"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af16d43599c0e1424b2129552d39d224d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#af16d43599c0e1424b2129552d39d224d">DelVmRequest</a> (<a class="el" href="../../d0/df9/structDnsHandler_1_1QueryKey.html">DnsHandler::QueryKey</a> *key)</td></tr>
@@ -355,6 +360,11 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a2cad5654278f433d16aad19186a078f7 inherit pub_methods_classProto"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../db/de3/classProto.html#a2cad5654278f433d16aad19186a078f7">TokenAvailable</a> (<a class="el" href="../../d3/d17/classTokenPool.html">TokenPool</a> *pool)</td></tr>
 <tr class="separator:a2cad5654278f433d16aad19186a078f7 inherit pub_methods_classProto"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-static-methods"></a>
+Static Public Member Functions</h2></td></tr>
+<tr class="memitem:a73188fb6bca19105b6be5b421fd6ecd7"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="../../d6/df7/classDnsProto.html#abe74385bac13aec7ed96ea504281b69b">DnsResolverKey</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#a73188fb6bca19105b6be5b421fd6ecd7">MakeResolverKey</a> (uint16_t socket_index, uint16_t xid)</td></tr>
+<tr class="separator:a73188fb6bca19105b6be5b421fd6ecd7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a name="pub-static-attribs"></a>
 Static Public Attributes</h2></td></tr>
 <tr class="memitem:a3faa61302f20e5bc643cbe59997b13eb"><td class="memItemLeft" align="right" valign="top">static const uint32_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#a3faa61302f20e5bc643cbe59997b13eb">kDnsDefaultTtl</a> = 84600</td></tr>
@@ -391,13 +401,15 @@ Private Member Functions</h2></td></tr>
 Private Attributes</h2></td></tr>
 <tr class="memitem:a99b8d9a700f1421972f788503c20bd78"><td class="memItemLeft" align="right" valign="top">uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#a99b8d9a700f1421972f788503c20bd78">xid_</a></td></tr>
 <tr class="separator:a99b8d9a700f1421972f788503c20bd78"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a75ce441375dd99ff92ce8ced3f8630eb"><td class="memItemLeft" align="right" valign="top">uint16_t&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#a75ce441375dd99ff92ce8ced3f8630eb">rr_socket_idx_</a></td></tr>
+<tr class="separator:a75ce441375dd99ff92ce8ced3f8630eb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ab31fbb06e567c70836b5d87dd78a4616"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d6/df7/classDnsProto.html#a9039e61db5c8bc61e7b4a9c28347bfc3">DnsUpdateSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#ab31fbb06e567c70836b5d87dd78a4616">update_set_</a></td></tr>
 <tr class="separator:ab31fbb06e567c70836b5d87dd78a4616"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac524e16e5e3dc504eccd3d5206da9490"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d6/df7/classDnsProto.html#a48c50d46aed437cd9ef9473a5f6f0815">DnsBindQueryMap</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#ac524e16e5e3dc504eccd3d5206da9490">dns_query_map_</a></td></tr>
 <tr class="separator:ac524e16e5e3dc504eccd3d5206da9490"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:aa6f3a9fc44b910058714ff9ac80a7b0d"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d6/df7/classDnsProto.html#ac648e3ff651cb1f8d84baff57a4a9edd">DnsVmRequestSet</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#aa6f3a9fc44b910058714ff9ac80a7b0d">curr_vm_requests_</a></td></tr>
 <tr class="separator:aa6f3a9fc44b910058714ff9ac80a7b0d"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:abc027156b457468d51b0c39b52a68960"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d6/df7/classDnsProto.html#abb899d3ae3ebdd737e5cf7ada251262d">DnsBindQueryIndexMap</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#abc027156b457468d51b0c39b52a68960">dns_query_index_map_</a></td></tr>
+<tr class="memitem:abc027156b457468d51b0c39b52a68960"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d6/df7/classDnsProto.html#a57dd7439480db360bc112863a6c6415f">DnsBindQueryIndexMap</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#abc027156b457468d51b0c39b52a68960">dns_query_index_map_</a></td></tr>
 <tr class="separator:abc027156b457468d51b0c39b52a68960"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad7063561b90981122c83348130d05118"><td class="memItemLeft" align="right" valign="top"><a class="el" href="../../d6/df7/classDnsProto.html#ae595e440d5b717e612aca819c803b5b9">DefaultServerList</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="../../d6/df7/classDnsProto.html#ad7063561b90981122c83348130d05118">def_server_list_</a></td></tr>
 <tr class="separator:ad7063561b90981122c83348130d05118"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -459,39 +471,39 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00151">151</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00159">159</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
-<a id="abb899d3ae3ebdd737e5cf7ada251262d"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#abb899d3ae3ebdd737e5cf7ada251262d">&#9670;&nbsp;</a></span>DnsBindQueryIndexMap</h2>
+<a id="a57dd7439480db360bc112863a6c6415f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a57dd7439480db360bc112863a6c6415f">&#9670;&nbsp;</a></span>DnsBindQueryIndexMap</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">typedef std::map&lt;uint32_t, int16_t&gt; <a class="el" href="../../d6/df7/classDnsProto.html#abb899d3ae3ebdd737e5cf7ada251262d">DnsProto::DnsBindQueryIndexMap</a></td>
+          <td class="memname">typedef std::map&lt;<a class="el" href="../../d6/df7/classDnsProto.html#abe74385bac13aec7ed96ea504281b69b">DnsResolverKey</a>, int16_t&gt; <a class="el" href="../../d6/df7/classDnsProto.html#a57dd7439480db360bc112863a6c6415f">DnsProto::DnsBindQueryIndexMap</a></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00149">149</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00157">157</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
-<a id="a004fc8a9cd6a65b91157faf45ac87d74"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a004fc8a9cd6a65b91157faf45ac87d74">&#9670;&nbsp;</a></span>DnsBindQueryIndexPair</h2>
+<a id="a5623cdc43722192dff58d419b683bfb2"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5623cdc43722192dff58d419b683bfb2">&#9670;&nbsp;</a></span>DnsBindQueryIndexPair</h2>
 
 <div class="memitem">
 <div class="memproto">
       <table class="memname">
         <tr>
-          <td class="memname">typedef std::pair&lt;uint32_t, int16_t&gt; <a class="el" href="../../d6/df7/classDnsProto.html#a004fc8a9cd6a65b91157faf45ac87d74">DnsProto::DnsBindQueryIndexPair</a></td>
+          <td class="memname">typedef std::pair&lt;<a class="el" href="../../d6/df7/classDnsProto.html#abe74385bac13aec7ed96ea504281b69b">DnsResolverKey</a>, int16_t&gt; <a class="el" href="../../d6/df7/classDnsProto.html#a5623cdc43722192dff58d419b683bfb2">DnsProto::DnsBindQueryIndexPair</a></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00150">150</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00158">158</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -507,7 +519,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00140">140</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00148">148</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -523,7 +535,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00141">141</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00149">149</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -539,7 +551,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00133">133</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00141">141</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -555,7 +567,23 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00139">139</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00147">147</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+
+</div>
+</div>
+<a id="abe74385bac13aec7ed96ea504281b69b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abe74385bac13aec7ed96ea504281b69b">&#9670;&nbsp;</a></span>DnsResolverKey</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">typedef uint32_t <a class="el" href="../../d6/df7/classDnsProto.html#abe74385bac13aec7ed96ea504281b69b">DnsProto::DnsResolverKey</a></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00026">26</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -571,7 +599,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00143">143</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00151">151</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -587,7 +615,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00142">142</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00150">150</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -603,7 +631,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00144">144</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00152">152</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -619,7 +647,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00145">145</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00153">153</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -635,7 +663,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00146">146</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00154">154</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -651,7 +679,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00147">147</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00155">155</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -678,7 +706,7 @@ Additional Inherited Members</h2></td></tr>
 <tr><td class="fieldname"><a id="a30b76de73667b7bba6304a7cfa5d9e6ea87920427c4c25b64d19ef6fa5283a2b5"></a>DNS_XMPP_MODIFY_VDNS&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00026">26</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00032">32</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -709,7 +737,7 @@ Additional Inherited Members</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00068">68</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00072">72</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -793,13 +821,13 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00102">102</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00106">106</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
 
 </div>
 </div>
 <h2 class="groupheader">Member Function Documentation</h2>
-<a id="ac1f7cbe0dea13784ccbfea88dbdb3486"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ac1f7cbe0dea13784ccbfea88dbdb3486">&#9670;&nbsp;</a></span>AddDnsQuery()</h2>
+<a id="aede77bf320310342de1547cf41b67a95"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aede77bf320310342de1547cf41b67a95">&#9670;&nbsp;</a></span>AddDnsQuery()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -807,8 +835,8 @@ Here is the call graph for this function:</div>
         <tr>
           <td class="memname">void DnsProto::AddDnsQuery </td>
           <td>(</td>
-          <td class="paramtype">uint16_t&#160;</td>
-          <td class="paramname"><em>xid</em>, </td>
+          <td class="paramtype"><a class="el" href="../../d6/df7/classDnsProto.html#abe74385bac13aec7ed96ea504281b69b">DnsResolverKey</a>&#160;</td>
+          <td class="paramname"><em>key</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -824,12 +852,12 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00694">694</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00707">707</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
 
 </div>
 </div>
-<a id="a1d30af4f9c1f8138e86aa8dbafa16a43"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1d30af4f9c1f8138e86aa8dbafa16a43">&#9670;&nbsp;</a></span>AddDnsQueryIndex()</h2>
+<a id="abb95b5d716472b53af5aa164aeaccb7a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abb95b5d716472b53af5aa164aeaccb7a">&#9670;&nbsp;</a></span>AddDnsQueryIndex()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -837,8 +865,8 @@ Here is the call graph for this function:</div>
         <tr>
           <td class="memname">void DnsProto::AddDnsQueryIndex </td>
           <td>(</td>
-          <td class="paramtype">uint16_t&#160;</td>
-          <td class="paramname"><em>xid</em>, </td>
+          <td class="paramtype"><a class="el" href="../../d6/df7/classDnsProto.html#abe74385bac13aec7ed96ea504281b69b">DnsResolverKey</a>&#160;</td>
+          <td class="paramname"><em>key</em>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
@@ -854,7 +882,7 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00734">734</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00747">747</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
 
 </div>
 </div>
@@ -882,7 +910,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00184">184</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00193">193</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -902,7 +930,7 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00750">750</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00763">763</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
 
 </div>
 </div>
@@ -929,7 +957,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00224">224</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00233">233</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -969,7 +997,7 @@ Here is the call graph for this function:</div>
 
 <p>Implements <a class="el" href="../../db/de3/classProto.html#aaabf409b84b55bf68846c9476082494c">Proto</a>.</p>
 
-<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00124">124</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00128">128</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -997,7 +1025,7 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00115">115</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00119">119</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -1079,7 +1107,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00358">358</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00362">362</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -1181,7 +1209,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00334">334</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00338">338</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -1239,7 +1267,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00223">223</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00232">232</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -1273,63 +1301,63 @@ Here is the call graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><img src="../../d6/df7/classDnsProto_a81073ae56b120258eb1c837f5842837b_cgraph.png" border="0" usemap="#ad6/df7/classDnsProto_a81073ae56b120258eb1c837f5842837b_cgraph" alt=""/></div>
 <map name="ad6/df7/classDnsProto_a81073ae56b120258eb1c837f5842837b_cgraph" id="ad6/df7/classDnsProto_a81073ae56b120258eb1c837f5842837b_cgraph">
-<area shape="rect" title=" " alt="" coords="5,258,147,285"/>
-<area shape="rect" href="../../db/de3/classProto.html#a596e11204254c94313429e6f748d0eaa" title=" " alt="" coords="737,52,830,78"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a83679f19fb4bdecbbbb3d8f112dcabbe" title=" " alt="" coords="195,77,409,104"/>
-<area shape="rect" href="../../d0/d1f/structGlobalQosConfig.html#a5f3a7c6916e78564a10d29d39b76514c" title=" " alt="" coords="201,128,403,154"/>
-<area shape="rect" href="../../d0/d1f/structGlobalQosConfig.html#a8ce922e26efbe352f706579f3f5a9c4a" title=" " alt="" coords="209,178,395,205"/>
-<area shape="rect" href="../../d8/dfe/classAgent.html#a320fd6261a8c5f08ede2b09d17b8b1cb" title=" " alt="" coords="238,229,366,256"/>
-<area shape="rect" href="../../dc/dff/classOperDB.html#ac2c7cb9baac77dd773a1d7e7c5534bfb" title=" " alt="" coords="233,280,371,322"/>
-<area shape="rect" href="../../d0/d5b/classBindResolver.html#abc8743e442f4f0fb6a5abd2b5422b9a8" title=" " alt="" coords="240,346,364,373"/>
-<area shape="rect" href="../../d8/dfe/classAgent.html#a2027139a8600d1f29ad96721280fb4d1" title=" " alt="" coords="247,397,357,424"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a5e3f1bfa897d417146124d3d71d83267" title=" " alt="" coords="223,448,381,474"/>
-<area shape="rect" href="../../dc/dea/classTimer.html#a884738fb312e353e7d89fce007f02485" title=" " alt="" coords="256,549,348,576"/>
-<area shape="rect" href="../../d6/df7/classDnsProto.html#a36fcc3c9e49fbe0c7ad892ecbf6a8df8" title=" " alt="" coords="457,74,652,115"/>
-<area shape="rect" href="../../d8/dfe/classAgent.html#af787ed7e0bd4a146b543158be03fcc85" title=" " alt="" coords="513,372,596,398"/>
-<area shape="rect" href="../../d3/d55/classPktModule.html#a702e512b54931edf89b116338fcb240f" title=" " alt="" coords="475,422,634,449"/>
-<area shape="rect" href="../../d5/d94/classPktHandler.html#ab5a99acd484c2d1099bfa8e09a074506" title=" " alt="" coords="465,473,644,500"/>
-<area shape="rect" href="../../dc/dea/classTimer.html#a17836a643bf23f904ba878379bdb6d66" title=" " alt="" coords="497,524,612,550"/>
-<area shape="rect" href="../../dc/dea/classTimer.html#ad2ba96910994cdf5e2374fff710faa83" title=" " alt="" coords="478,574,631,601"/>
-<area shape="rect" href="../../dc/dea/classTimer.html#aef17b80e215a73272b170b15b7d559fa" title=" " alt="" coords="511,625,599,652"/>
-<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a5f93f3e598f38ca60fbe8e9d159bb633" title="Enqueues a task for running. Starts task if all policy rules are met else puts task in waitq...." alt="" coords="700,676,867,702"/>
-<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a951ae2a1d1b7700618defdcc1ea53a70" title=" " alt="" coords="1628,844,1815,870"/>
-<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a036341eb30a8caf89197acd5363607a5" title=" " alt="" coords="915,846,1099,887"/>
-<area shape="rect" href="../../d9/daa/classTaskEntry.html#ad1e299ed899484cf3345fd5796faa9f4" title="Adds a task to deferq_. Only one task of a given instance goes into deferq_ for its policies." alt="" coords="1399,676,1567,702"/>
-<area shape="rect" href="../../d1/d72/classTaskGroup.html#a5988850ba190eed287453464b0802638" title="Enqueue TaskEntry in disable_entry&#39;s deferQ." alt="" coords="1154,676,1338,702"/>
-<area shape="rect" href="../../d9/daa/classTaskEntry.html#a7e0b6e3108a3ba0217cfd139874ec114" title=" " alt="" coords="1402,844,1565,870"/>
-<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a98c4400927aded3c90e81d68abdfa25b" title="Get TaskGroup for a task_id. Grows task_entry_db_ if necessary." alt="" coords="1621,574,1821,601"/>
-<area shape="rect" href="../../d0/d91/time__util_8h.html#a2f270cfe648c0ce445c232fdd0c8d811" title=" " alt="" coords="1648,1318,1795,1345"/>
-<area shape="rect" href="../../d9/daa/classTaskEntry.html#a9f9995e79b253357f7dfa643793c8921" title=" " alt="" coords="1149,777,1343,804"/>
-<area shape="rect" href="../../d9/daa/classTaskEntry.html#ada5e66d0e7cc9226a4362826c2a83710" title=" " alt="" coords="1408,793,1559,820"/>
-<area shape="rect" href="../../d1/d72/classTaskGroup.html#a24ebbf084ed102baa1dc58c862ea59b1" title=" " alt="" coords="1147,929,1345,956"/>
-<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a90b7b783be74c5bbf43be4cb4cbbac03" title="Get TaskGroup for a task_id. Grows task_entry_db_ if necessary." alt="" coords="1147,625,1345,652"/>
-<area shape="rect" href="../../d9/daa/classTaskEntry.html#a26a37e37bbbfb17a1c756149e94c435d" title=" " alt="" coords="1171,980,1321,1006"/>
-<area shape="rect" href="../../d1/d72/classTaskGroup.html#a6f583e0f79fdda4c333fa1d2631e734b" title=" " alt="" coords="1169,1030,1323,1057"/>
-<area shape="rect" href="../../d9/daa/classTaskEntry.html#ad4805d8eb251d544bc57e719c051bf40" title="Starts a task. If there are more entries in waitq_ add them to deferq_." alt="" coords="1176,1121,1316,1148"/>
-<area shape="rect" href="../../d6/d9c/classTask.html#aa79d027f39885d32a58754b3aa7acf82" title="Returns the code ID of this task." alt="" coords="1416,1230,1551,1257"/>
-<area shape="rect" href="../../d6/d9c/classTask.html#aaeaeb071eac555ab3e4c211a04838457" title="Returns the data ID of this task." alt="" coords="1418,1281,1549,1308"/>
-<area shape="rect" href="../../d6/d9c/classTask.html#a1d4e6efa78f9fe84255f15d191b3cb21" title="Returns the sequence number of this task." alt="" coords="1200,574,1292,601"/>
-<area shape="rect" href="../../d6/d9c/classTask.html#add499b441de823e45c0923d0064d0a45" title="Returns a state value of a task." alt="" coords="1678,958,1765,985"/>
-<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a51698e1056f0a1694680e8fc9481a2c8" title="TaskScheduler constructor. TBB assumes it can use the &quot;thread&quot; invoking tbb::scheduler can be used fo..." alt="" coords="1869,844,2072,870"/>
-<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a309fd50fb8c035c5346e05663c6e4377" title="Get number of tbb worker threads. For testing purposes only. Limit the number of tbb worker threads." alt="" coords="2120,836,2297,878"/>
-<area shape="rect" href="../../d9/daa/classTaskEntry.html#a6daa15c72a538769442fb3e7b378b77a" title=" " alt="" coords="1399,727,1567,768"/>
-<area shape="rect" href="../../d1/d72/classTaskGroup.html#aefeae2d792a678638f57ff708ab7e616" title=" " alt="" coords="1396,946,1571,987"/>
-<area shape="rect" href="../../d1/d72/classTaskGroup.html#a7b09b746cd37fd33b6e66ec612aba7b0" title="Add task to deferq_ Only one task of a given instance goes into deferq_ for its policies." alt="" coords="1397,894,1569,921"/>
-<area shape="rect" href="../../d1/d72/classTaskGroup.html#abc77b464a3e2d2c145cd2ceede322513" title=" " alt="" coords="1396,625,1571,652"/>
-<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a3ab2594ccd7ae1114f15b17954b1081e" title="Query TaskGroup for a task_id.Assumes valid entry is present for task_id." alt="" coords="1393,1114,1573,1155"/>
-<area shape="rect" href="../../d6/d9c/classTask.html#aee9f57cee85d4f18c1b829892d9ec8c1" title="Starts execution of a task." alt="" coords="1426,1180,1541,1206"/>
-<area shape="rect" href="../../d1/d72/classTaskGroup.html#ae317e92461e33d5a91e2c14efa8ca81e" title=" " alt="" coords="1401,1062,1565,1089"/>
-<area shape="rect" href="../../df/ddc/classTaskScheduler.html#acfa31ccbc99e85a05c1cd6b1adcc2ab2" title=" " alt="" coords="1637,1074,1805,1115"/>
-<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a4a5d2caad4417ed5faee815f05ebde07" title="returns current TBB arena." alt="" coords="1654,1139,1789,1180"/>
-<area shape="rect" href="../../d1/d72/classTaskGroup.html#a5b90f4d11b1174a612e9951051da43fc" title=" " alt="" coords="1646,1205,1797,1232"/>
-<area shape="rect" href="../../d6/d9c/classTask.html#a43e1301464e377e923848177f8ef1b91" title="Sets a TBB state for the task." alt="" coords="1666,1256,1777,1282"/>
+<area shape="rect" title=" " alt="" coords="5,313,147,340"/>
+<area shape="rect" href="../../db/de3/classProto.html#a596e11204254c94313429e6f748d0eaa" title=" " alt="" coords="737,56,830,83"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a83679f19fb4bdecbbbb3d8f112dcabbe" title=" " alt="" coords="195,81,409,108"/>
+<area shape="rect" href="../../d0/d1f/structGlobalQosConfig.html#a5f3a7c6916e78564a10d29d39b76514c" title=" " alt="" coords="201,132,403,159"/>
+<area shape="rect" href="../../dc/dd4/classAgentParam.html#aed5baa93085376bc70c791abf644a2fa" title=" " alt="" coords="207,183,397,209"/>
+<area shape="rect" href="../../d0/d1f/structGlobalQosConfig.html#a8ce922e26efbe352f706579f3f5a9c4a" title=" " alt="" coords="209,233,395,260"/>
+<area shape="rect" href="../../d8/dfe/classAgent.html#a320fd6261a8c5f08ede2b09d17b8b1cb" title=" " alt="" coords="238,284,366,311"/>
+<area shape="rect" href="../../dc/dff/classOperDB.html#ac2c7cb9baac77dd773a1d7e7c5534bfb" title=" " alt="" coords="233,335,371,377"/>
+<area shape="rect" href="../../d0/d5b/classBindResolver.html#a822ec9f68f933c350936e9a418a20807" title=" " alt="" coords="240,401,364,428"/>
+<area shape="rect" href="../../d8/dfe/classAgent.html#a2027139a8600d1f29ad96721280fb4d1" title=" " alt="" coords="247,452,357,479"/>
+<area shape="rect" href="../../d8/dfe/classAgent.html#a40469a62dd1c93712c9164c8240f0021" title=" " alt="" coords="249,503,355,529"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a0f7aa3ce6077647767b93c681b18b47e" title=" " alt="" coords="223,553,381,580"/>
+<area shape="rect" href="../../dc/dea/classTimer.html#a884738fb312e353e7d89fce007f02485" title=" " alt="" coords="256,629,348,656"/>
+<area shape="rect" href="../../d6/df7/classDnsProto.html#a36fcc3c9e49fbe0c7ad892ecbf6a8df8" title=" " alt="" coords="457,78,652,119"/>
+<area shape="rect" href="../../d8/dfe/classAgent.html#af787ed7e0bd4a146b543158be03fcc85" title=" " alt="" coords="513,464,596,491"/>
+<area shape="rect" href="../../d3/d55/classPktModule.html#a702e512b54931edf89b116338fcb240f" title=" " alt="" coords="475,515,634,541"/>
+<area shape="rect" href="../../d5/d94/classPktHandler.html#ab5a99acd484c2d1099bfa8e09a074506" title=" " alt="" coords="465,565,644,592"/>
+<area shape="rect" href="../../dc/dea/classTimer.html#a17836a643bf23f904ba878379bdb6d66" title=" " alt="" coords="497,616,612,643"/>
+<area shape="rect" href="../../dc/dea/classTimer.html#ad2ba96910994cdf5e2374fff710faa83" title=" " alt="" coords="478,667,631,693"/>
+<area shape="rect" href="../../dc/dea/classTimer.html#aef17b80e215a73272b170b15b7d559fa" title=" " alt="" coords="511,717,599,744"/>
+<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a5f93f3e598f38ca60fbe8e9d159bb633" title="Enqueues a task for running. Starts task if all policy rules are met else puts task in waitq...." alt="" coords="700,768,867,795"/>
+<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a951ae2a1d1b7700618defdcc1ea53a70" title=" " alt="" coords="1628,936,1815,963"/>
+<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a036341eb30a8caf89197acd5363607a5" title=" " alt="" coords="915,938,1099,979"/>
+<area shape="rect" href="../../d9/daa/classTaskEntry.html#ad1e299ed899484cf3345fd5796faa9f4" title="Adds a task to deferq_. Only one task of a given instance goes into deferq_ for its policies." alt="" coords="1399,768,1567,795"/>
+<area shape="rect" href="../../d1/d72/classTaskGroup.html#a5988850ba190eed287453464b0802638" title="Enqueue TaskEntry in disable_entry&#39;s deferQ." alt="" coords="1154,768,1338,795"/>
+<area shape="rect" href="../../d9/daa/classTaskEntry.html#a7e0b6e3108a3ba0217cfd139874ec114" title=" " alt="" coords="1402,936,1565,963"/>
+<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a98c4400927aded3c90e81d68abdfa25b" title="Get TaskGroup for a task_id. Grows task_entry_db_ if necessary." alt="" coords="1621,667,1821,693"/>
+<area shape="rect" href="../../d0/d91/time__util_8h.html#a2f270cfe648c0ce445c232fdd0c8d811" title=" " alt="" coords="1648,1400,1795,1427"/>
+<area shape="rect" href="../../d9/daa/classTaskEntry.html#a9f9995e79b253357f7dfa643793c8921" title=" " alt="" coords="1149,869,1343,896"/>
+<area shape="rect" href="../../d9/daa/classTaskEntry.html#ada5e66d0e7cc9226a4362826c2a83710" title=" " alt="" coords="1408,885,1559,912"/>
+<area shape="rect" href="../../d1/d72/classTaskGroup.html#a24ebbf084ed102baa1dc58c862ea59b1" title=" " alt="" coords="1147,1021,1345,1048"/>
+<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a90b7b783be74c5bbf43be4cb4cbbac03" title="Get TaskGroup for a task_id. Grows task_entry_db_ if necessary." alt="" coords="1147,717,1345,744"/>
+<area shape="rect" href="../../d9/daa/classTaskEntry.html#a26a37e37bbbfb17a1c756149e94c435d" title=" " alt="" coords="1171,1072,1321,1099"/>
+<area shape="rect" href="../../d1/d72/classTaskGroup.html#a6f583e0f79fdda4c333fa1d2631e734b" title=" " alt="" coords="1169,1123,1323,1149"/>
+<area shape="rect" href="../../d9/daa/classTaskEntry.html#ad4805d8eb251d544bc57e719c051bf40" title="Starts a task. If there are more entries in waitq_ add them to deferq_." alt="" coords="1176,1213,1316,1240"/>
+<area shape="rect" href="../../d6/d9c/classTask.html#aa79d027f39885d32a58754b3aa7acf82" title="Returns the code ID of this task." alt="" coords="1416,1323,1551,1349"/>
+<area shape="rect" href="../../d6/d9c/classTask.html#aaeaeb071eac555ab3e4c211a04838457" title="Returns the data ID of this task." alt="" coords="1418,1373,1549,1400"/>
+<area shape="rect" href="../../d6/d9c/classTask.html#a1d4e6efa78f9fe84255f15d191b3cb21" title="Returns the sequence number of this task." alt="" coords="1200,667,1292,693"/>
+<area shape="rect" href="../../d6/d9c/classTask.html#add499b441de823e45c0923d0064d0a45" title="Returns a state value of a task." alt="" coords="1678,1067,1765,1093"/>
+<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a51698e1056f0a1694680e8fc9481a2c8" title="TaskScheduler constructor. TBB assumes it can use the &quot;thread&quot; invoking tbb::scheduler can be used fo..." alt="" coords="1869,936,2072,963"/>
+<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a309fd50fb8c035c5346e05663c6e4377" title="Get number of tbb worker threads. For testing purposes only. Limit the number of tbb worker threads." alt="" coords="2120,929,2297,970"/>
+<area shape="rect" href="../../d9/daa/classTaskEntry.html#a6daa15c72a538769442fb3e7b378b77a" title=" " alt="" coords="1399,819,1567,861"/>
+<area shape="rect" href="../../d1/d72/classTaskGroup.html#aefeae2d792a678638f57ff708ab7e616" title=" " alt="" coords="1396,1038,1571,1079"/>
+<area shape="rect" href="../../d1/d72/classTaskGroup.html#a7b09b746cd37fd33b6e66ec612aba7b0" title="Add task to deferq_ Only one task of a given instance goes into deferq_ for its policies." alt="" coords="1397,987,1569,1013"/>
+<area shape="rect" href="../../d1/d72/classTaskGroup.html#abc77b464a3e2d2c145cd2ceede322513" title=" " alt="" coords="1396,717,1571,744"/>
+<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a3ab2594ccd7ae1114f15b17954b1081e" title="Query TaskGroup for a task_id.Assumes valid entry is present for task_id." alt="" coords="1393,1206,1573,1247"/>
+<area shape="rect" href="../../d6/d9c/classTask.html#aee9f57cee85d4f18c1b829892d9ec8c1" title="Starts execution of a task." alt="" coords="1426,1272,1541,1299"/>
+<area shape="rect" href="../../d1/d72/classTaskGroup.html#ae317e92461e33d5a91e2c14efa8ca81e" title=" " alt="" coords="1401,1155,1565,1181"/>
+<area shape="rect" href="../../df/ddc/classTaskScheduler.html#acfa31ccbc99e85a05c1cd6b1adcc2ab2" title=" " alt="" coords="1637,1222,1805,1263"/>
+<area shape="rect" href="../../df/ddc/classTaskScheduler.html#a4a5d2caad4417ed5faee815f05ebde07" title="returns current TBB arena." alt="" coords="1654,1287,1789,1329"/>
 </map>
 </div>
 
 </div>
 </div>
-<a id="a039580312a6da053d2855ff9f08b1436"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a039580312a6da053d2855ff9f08b1436">&#9670;&nbsp;</a></span>DelDnsQuery()</h2>
+<a id="a066e2f97fc77643e1a2185da767b63a3"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a066e2f97fc77643e1a2185da767b63a3">&#9670;&nbsp;</a></span>DelDnsQuery()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1337,14 +1365,14 @@ Here is the call graph for this function:</div>
         <tr>
           <td class="memname">void DnsProto::DelDnsQuery </td>
           <td>(</td>
-          <td class="paramtype">uint16_t&#160;</td>
-          <td class="paramname"><em>xid</em></td><td>)</td>
+          <td class="paramtype"><a class="el" href="../../d6/df7/classDnsProto.html#abe74385bac13aec7ed96ea504281b69b">DnsResolverKey</a>&#160;</td>
+          <td class="paramname"><em>key</em></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00698">698</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00711">711</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
 
 </div>
 </div>
@@ -1364,12 +1392,12 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00716">716</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00729">729</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
 
 </div>
 </div>
-<a id="a9074b701caf3d9e38984f3da57f3e2c0"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9074b701caf3d9e38984f3da57f3e2c0">&#9670;&nbsp;</a></span>DelDnsQueryIndex()</h2>
+<a id="ac576f02d55179047ffcb1e283a774e9f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac576f02d55179047ffcb1e283a774e9f">&#9670;&nbsp;</a></span>DelDnsQueryIndex()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1377,14 +1405,14 @@ Here is the call graph for this function:</div>
         <tr>
           <td class="memname">void DnsProto::DelDnsQueryIndex </td>
           <td>(</td>
-          <td class="paramtype">uint16_t&#160;</td>
-          <td class="paramname"><em>xid</em></td><td>)</td>
+          <td class="paramtype"><a class="el" href="../../d6/df7/classDnsProto.html#abe74385bac13aec7ed96ea504281b69b">DnsResolverKey</a>&#160;</td>
+          <td class="paramname"><em>key</em></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00738">738</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00751">751</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
 
 </div>
 </div>
@@ -1412,7 +1440,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00185">185</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00194">194</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -1432,7 +1460,7 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00754">754</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00767">767</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
 
 </div>
 </div>
@@ -1486,7 +1514,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00186">186</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00195">195</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -1513,7 +1541,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00225">225</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00234">234</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -1532,12 +1560,12 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00120">120</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00124">124</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
 
 </div>
 </div>
-<a id="a72e9cdb3ce6cf856c3420da8c4676c65"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a72e9cdb3ce6cf856c3420da8c4676c65">&#9670;&nbsp;</a></span>GetDnsQueryHandler()</h2>
+<a id="ab52500e9403933b1d8dd4c82f6c19699"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ab52500e9403933b1d8dd4c82f6c19699">&#9670;&nbsp;</a></span>GetDnsQueryHandler()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1545,19 +1573,19 @@ Here is the call graph for this function:</div>
         <tr>
           <td class="memname"><a class="el" href="../../da/d13/classDnsHandler.html">DnsHandler</a> * DnsProto::GetDnsQueryHandler </td>
           <td>(</td>
-          <td class="paramtype">uint16_t&#160;</td>
-          <td class="paramname"><em>xid</em></td><td>)</td>
+          <td class="paramtype"><a class="el" href="../../d6/df7/classDnsProto.html#abe74385bac13aec7ed96ea504281b69b">DnsResolverKey</a>&#160;</td>
+          <td class="paramname"><em>key</em></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00727">727</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00740">740</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
 
 </div>
 </div>
-<a id="ad7d8512f38db973c4597f9bb680fcadf"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad7d8512f38db973c4597f9bb680fcadf">&#9670;&nbsp;</a></span>GetDnsQueryServerIndex()</h2>
+<a id="afb0832dfd01ecd1729f06055d8ba403e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afb0832dfd01ecd1729f06055d8ba403e">&#9670;&nbsp;</a></span>GetDnsQueryServerIndex()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1565,14 +1593,14 @@ Here is the call graph for this function:</div>
         <tr>
           <td class="memname">int16_t DnsProto::GetDnsQueryServerIndex </td>
           <td>(</td>
-          <td class="paramtype">uint16_t&#160;</td>
-          <td class="paramname"><em>xid</em></td><td>)</td>
+          <td class="paramtype"><a class="el" href="../../d6/df7/classDnsProto.html#abe74385bac13aec7ed96ea504281b69b">DnsResolverKey</a>&#160;</td>
+          <td class="paramname"><em>key</em></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00742">742</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00755">755</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
 
 </div>
 </div>
@@ -1622,7 +1650,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00629">629</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00633">633</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -1660,12 +1688,12 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00222">222</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00231">231</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
 <a id="a4590e50bee0131b14e5dd1cc87448393"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a4590e50bee0131b14e5dd1cc87448393">&#9670;&nbsp;</a></span>GetTransId()</h2>
+<h2 class="memtitle"><span class="permalink"><a href="#a4590e50bee0131b14e5dd1cc87448393">&#9670;&nbsp;</a></span>GetTransId() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1679,7 +1707,37 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00657">657</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00661">661</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+
+</div>
+</div>
+<a id="a5f7951526491b54ece8a58a2b3063932"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a5f7951526491b54ece8a58a2b3063932">&#9670;&nbsp;</a></span>GetTransId() <span class="overload">[2/2]</span></h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint16_t DnsProto::GetTransId </td>
+          <td>(</td>
+          <td class="paramtype">uint16_t &amp;&#160;</td>
+          <td class="paramname"><em>socket_index</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00665">665</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+<div class="dynheader">
+Here is the call graph for this function:</div>
+<div class="dyncontent">
+<div class="center"><img src="../../d6/df7/classDnsProto_a5f7951526491b54ece8a58a2b3063932_cgraph.png" border="0" usemap="#ad6/df7/classDnsProto_a5f7951526491b54ece8a58a2b3063932_cgraph" alt=""/></div>
+<map name="ad6/df7/classDnsProto_a5f7951526491b54ece8a58a2b3063932_cgraph" id="ad6/df7/classDnsProto_a5f7951526491b54ece8a58a2b3063932_cgraph">
+<area shape="rect" title=" " alt="" coords="5,31,155,57"/>
+<area shape="rect" href="../../d0/d5b/classBindResolver.html#aee9b27bdcc8a715dd397afbcdfdc1e96" title=" " alt="" coords="203,5,421,32"/>
+<area shape="rect" href="../../d0/d5b/classBindResolver.html#a784fbf313fe05a09e6e70cc427b21baf" title=" " alt="" coords="234,56,390,83"/>
+</map>
+</div>
 
 </div>
 </div>
@@ -1735,7 +1793,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00608">608</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00612">612</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -1777,7 +1835,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00221">221</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00230">230</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -1804,7 +1862,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00220">220</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00229">229</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -1831,7 +1889,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00216">216</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00225">225</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -1858,7 +1916,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00218">218</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00227">227</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -1885,7 +1943,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00217">217</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00226">226</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -1912,7 +1970,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00219">219</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00228">228</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -1940,7 +1998,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00129">129</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00133">133</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -2034,7 +2092,7 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00280">280</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00284">284</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -2097,12 +2155,12 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00706">706</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00719">719</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
 
 </div>
 </div>
-<a id="a573cb759aba6cc90a3eb3569dfdedb04"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a573cb759aba6cc90a3eb3569dfdedb04">&#9670;&nbsp;</a></span>IsDnsQueryInProgress()</h2>
+<a id="a4a02d7b86dbd0f71f180e5469a283034"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4a02d7b86dbd0f71f180e5469a283034">&#9670;&nbsp;</a></span>IsDnsQueryInProgress()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -2110,14 +2168,14 @@ Here is the call graph for this function:</div>
         <tr>
           <td class="memname">bool DnsProto::IsDnsQueryInProgress </td>
           <td>(</td>
-          <td class="paramtype">uint16_t&#160;</td>
-          <td class="paramname"><em>xid</em></td><td>)</td>
+          <td class="paramtype"><a class="el" href="../../d6/df7/classDnsProto.html#abe74385bac13aec7ed96ea504281b69b">DnsResolverKey</a>&#160;</td>
+          <td class="paramname"><em>key</em></td><td>)</td>
           <td></td>
         </tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00702">702</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00715">715</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
 
 </div>
 </div>
@@ -2137,7 +2195,45 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00758">758</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00771">771</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+
+</div>
+</div>
+<a id="a73188fb6bca19105b6be5b421fd6ecd7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a73188fb6bca19105b6be5b421fd6ecd7">&#9670;&nbsp;</a></span>MakeResolverKey()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static <a class="el" href="../../d6/df7/classDnsProto.html#abe74385bac13aec7ed96ea504281b69b">DnsResolverKey</a> DnsProto::MakeResolverKey </td>
+          <td>(</td>
+          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramname"><em>socket_index</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramname"><em>xid</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00028">28</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -2164,7 +2260,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00213">213</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00222">222</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -2220,7 +2316,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00591">591</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00595">595</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -2277,7 +2373,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00300">300</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00304">304</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -2321,8 +2417,8 @@ Here is the call graph for this function:</div>
 
 </div>
 </div>
-<a id="a03d7d6fcad6f27822d902c0abcf950d6"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a03d7d6fcad6f27822d902c0abcf950d6">&#9670;&nbsp;</a></span>SendDnsIpc() <span class="overload">[1/2]</span></h2>
+<a id="aeeef1282beefba9d36058a91c05654d1"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aeeef1282beefba9d36058a91c05654d1">&#9670;&nbsp;</a></span>SendDnsIpc() <span class="overload">[1/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -2349,7 +2445,13 @@ Here is the call graph for this function:</div>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype"><a class="el" href="../../da/d13/classDnsHandler.html">DnsHandler</a> *&#160;</td>
-          <td class="paramname"><em>handler</em>&#160;</td>
+          <td class="paramname"><em>handler</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramname"><em>socket_index</em> = <code>0</code>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -2359,12 +2461,12 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00666">666</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00679">679</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><img src="../../d6/df7/classDnsProto_a03d7d6fcad6f27822d902c0abcf950d6_cgraph.png" border="0" usemap="#ad6/df7/classDnsProto_a03d7d6fcad6f27822d902c0abcf950d6_cgraph" alt=""/></div>
-<map name="ad6/df7/classDnsProto_a03d7d6fcad6f27822d902c0abcf950d6_cgraph" id="ad6/df7/classDnsProto_a03d7d6fcad6f27822d902c0abcf950d6_cgraph">
+<div class="center"><img src="../../d6/df7/classDnsProto_aeeef1282beefba9d36058a91c05654d1_cgraph.png" border="0" usemap="#ad6/df7/classDnsProto_aeeef1282beefba9d36058a91c05654d1_cgraph" alt=""/></div>
+<map name="ad6/df7/classDnsProto_aeeef1282beefba9d36058a91c05654d1_cgraph" id="ad6/df7/classDnsProto_aeeef1282beefba9d36058a91c05654d1_cgraph">
 <area shape="rect" title=" " alt="" coords="5,56,163,83"/>
 <area shape="rect" href="../../d8/dfe/classAgent.html#af787ed7e0bd4a146b543158be03fcc85" title=" " alt="" coords="259,5,341,32"/>
 <area shape="rect" href="../../d3/d55/classPktModule.html#a702e512b54931edf89b116338fcb240f" title=" " alt="" coords="221,56,379,83"/>
@@ -2374,8 +2476,8 @@ Here is the call graph for this function:</div>
 
 </div>
 </div>
-<a id="a5e3f1bfa897d417146124d3d71d83267"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a5e3f1bfa897d417146124d3d71d83267">&#9670;&nbsp;</a></span>SendDnsIpc() <span class="overload">[2/2]</span></h2>
+<a id="a0f7aa3ce6077647767b93c681b18b47e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a0f7aa3ce6077647767b93c681b18b47e">&#9670;&nbsp;</a></span>SendDnsIpc() <span class="overload">[2/2]</span></h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -2390,7 +2492,13 @@ Here is the call graph for this function:</div>
           <td class="paramkey"></td>
           <td></td>
           <td class="paramtype">std::size_t&#160;</td>
-          <td class="paramname"><em>length</em>&#160;</td>
+          <td class="paramname"><em>length</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">uint16_t&#160;</td>
+          <td class="paramname"><em>socket_index</em> = <code>0</code>&#160;</td>
         </tr>
         <tr>
           <td></td>
@@ -2400,12 +2508,12 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00661">661</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00673">673</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><img src="../../d6/df7/classDnsProto_a5e3f1bfa897d417146124d3d71d83267_cgraph.png" border="0" usemap="#ad6/df7/classDnsProto_a5e3f1bfa897d417146124d3d71d83267_cgraph" alt=""/></div>
-<map name="ad6/df7/classDnsProto_a5e3f1bfa897d417146124d3d71d83267_cgraph" id="ad6/df7/classDnsProto_a5e3f1bfa897d417146124d3d71d83267_cgraph">
+<div class="center"><img src="../../d6/df7/classDnsProto_a0f7aa3ce6077647767b93c681b18b47e_cgraph.png" border="0" usemap="#ad6/df7/classDnsProto_a0f7aa3ce6077647767b93c681b18b47e_cgraph" alt=""/></div>
+<map name="ad6/df7/classDnsProto_a0f7aa3ce6077647767b93c681b18b47e_cgraph" id="ad6/df7/classDnsProto_a0f7aa3ce6077647767b93c681b18b47e_cgraph">
 <area shape="rect" title=" " alt="" coords="5,56,163,83"/>
 <area shape="rect" href="../../d8/dfe/classAgent.html#af787ed7e0bd4a146b543158be03fcc85" title=" " alt="" coords="259,5,341,32"/>
 <area shape="rect" href="../../d3/d55/classPktModule.html#a702e512b54931edf89b116338fcb240f" title=" " alt="" coords="221,56,379,83"/>
@@ -2431,7 +2539,7 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00689">689</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00702">702</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -2496,7 +2604,7 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00679">679</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00692">692</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -2549,7 +2657,7 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00672">672</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00685">685</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -2638,7 +2746,7 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00388">388</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00392">392</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -2684,7 +2792,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00214">214</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00223">223</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -2712,7 +2820,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00212">212</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00221">221</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -2740,7 +2848,7 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00105">105</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00109">109</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -2804,7 +2912,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00211">211</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00220">220</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -2831,7 +2939,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00183">183</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00192">192</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -2905,7 +3013,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00528">528</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00532">532</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -2975,7 +3083,7 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00486">486</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00490">490</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -3034,7 +3142,7 @@ Here is the call graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00287">287</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00291">291</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -3106,7 +3214,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00199">199</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00203">203</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -3176,7 +3284,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00259">259</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../de/d49/dns__proto_8cc_source.html#l00263">263</a> of file <a class="el" href="../../de/d49/dns__proto_8cc_source.html">dns_proto.cc</a>.</p>
 <div class="dynheader">
 Here is the call graph for this function:</div>
 <div class="dyncontent">
@@ -3258,7 +3366,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00267">267</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00277">277</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -3282,7 +3390,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00259">259</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00269">269</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -3306,7 +3414,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00261">261</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00271">271</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -3330,7 +3438,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00265">265</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00275">275</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -3344,7 +3452,7 @@ Here is the call graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname"><a class="el" href="../../d6/df7/classDnsProto.html#abb899d3ae3ebdd737e5cf7ada251262d">DnsBindQueryIndexMap</a> DnsProto::dns_query_index_map_</td>
+          <td class="memname"><a class="el" href="../../d6/df7/classDnsProto.html#a57dd7439480db360bc112863a6c6415f">DnsBindQueryIndexMap</a> DnsProto::dns_query_index_map_</td>
         </tr>
       </table>
   </td>
@@ -3354,7 +3462,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00260">260</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00270">270</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -3378,7 +3486,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00258">258</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00268">268</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -3402,7 +3510,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00268">268</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00278">278</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -3524,7 +3632,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00269">269</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00279">279</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -3548,7 +3656,31 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00264">264</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00274">274</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+
+</div>
+</div>
+<a id="a75ce441375dd99ff92ce8ced3f8630eb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a75ce441375dd99ff92ce8ced3f8630eb">&#9670;&nbsp;</a></span>rr_socket_idx_</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">uint16_t DnsProto::rr_socket_idx_</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">private</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00266">266</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -3572,7 +3704,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00262">262</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00272">272</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -3596,7 +3728,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00263">263</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00273">273</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -3620,7 +3752,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00257">257</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00267">267</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -3644,7 +3776,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00270">270</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00280">280</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -3668,7 +3800,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00271">271</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00281">281</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>
@@ -3692,7 +3824,7 @@ Here is the call graph for this function:</div>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00256">256</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="../../df/d5b/dns__proto_8h_source.html#l00265">265</a> of file <a class="el" href="../../df/d5b/dns__proto_8h_source.html">dns_proto.h</a>.</p>
 
 </div>
 </div>

@@ -1,0 +1,28 @@
+var classRollingApplier =
+[
+    [ "Options", "d1/da2/structRollingApplier_1_1Options.html", "d1/da2/structRollingApplier_1_1Options" ],
+    [ "BeginFn", "d4/dc5/classRollingApplier.html#a0fa5b1405d1ff11374396d4b0c2b9efd", null ],
+    [ "LogFn", "d4/dc5/classRollingApplier.html#a85fdb919e0c46d1ac3b8da9cd8891f08", null ],
+    [ "StoppingFn", "d4/dc5/classRollingApplier.html#ac32d9e3ad30ddd0e426c36c348335080", null ],
+    [ "WaitFn", "d4/dc5/classRollingApplier.html#a999282d9f919a993f1b25d398cd4a3d7", null ],
+    [ "RollingApplier", "d4/dc5/classRollingApplier.html#a609a613baead61949fc069f805203216", null ],
+    [ "~RollingApplier", "d4/dc5/classRollingApplier.html#a0cf495d5fca8582a2a21bf5e9a3c66e8", null ],
+    [ "RollingApplier", "d4/dc5/classRollingApplier.html#aea9e9d30cb48ab4a754aa9fc1914299d", null ],
+    [ "IsPending", "d4/dc5/classRollingApplier.html#a55426d29f67ce0c80e426bc42de3c5fc", null ],
+    [ "Log", "d4/dc5/classRollingApplier.html#aa417df767904d81d42cb8affe0421f95", null ],
+    [ "operator=", "d4/dc5/classRollingApplier.html#a3eac4e9e4ee267a22e77c0a09cace208", null ],
+    [ "Request", "d4/dc5/classRollingApplier.html#a756c85fcf042cdf1924512eb278989b9", null ],
+    [ "Run", "d4/dc5/classRollingApplier.html#a6ae9e4a5375d3177b13d63dd8aa1411d", null ],
+    [ "Stopping", "d4/dc5/classRollingApplier.html#a672a6ba588c6862743d2a78bfe31b954", null ],
+    [ "applying_", "d4/dc5/classRollingApplier.html#a9b959f09fe42a71e99eb78e0dc6b02c6", null ],
+    [ "begin_", "d4/dc5/classRollingApplier.html#af7f2d67c7c324f865007f5ee5372ce7a", null ],
+    [ "cond_", "d4/dc5/classRollingApplier.html#a83cfccb3cc10943c0cf5b1ad3a20bf79", null ],
+    [ "lock_", "d4/dc5/classRollingApplier.html#a5f1198d826940a7fcdd830504ec11011", null ],
+    [ "log_", "d4/dc5/classRollingApplier.html#a1f1f0f669a20232e51fce5cc604f91e9", null ],
+    [ "mutex_", "d4/dc5/classRollingApplier.html#a23d7299fc322e77fb1ec33daf788e9af", null ],
+    [ "options_", "d4/dc5/classRollingApplier.html#a0643b818941f2aac228232cdbe0ed1bc", null ],
+    [ "requested_", "d4/dc5/classRollingApplier.html#aabe68ef70494cf3f6ac218af123512bc", null ],
+    [ "stop_", "d4/dc5/classRollingApplier.html#adb86ff8fd85c67edd1669421c95f8425", null ],
+    [ "thread_", "d4/dc5/classRollingApplier.html#afbeaea3a2c1dc48b2d399b15150aa6a9", null ],
+    [ "wait_", "d4/dc5/classRollingApplier.html#a90e6adbb66c407d0ae24bcd0dad0dc5b", null ]
+];
